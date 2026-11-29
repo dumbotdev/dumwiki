@@ -1,6 +1,174 @@
 {
- "updated": "2026-11-28T22:50:37.023712+00:00",
+ "updated": "2026-11-29T03:48:01.410963+00:00",
  "events": [
+  {
+   "id": "e00ca196fd",
+   "title": "Five US Exchanges Target Dec. 6 for Overnight Trading",
+   "date": "2026-11-29T01:28:06+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Five US Exchanges Target Dec. 6 for Overnight Trading",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/five-us-exchanges-target-dec-6-for-overnight-trading",
+     "date": "2026-11-29T01:28:06+00:00",
+     "summary": "The move would put overnight stock quotes and trades on the consolidated tape. Clearing is already available, but the exchanges still depend on the data feeds being ready."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-11-29T01:28:06+00:00",
+   "last_seen": "2026-11-29T01:28:06+00:00",
+   "summary": "The move would put overnight stock quotes and trades on the consolidated tape. Clearing is already available, but the exchanges still depend on the data feeds being ready.",
+   "tags": []
+  },
+  {
+   "id": "ae6f2e102a",
+   "title": "FT Reports Russian Investor\u2019s Multibillion-Dollar Tether Stake",
+   "date": "2026-11-29T01:27:42+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "FT Reports Russian Investor\u2019s Multibillion-Dollar Tether Stake",
+     "url": "https://thedefiant.io/converge/cefi/ft-reports-russian-investor-s-multibillion-dollar-tether-stake",
+     "date": "2026-11-29T01:27:42+00:00",
+     "summary": "Vitaly Bezrodnykh invested in Tether, the privately held group behind the USDT stablecoin, around 2017, the Financial Times reported."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-11-29T01:27:42+00:00",
+   "last_seen": "2026-11-29T01:27:42+00:00",
+   "summary": "Vitaly Bezrodnykh invested in Tether, the privately held group behind the USDT stablecoin, around 2017, the Financial Times reported.",
+   "tags": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "bd128cfaf9",
+   "title": "US Army Seeks Power Bids, With Data Centers Optional",
+   "date": "2026-11-29T01:27:22+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "US Army Seeks Power Bids, With Data Centers Optional",
+     "url": "https://thedefiant.io/frontier/ai/us-army-seeks-power-bids-with-data-centers-optional",
+     "date": "2026-11-29T01:27:22+00:00",
+     "summary": "Developers can bid for 25-year leases at installations including Fort Bragg and Fort Hood, but any data center proposal must include power generation."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-11-29T01:27:22+00:00",
+   "last_seen": "2026-11-29T01:27:22+00:00",
+   "summary": "Developers can bid for 25-year leases at installations including Fort Bragg and Fort Hood, but any data center proposal must include power generation.",
+   "tags": []
+  },
+  {
+   "id": "670962e5c9",
+   "title": "Bedrock uniBTC\u2019s Reported TVL Halves on DefiLlama",
+   "date": "2026-11-29T01:27:06+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Bedrock uniBTC\u2019s Reported TVL Halves on DefiLlama",
+     "url": "https://thedefiant.io/news/defi/bedrock-unibtc-s-reported-tvl-halves-on-defillama",
+     "date": "2026-11-29T01:27:06+00:00",
+     "summary": "Ethereum accounted for about 88% of the recorded decline. An onchain vault token burn does not establish a loss of Bitcoin backing."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-11-29T01:27:06+00:00",
+   "last_seen": "2026-11-29T01:27:06+00:00",
+   "summary": "Ethereum accounted for about 88% of the recorded decline. An onchain vault token burn does not establish a loss of Bitcoin backing.",
+   "tags": [
+    "bitcoin",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "4215502a05",
+   "title": "SKY Erases Its Three-Hour Rally on Coinbase and Gate",
+   "date": "2026-11-29T01:14:44+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "SKY Erases Its Three-Hour Rally on Coinbase and Gate",
+     "url": "https://thedefiant.io/news/tokens/sky-erases-its-three-hour-rally-on-coinbase-and-gate",
+     "date": "2026-11-29T01:14:44+00:00",
+     "summary": "Sky\u2019s governance token fell about 11% in 24 hours on Coinbase, more than Ethena\u2019s token or bitcoin. Sky\u2019s lending app still showed no cash available for direct withdrawals."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-11-29T01:14:44+00:00",
+   "last_seen": "2026-11-29T01:14:44+00:00",
+   "summary": "Sky\u2019s governance token fell about 11% in 24 hours on Coinbase, more than Ethena\u2019s token or bitcoin. Sky\u2019s lending app still showed no cash available for direct withdrawals.",
+   "tags": [
+    "bitcoin",
+    "defi",
+    "exchanges",
+    "markets"
+   ]
+  },
+  {
+   "id": "b8fc8fcc9e",
+   "title": "Tether burned 4 billion USDT. Global circulation fell by 491 million that day",
+   "date": "2026-11-29T00:30:10+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Tether burned 4 billion USDT. Global circulation fell by 491 million that day",
+     "url": "https://cryptoslate.com/tether-burned-4-billion-usdt-global-circulation-fell-by-491-million-that-day/",
+     "date": "2026-11-29T00:30:10+00:00",
+     "summary": "DefiLlama counted 8.16 billion fewer circulating USDT across all chains in the 30 days through Nov. 26. A separate treasury burn shows how much the two measures can differ. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-11-29T00:30:10+00:00",
+   "last_seen": "2026-11-29T00:30:10+00:00",
+   "summary": "DefiLlama counted 8.16 billion fewer circulating USDT across all chains in the 30 days through Nov. 26. A separate treasury burn shows how much the two measures can differ. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get...",
+   "tags": [
+    "macro",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "6f2d60c994",
+   "title": "Fluid Restores Swaps on All Smart Collateral Pools",
+   "date": "2026-11-28T23:48:12+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Fluid Restores Swaps on All Smart Collateral Pools",
+     "url": "https://thedefiant.io/news/security/fluid-restores-swaps-on-all-smart-collateral-pools",
+     "date": "2026-11-28T23:48:12+00:00",
+     "summary": "Smart Debt swaps remain paused, leaving borrowers without the trading fees that can offset interest on those positions."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-11-28T23:48:12+00:00",
+   "last_seen": "2026-11-28T23:48:12+00:00",
+   "summary": "Smart Debt swaps remain paused, leaving borrowers without the trading fees that can offset interest on those positions.",
+   "tags": []
+  },
+  {
+   "id": "a76d3c2cbd",
+   "title": "Ukraine passes crypto tax bill, leaving a question for stablecoin recipients",
+   "date": "2026-11-28T23:30:29+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Ukraine passes crypto tax bill, leaving a question for stablecoin recipients",
+     "url": "https://cryptoslate.com/ukraine-passes-crypto-tax-bill-leaving-a-question-for-stablecoin-recipients/",
+     "date": "2026-11-28T23:30:29+00:00",
+     "summary": "The bill would tax annual crypto gains and bring providers under oversight, with the exact rules for stablecoin recipients still unclear. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-11-28T23:30:29+00:00",
+   "last_seen": "2026-11-28T23:30:29+00:00",
+   "summary": "The bill would tax annual crypto gains and bring providers under oversight, with the exact rules for stablecoin recipients still unclear. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "regulation",
+    "stablecoins"
+   ]
+  },
   {
    "id": "bc573b92a1",
    "title": "New York bans AI toys that form emotional relationships with children",

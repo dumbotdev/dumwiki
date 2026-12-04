@@ -1,6 +1,1367 @@
 {
- "updated": "2026-12-04T15:01:55.249180+00:00",
+ "updated": "2026-12-04T22:35:38.910143+00:00",
  "events": [
+  {
+   "id": "3aeba4f6f7",
+   "title": "Stellar Moves Up Its Post-Quantum Signature Roadmap",
+   "date": "2026-12-04T22:31:24+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Stellar Moves Up Its Post-Quantum Signature Roadmap",
+     "url": "https://thedefiant.io/news/security/stellar-moves-up-its-post-quantum-signature-roadmap",
+     "date": "2026-12-04T22:31:24+00:00",
+     "summary": "November\u2019s Bell upgrade brought new signature checks to smart contracts. Under the next phase, standard Stellar accounts could add new signing keys without moving funds."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T22:31:24+00:00",
+   "last_seen": "2026-12-04T22:31:24+00:00",
+   "summary": "November\u2019s Bell upgrade brought new signature checks to smart contracts. Under the next phase, standard Stellar accounts could add new signing keys without moving funds.",
+   "tags": []
+  },
+  {
+   "id": "d6bf2b32b0",
+   "title": "King Charles Hosts Launch of 10 Nonbinding AI Principles",
+   "date": "2026-12-04T22:19:27+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "King Charles Hosts Launch of 10 Nonbinding AI Principles",
+     "url": "https://thedefiant.io/frontier/ai/king-charles-hosts-launch-of-10-nonbinding-ai-principles",
+     "date": "2026-12-04T22:19:27+00:00",
+     "summary": "Nvidia, OpenAI and Anthropic helped shape guidelines that call for testing AI systems before deployment when they could cause severe harm."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T22:19:27+00:00",
+   "last_seen": "2026-12-04T22:19:27+00:00",
+   "summary": "Nvidia, OpenAI and Anthropic helped shape guidelines that call for testing AI systems before deployment when they could cause severe harm.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "f2959eebdc",
+   "title": "Nvidia Delays 10-Q, Discloses Material Control Weaknesses",
+   "date": "2026-12-04T22:14:54+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Nvidia Delays 10-Q, Discloses Material Control Weaknesses",
+     "url": "https://thedefiant.io/frontier/technology/nvidia-delays-10-q-discloses-material-control-weaknesses",
+     "date": "2026-12-04T22:14:54+00:00",
+     "summary": "The chipmaker expects to file by Dec. 9 and says it is reviewing whether certain shipments in Taiwan complied with US export rules."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T22:14:54+00:00",
+   "last_seen": "2026-12-04T22:14:54+00:00",
+   "summary": "The chipmaker expects to file by Dec. 9 and says it is reviewing whether certain shipments in Taiwan complied with US export rules.",
+   "tags": []
+  },
+  {
+   "id": "85c30005c3",
+   "title": "Strategy\u2019s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+   "date": "2026-12-04T22:13:31+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Strategy\u2019s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+     "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+     "date": "2026-12-04T22:13:31+00:00",
+     "summary": "Strategy shares (MSTR) closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T22:13:31+00:00",
+   "last_seen": "2026-12-04T22:13:31+00:00",
+   "summary": "Strategy shares (MSTR) closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "028d4c9cf7",
+   "title": "OKX Seeks US National Trust Bank Charter for Crypto Custody",
+   "date": "2026-12-04T22:07:56+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "OKX Seeks US National Trust Bank Charter for Crypto Custody",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/okx-seeks-us-national-trust-bank-charter-for-crypto-custody",
+     "date": "2026-12-04T22:07:56+00:00",
+     "summary": "The proposed New York bank would offer institutions staking and off-exchange settlement alongside custody. The application is pending."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T22:07:56+00:00",
+   "last_seen": "2026-12-04T22:07:56+00:00",
+   "summary": "The proposed New York bank would offer institutions staking and off-exchange settlement alongside custody. The application is pending.",
+   "tags": [
+    "defi",
+    "exchanges",
+    "legal"
+   ]
+  },
+  {
+   "id": "a75d2e4431",
+   "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+   "date": "2026-12-04T22:06:02+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+     "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+     "date": "2026-12-04T22:06:02+00:00",
+     "summary": "The Bitcoin index specified in Trump Media\u2019s loan agreement fell below an independently estimated liquidation range."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T22:06:02+00:00",
+   "last_seen": "2026-12-04T22:06:02+00:00",
+   "summary": "The Bitcoin index specified in Trump Media\u2019s loan agreement fell below an independently estimated liquidation range.",
+   "tags": [
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "48c7d71695",
+   "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+   "date": "2026-12-04T21:48:33+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+     "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-04T21:48:33+00:00",
+     "summary": "The US Treasury\u2019s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T21:48:33+00:00",
+   "last_seen": "2026-12-04T21:48:33+00:00",
+   "summary": "The US Treasury\u2019s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged.",
+   "tags": [
+    "exchanges",
+    "macro",
+    "regulation"
+   ]
+  },
+  {
+   "id": "91dc4cfba0",
+   "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+   "date": "2026-12-04T21:46:45+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+     "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+     "date": "2026-12-04T21:46:45+00:00",
+     "summary": "Fidelity has filed for two new exchange-traded funds with the SEC \u2014 one tracking NEAR and the other tracking Hyperliquid."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T21:46:45+00:00",
+   "last_seen": "2026-12-04T21:46:45+00:00",
+   "summary": "Fidelity has filed for two new exchange-traded funds with the SEC \u2014 one tracking NEAR and the other tracking Hyperliquid.",
+   "tags": [
+    "etfs",
+    "regulation"
+   ]
+  },
+  {
+   "id": "bd5ce0507d",
+   "title": "Uber now offers two driverless robotaxi fleets in Las Vegas without charging riders extra",
+   "date": "2026-12-04T21:40:36+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Uber now offers two driverless robotaxi fleets in Las Vegas without charging riders extra",
+     "url": "https://cryptoslate.com/uber-now-offers-two-driverless-robotaxi-fleets-in-las-vegas-without-charging-riders-extra/",
+     "date": "2026-12-04T21:40:36+00:00",
+     "summary": "Motional removed the onboard safety driver from its Uber rides, joining Zoox as a second fleet available for eligible trips. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T21:40:36+00:00",
+   "last_seen": "2026-12-04T21:40:36+00:00",
+   "summary": "Motional removed the onboard safety driver from its Uber rides, joining Zoox as a second fleet available for eligible trips. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": []
+  },
+  {
+   "id": "7e1aa92af3",
+   "title": "Binance warns Chrome flaw could expose Android users\u2019 saved passwords",
+   "date": "2026-12-04T21:18:52+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Binance warns Chrome flaw could expose Android users\u2019 saved passwords",
+     "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-04T21:18:52+00:00",
+     "summary": "Binance urged Android users to update their software, warning that opening a malicious webpage could trigger a Chrome flaw unrelated to its systems."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T21:18:52+00:00",
+   "last_seen": "2026-12-04T21:18:52+00:00",
+   "summary": "Binance urged Android users to update their software, warning that opening a malicious webpage could trigger a Chrome flaw unrelated to its systems.",
+   "tags": [
+    "exchanges"
+   ]
+  },
+  {
+   "id": "5839e50b41",
+   "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
+   "date": "2026-12-04T21:05:03+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
+     "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
+     "date": "2026-12-04T21:05:03+00:00",
+     "summary": "The final rule greenlights bets on game outcomes, scores and season stats as \"unlikely\" to violate its public-interest standard, while flagging player-injury, officiating, in-game prop and youth-sports contracts as likely barred."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T21:05:03+00:00",
+   "last_seen": "2026-12-04T21:05:03+00:00",
+   "summary": "The final rule greenlights bets on game outcomes, scores and season stats as \"unlikely\" to violate its public-interest standard, while flagging player-injury, officiating, in-game prop and youth-sports contracts as likely barred.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "947eabbafe",
+   "title": "Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K",
+   "date": "2026-12-04T20:50:33+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K",
+     "url": "https://bitcoinmagazine.com/videos/analyst-peter-brandt-bitcoin-breaking-50k-risks-further-downside-to-20k",
+     "date": "2026-12-04T20:50:33+00:00",
+     "summary": "&#9654; Bitcoin Magazine Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K Bitcoin just hit its lowest level since August 2024. This post Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K first appeared on Bitcoin Magazine and is..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T20:50:33+00:00",
+   "last_seen": "2026-12-04T20:50:33+00:00",
+   "summary": "&#9654; Bitcoin Magazine Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K Bitcoin just hit its lowest level since August 2024. This post Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K first appeared on Bitcoin Magazine and is...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "575e40f399",
+   "title": "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
+   "date": "2026-12-04T20:39:45+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
+     "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-04T20:39:45+00:00",
+     "summary": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation\u2019s Nick Ducoff."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T20:39:45+00:00",
+   "last_seen": "2026-12-04T20:39:45+00:00",
+   "summary": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation\u2019s Nick Ducoff.",
+   "tags": [
+    "memecoins",
+    "solana"
+   ]
+  },
+  {
+   "id": "224411a0f3",
+   "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+   "date": "2026-12-04T20:37:43+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+     "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+     "date": "2026-12-04T20:37:43+00:00",
+     "summary": "Democrats are urging the Trump administration\u2019s top banking regulator to consider revoking World Liberty Financial\u2019s bank charter."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T20:37:43+00:00",
+   "last_seen": "2026-12-04T20:37:43+00:00",
+   "summary": "Democrats are urging the Trump administration\u2019s top banking regulator to consider revoking World Liberty Financial\u2019s bank charter.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "6d3dc378f2",
+   "title": "Michael Saylor wants Bitcoin to permanently freeze lost coins in quantum security upgrade",
+   "date": "2026-12-04T20:30:40+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Michael Saylor wants Bitcoin to permanently freeze lost coins in quantum security upgrade",
+     "url": "https://cryptoslate.com/michael-saylor-wants-bitcoin-to-permanently-freeze-lost-coins-in-quantum-security-upgrade/",
+     "date": "2026-12-04T20:30:40+00:00",
+     "summary": "His Dec. 4 post also puts owners\u2019 spending access at the center of a quantum transition and leaves open what Bitcoin would accept as proof. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T20:30:40+00:00",
+   "last_seen": "2026-12-04T20:30:40+00:00",
+   "summary": "His Dec. 4 post also puts owners\u2019 spending access at the center of a quantum transition and leaves open what Bitcoin would accept as proof. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "a3c95c305d",
+   "title": "Mark Moss: \u201cAll Signs Point to a Bottom\u201d with Bitcoin Post-Quantum Fix Underway",
+   "date": "2026-12-04T20:27:22+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Mark Moss: \u201cAll Signs Point to a Bottom\u201d with Bitcoin Post-Quantum Fix Underway",
+     "url": "https://bitcoinmagazine.com/videos/mark-moss-all-signs-point-to-a-bottom-with-bitcoin-post-quantum-fix-underway",
+     "date": "2026-12-04T20:27:22+00:00",
+     "summary": "&#9654; Bitcoin Magazine Mark Moss: \u201cAll Signs Point to a Bottom\u201d with Bitcoin Post-Quantum Fix Underway Mark Moss, Founder of Market Disruptors, joins BMTV to separate perception from reality after the NSA's quantum warning sparked a massive leverage liquidation. This post Mark..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T20:27:22+00:00",
+   "last_seen": "2026-12-04T20:27:22+00:00",
+   "summary": "&#9654; Bitcoin Magazine Mark Moss: \u201cAll Signs Point to a Bottom\u201d with Bitcoin Post-Quantum Fix Underway Mark Moss, Founder of Market Disruptors, joins BMTV to separate perception from reality after the NSA's quantum warning sparked a massive leverage liquidation. This post Mark...",
+   "tags": [
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "bb43fe7896",
+   "title": "Bitcoin\u2019s plunge raises liquidation risk for Trump Media\u2019s $200 million loan",
+   "date": "2026-12-04T20:22:40+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Bitcoin\u2019s plunge raises liquidation risk for Trump Media\u2019s $200 million loan",
+     "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
+     "date": "2026-12-04T20:22:40+00:00",
+     "summary": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T20:22:40+00:00",
+   "last_seen": "2026-12-04T20:22:40+00:00",
+   "summary": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights.",
+   "tags": [
+    "bitcoin",
+    "funding",
+    "markets"
+   ]
+  },
+  {
+   "id": "bc64970784",
+   "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+   "date": "2026-12-04T20:15:03+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+     "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-04T20:15:03+00:00",
+     "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T20:15:03+00:00",
+   "last_seen": "2026-12-04T20:15:03+00:00",
+   "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
+   "tags": [
+    "bitcoin",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "8cefa8cb9c",
+   "title": "Cathie Wood\u2019s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+   "date": "2026-12-04T20:06:06+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Cathie Wood\u2019s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+     "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+     "date": "2026-12-04T20:06:06+00:00",
+     "summary": "ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling and developers accelerated plans for a quantum-resistant upgrade."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T20:06:06+00:00",
+   "last_seen": "2026-12-04T20:06:06+00:00",
+   "summary": "ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling and developers accelerated plans for a quantum-resistant upgrade.",
+   "tags": [
+    "bitcoin",
+    "etfs",
+    "exchanges",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "f0834fb8fc",
+   "title": "Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears",
+   "date": "2026-12-04T19:56:15+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears",
+     "url": "https://bitcoinmagazine.com/news/standard-chartered-bitcoin-forecast-60000",
+     "date": "2026-12-04T19:56:15+00:00",
+     "summary": "Bitcoin Magazine Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears Standard Chartered cut its year-end bitcoin target to $60,000 from $100,000 and halved its forecasts through 2030, citing AI and quantum risks to wallets with exposed public keys. This post..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T19:56:15+00:00",
+   "last_seen": "2026-12-04T19:56:15+00:00",
+   "summary": "Bitcoin Magazine Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears Standard Chartered cut its year-end bitcoin target to $60,000 from $100,000 and halved its forecasts through 2030, citing AI and quantum risks to wallets with exposed public keys. This post...",
+   "tags": [
+    "ai",
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "2dc54dbc61",
+   "title": "Why stealing Satoshi\u2019s 1.1 million Bitcoin could require cracking 22,000 separate keys",
+   "date": "2026-12-04T19:50:56+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Why stealing Satoshi\u2019s 1.1 million Bitcoin could require cracking 22,000 separate keys",
+     "url": "https://cryptoslate.com/why-stealing-satoshis-1-1-million-bitcoin-could-require-cracking-22000-separate-keys/",
+     "date": "2026-12-04T19:50:56+00:00",
+     "summary": "A Lightning Labs engineer\u2019s one-key-a-day scenario illustrates how a slow quantum computer could threaten individual rewards long before a mass sweep. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T19:50:56+00:00",
+   "last_seen": "2026-12-04T19:50:56+00:00",
+   "summary": "A Lightning Labs engineer\u2019s one-key-a-day scenario illustrates how a slow quantum computer could threaten individual rewards long before a mass sweep. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "5cf93ec3cc",
+   "title": "AI threat is \u2018equally, if not more worrisome\u2019 than quantum threat, Aptos CEO says",
+   "date": "2026-12-04T19:40:40+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "AI threat is \u2018equally, if not more worrisome\u2019 than quantum threat, Aptos CEO says",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
+     "date": "2026-12-04T19:40:40+00:00",
+     "summary": "Crypto executives pushed back on quantum 'fearmongering' while urging faster security upgrades."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T19:40:40+00:00",
+   "last_seen": "2026-12-04T19:40:40+00:00",
+   "summary": "Crypto executives pushed back on quantum 'fearmongering' while urging faster security upgrades.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "7c4b278ff2",
+   "title": "Elon Musk says your Bitcoin is safe but developers are rushing to strengthen its defenses",
+   "date": "2026-12-04T19:20:15+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Elon Musk says your Bitcoin is safe but developers are rushing to strengthen its defenses",
+     "url": "https://cryptoslate.com/elon-musk-says-your-bitcoin-is-safe-but-developers-are-rushing-to-strengthen-its-defenses/",
+     "date": "2026-12-04T19:20:15+00:00",
+     "summary": "Musk said AI advances posed no immediate risk to bank accounts or cryptocurrency as Cloudflare and Bitcoin contributors accelerated upgrade plans. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T19:20:15+00:00",
+   "last_seen": "2026-12-04T19:20:15+00:00",
+   "summary": "Musk said AI advances posed no immediate risk to bank accounts or cryptocurrency as Cloudflare and Bitcoin contributors accelerated upgrade plans. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "ai",
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "acf77522e8",
+   "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
+   "date": "2026-12-04T19:15:59+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
+     "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
+     "date": "2026-12-04T19:15:59+00:00",
+     "summary": "Bitcoin fell below $49,000 for the first time since February 2024, hitting $48,900 as quantum fears, $970 million in liquidations."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T19:15:59+00:00",
+   "last_seen": "2026-12-04T19:15:59+00:00",
+   "summary": "Bitcoin fell below $49,000 for the first time since February 2024, hitting $48,900 as quantum fears, $970 million in liquidations.",
+   "tags": [
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "9d6990effe",
+   "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+   "date": "2026-12-04T18:44:59+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+     "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+     "date": "2026-12-04T18:44:59+00:00",
+     "summary": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T18:44:59+00:00",
+   "last_seen": "2026-12-04T18:44:59+00:00",
+   "summary": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
+   "tags": [
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "dbe7ea5034",
+   "title": "Cryptographer Adam Back Speaks on Bitcoin\u2019s Post-Quantum Plan",
+   "date": "2026-12-04T18:22:08+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Cryptographer Adam Back Speaks on Bitcoin\u2019s Post-Quantum Plan",
+     "url": "https://bitcoinmagazine.com/videos/cryptographer-adam-back-speaks-on-bitcoins-post-quantum-plan",
+     "date": "2026-12-04T18:22:08+00:00",
+     "summary": "&#9654; Bitcoin Magazine Cryptographer Adam Back Speaks on Bitcoin\u2019s Post-Quantum Plan Bitcoin isn't behind on quantum, says Adam Back: \"So it means that Bitcoin is actually kind of at the forefront. This post Cryptographer Adam Back Speaks on Bitcoin\u2019s Post-Quantum Plan first..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T18:22:08+00:00",
+   "last_seen": "2026-12-04T18:22:08+00:00",
+   "summary": "&#9654; Bitcoin Magazine Cryptographer Adam Back Speaks on Bitcoin\u2019s Post-Quantum Plan Bitcoin isn't behind on quantum, says Adam Back: \"So it means that Bitcoin is actually kind of at the forefront. This post Cryptographer Adam Back Speaks on Bitcoin\u2019s Post-Quantum Plan first...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "954867ff47",
+   "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+   "date": "2026-12-04T18:15:47+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+     "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+     "date": "2026-12-04T18:15:47+00:00",
+     "summary": "Tesla CEO Elon Musk defended Bitcoin\u2019s long-term prospects after warnings about AI\u2019s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T18:15:47+00:00",
+   "last_seen": "2026-12-04T18:15:47+00:00",
+   "summary": "Tesla CEO Elon Musk defended Bitcoin\u2019s long-term prospects after warnings about AI\u2019s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years.",
+   "tags": [
+    "ai",
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "3ca26a214f",
+   "title": "Bitcoin Price Crashes Below $50,000 for First Time Since 2024",
+   "date": "2026-12-04T18:13:21+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Bitcoin Price Crashes Below $50,000 for First Time Since 2024",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-below-50000",
+     "date": "2026-12-04T18:13:21+00:00",
+     "summary": "Bitcoin Magazine Bitcoin Price Crashes Below $50,000 for First Time Since 2024 The bitcoin price fell below $50,000 on Friday afternoon for the first time since August 2024, as quantum security fears, an AI stock selloff and a weak jobs report hit markets. This post Bitcoin..."
+    },
+    {
+     "source": "CryptoSlate",
+     "title": "Bitcoin breaks below $50,000 for the first time since 2024 after record $4 billion capitulation",
+     "url": "https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation/",
+     "date": "2026-12-04T20:00:48+00:00",
+     "summary": "Bitcoin fell below $50,000 on Dec. 4 for the first time since Aug. 5, 2024, extending a bear market that has lasted longer than several of its predecessors and had a shallower drawdown. On Dec. 3, Glassnode recorded the largest capitulation day in Bitcoin&#039;s history, with $4..."
+    }
+   ],
+   "score": 20,
+   "first_seen": "2026-12-04T18:13:21+00:00",
+   "last_seen": "2026-12-04T20:00:48+00:00",
+   "summary": "Bitcoin fell below $50,000 on Dec. 4 for the first time since Aug. 5, 2024, extending a bear market that has lasted longer than several of its predecessors and had a shallower drawdown. On Dec. 3, Glassnode recorded the largest capitulation day in Bitcoin&#039;s history, with $4...",
+   "tags": [
+    "ai",
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "e74c588d99",
+   "title": "CFTC wants Bitcoin derivatives traders to use brokers even when they fully fund their own trades",
+   "date": "2026-12-04T18:00:01+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "CFTC wants Bitcoin derivatives traders to use brokers even when they fully fund their own trades",
+     "url": "https://cryptoslate.com/cftc-wants-bitcoin-derivatives-traders-to-use-brokers-even-when-they-fully-fund-their-own-trades/",
+     "date": "2026-12-04T18:00:01+00:00",
+     "summary": "Under the Dec. 3 proposal, a registered intermediary would handle customer checks and orders, with collateral held by the clearinghouse or its custodian. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T18:00:01+00:00",
+   "last_seen": "2026-12-04T18:00:01+00:00",
+   "summary": "Under the Dec. 3 proposal, a registered intermediary would handle customer checks and orders, with collateral held by the clearinghouse or its custodian. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your...",
+   "tags": [
+    "bitcoin",
+    "regulation"
+   ]
+  },
+  {
+   "id": "349c2b87b4",
+   "title": "CFTC sets out public-interest test for prediction markets",
+   "date": "2026-12-04T17:48:49+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "CFTC sets out public-interest test for prediction markets",
+     "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-04T17:48:49+00:00",
+     "summary": "The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T17:48:49+00:00",
+   "last_seen": "2026-12-04T17:48:49+00:00",
+   "summary": "The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "16c08ae508",
+   "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
+   "date": "2026-12-04T17:36:03+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
+     "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
+     "date": "2026-12-04T17:36:03+00:00",
+     "summary": "The billionaire investor says crypto never delivered the apps he expected, but he's keeping a smaller stake in case he's wrong."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T17:36:03+00:00",
+   "last_seen": "2026-12-04T17:36:03+00:00",
+   "summary": "The billionaire investor says crypto never delivered the apps he expected, but he's keeping a smaller stake in case he's wrong.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "ae16100f38",
+   "title": "Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi",
+   "date": "2026-12-04T17:30:00+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi",
+     "url": "https://bitcoinmagazine.com/news/open-source-bitcoin-mining-lab-nairobi",
+     "date": "2026-12-04T17:30:00+00:00",
+     "summary": "Bitcoin Magazine Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi Gridless, Btrust, the 256 Foundation and Block's Proto team are launching an open-source bitcoin mining lab in Nairobi, with benches, grants for engineers and test sites at rural..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T17:30:00+00:00",
+   "last_seen": "2026-12-04T17:30:00+00:00",
+   "summary": "Bitcoin Magazine Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi Gridless, Btrust, the 256 Foundation and Block's Proto team are launching an open-source bitcoin mining lab in Nairobi, with benches, grants for engineers and test sites at rural...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "428828b825",
+   "title": "Quantum Breaking Crypto? / Lido Launches Lending w. Muriel M\u00e9dard & Izzy Passadis",
+   "date": "2026-12-04T17:29:24+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Quantum Breaking Crypto? / Lido Launches Lending w. Muriel M\u00e9dard & Izzy Passadis",
+     "url": "https://thedefiant.io/podcasts-and-videos/podcast/quantum-breaking-crypto-lido-launches-lending-w-muriel-medard-and-izzy-passadis",
+     "date": "2026-12-04T17:29:24+00:00",
+     "summary": "Muriel M\u00e9dard \u2014 Co-founder & CEO, Optimum; NEC Professor of Software Science and Engineering, MIT. @get_optimum Quantum risk to crypto. Bitcoin fell below $53K today, ~$1.8B liquidated, after the NSA, CISA and ONCD urged immediate post-quantum migration. The trigger research..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T17:29:24+00:00",
+   "last_seen": "2026-12-04T17:29:24+00:00",
+   "summary": "Muriel M\u00e9dard \u2014 Co-founder & CEO, Optimum; NEC Professor of Software Science and Engineering, MIT. @get_optimum Quantum risk to crypto. Bitcoin fell below $53K today, ~$1.8B liquidated, after the NSA, CISA and ONCD urged immediate post-quantum migration. The trigger research...",
+   "tags": [
+    "bitcoin",
+    "defi"
+   ]
+  },
+  {
+   "id": "bb26966104",
+   "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+   "date": "2026-12-04T17:18:57+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+     "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-04T17:18:57+00:00",
+     "summary": "The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T17:18:57+00:00",
+   "last_seen": "2026-12-04T17:18:57+00:00",
+   "summary": "The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high.",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "a847780ed9",
+   "title": "Strategy (MSTR), Strive (ASST) Slide Again As Bitcoin Flirts with Below $50,000",
+   "date": "2026-12-04T17:18:36+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Strategy (MSTR), Strive (ASST) Slide Again As Bitcoin Flirts with Below $50,000",
+     "url": "https://bitcoinmagazine.com/markets/crypto-stocks-strategy-strive-slide",
+     "date": "2026-12-04T17:18:36+00:00",
+     "summary": "Bitcoin Magazine Strategy (MSTR), Strive (ASST) Slide Again As Bitcoin Flirts with Below $50,000 Crypto stocks fell for a second day as Strategy hit a fresh low, Strive extended its plunge and an AI selloff dragged down bitcoin miners. This post Strategy (MSTR), Strive (ASST)..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T17:18:36+00:00",
+   "last_seen": "2026-12-04T17:18:36+00:00",
+   "summary": "Bitcoin Magazine Strategy (MSTR), Strive (ASST) Slide Again As Bitcoin Flirts with Below $50,000 Crypto stocks fell for a second day as Strategy hit a fresh low, Strive extended its plunge and an AI selloff dragged down bitcoin miners. This post Strategy (MSTR), Strive (ASST)...",
+   "tags": [
+    "ai",
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "ad3a39700c",
+   "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+   "date": "2026-12-04T17:11:04+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+     "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+     "date": "2026-12-04T17:11:04+00:00",
+     "summary": "The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T17:11:04+00:00",
+   "last_seen": "2026-12-04T17:11:04+00:00",
+   "summary": "The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "4bd4555772",
+   "title": "Ethereum Foundation Urges Operators to Review Keys",
+   "date": "2026-12-04T17:06:10+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Ethereum Foundation Urges Operators to Review Keys",
+     "url": "https://thedefiant.io/news/security/ethereum-foundation-urges-operators-to-review-keys",
+     "date": "2026-12-04T17:06:10+00:00",
+     "summary": "The foundation said everyday users need not act. Researcher Justin Drake suggested custodians move assets held offline within eight to 12 weeks, citing an AI claim that has not been publicly confirmed."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T17:06:10+00:00",
+   "last_seen": "2026-12-04T17:06:10+00:00",
+   "summary": "The foundation said everyday users need not act. Researcher Justin Drake suggested custodians move assets held offline within eight to 12 weeks, citing an AI claim that has not been publicly confirmed.",
+   "tags": [
+    "ai",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "4b250a8c7d",
+   "title": "Ethereum\u2019s Draft Moves Quantum Defenses Up a Fork",
+   "date": "2026-12-04T17:05:48+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Ethereum\u2019s Draft Moves Quantum Defenses Up a Fork",
+     "url": "https://thedefiant.io/news/blockchains/ethereum-s-draft-moves-quantum-defenses-up-a-fork",
+     "date": "2026-12-04T17:05:48+00:00",
+     "summary": "The draft moves new validator signatures and data checks to I*. Justin Drake forecast mid-2028 for the fork in an Unchained interview, but core developers have not set an activation date."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T17:05:48+00:00",
+   "last_seen": "2026-12-04T17:05:48+00:00",
+   "summary": "The draft moves new validator signatures and data checks to I*. Justin Drake forecast mid-2028 for the fork in an Unchained interview, but core developers have not set an activation date.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "7e15bbb99e",
+   "title": "Metaplanet Sets 15% Guideline for Possible Bitcoin Sales",
+   "date": "2026-12-04T17:05:18+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Metaplanet Sets 15% Guideline for Possible Bitcoin Sales",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-sets-15-guideline-for-possible-bitcoin-sales",
+     "date": "2026-12-04T17:05:18+00:00",
+     "summary": "The Tokyo-listed treasury company dropped its year-end target of 100,000 bitcoin and said it had stopped publishing individual wallet addresses."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T17:05:18+00:00",
+   "last_seen": "2026-12-04T17:05:18+00:00",
+   "summary": "The Tokyo-listed treasury company dropped its year-end target of 100,000 bitcoin and said it had stopped publishing individual wallet addresses.",
+   "tags": [
+    "bitcoin",
+    "macro"
+   ]
+  },
+  {
+   "id": "351f4eb7b2",
+   "title": "StarkWare Targets Mid-January for Starknet Layer 1 Testnet",
+   "date": "2026-12-04T17:04:52+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "StarkWare Targets Mid-January for Starknet Layer 1 Testnet",
+     "url": "https://thedefiant.io/news/blockchains/starkware-targets-mid-january-for-starknet-layer-1-testnet",
+     "date": "2026-12-04T17:04:52+00:00",
+     "summary": "The proposed base chain would hold assets and settle transactions from Starknet\u2019s Layer 2. StarkWare is targeting the first quarter of 2027 for mainnet, with governance votes still ahead."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T17:04:52+00:00",
+   "last_seen": "2026-12-04T17:04:52+00:00",
+   "summary": "The proposed base chain would hold assets and settle transactions from Starknet\u2019s Layer 2. StarkWare is targeting the first quarter of 2027 for mainnet, with governance votes still ahead.",
+   "tags": []
+  },
+  {
+   "id": "4c69b34622",
+   "title": "Espresso Links Bitcoin Test to Its Quantum Defense",
+   "date": "2026-12-04T17:04:33+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Espresso Links Bitcoin Test to Its Quantum Defense",
+     "url": "https://thedefiant.io/news/security/espresso-links-bitcoin-test-to-its-quantum-defense",
+     "date": "2026-12-04T17:04:33+00:00",
+     "summary": "The experimental spend went through Bitcoin\u2019s public mempool without a network upgrade. The method covers only coins moved into a new lock."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T17:04:33+00:00",
+   "last_seen": "2026-12-04T17:04:33+00:00",
+   "summary": "The experimental spend went through Bitcoin\u2019s public mempool without a network upgrade. The method covers only coins moved into a new lock.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "395a4433f1",
+   "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+   "date": "2026-12-04T17:02:57+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+     "url": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-04T17:02:57+00:00",
+     "summary": "Bitcoin avoided further downside at Friday\u2019s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T17:02:57+00:00",
+   "last_seen": "2026-12-04T17:02:57+00:00",
+   "summary": "Bitcoin avoided further downside at Friday\u2019s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "374a8a3650",
+   "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
+   "date": "2026-12-04T16:57:10+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
+     "url": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
+     "date": "2026-12-04T16:57:10+00:00",
+     "summary": "Google plans to stop trusting certain digital certificates in March as quantum fears rattle crypto markets. Bitcoin uses a different mathematical curve with the same underlying digital signature algorithm."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T16:57:10+00:00",
+   "last_seen": "2026-12-04T16:57:10+00:00",
+   "summary": "Google plans to stop trusting certain digital certificates in March as quantum fears rattle crypto markets. Bitcoin uses a different mathematical curve with the same underlying digital signature algorithm.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "fc2e02d0d0",
+   "title": "Osmosis Names Diffusion to Lead Protocol Development",
+   "date": "2026-12-04T16:56:37+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Osmosis Names Diffusion to Lead Protocol Development",
+     "url": "https://thedefiant.io/news/defi/osmosis-names-diffusion-to-lead-protocol-development",
+     "date": "2026-12-04T16:56:37+00:00",
+     "summary": "The founders will stay on as advisers. The leadership announcement follows an October vote to end new OSMO issuance and pause developer token unlocks."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T16:56:37+00:00",
+   "last_seen": "2026-12-04T16:56:37+00:00",
+   "summary": "The founders will stay on as advisers. The leadership announcement follows an October vote to end new OSMO issuance and pause developer token unlocks.",
+   "tags": []
+  },
+  {
+   "id": "a402abe334",
+   "title": "Bitcoin fear sinks to near-record lows but history shows buying the panic could backfire",
+   "date": "2026-12-04T16:50:32+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Bitcoin fear sinks to near-record lows but history shows buying the panic could backfire",
+     "url": "https://cryptoslate.com/bitcoin-fear-sinks-to-near-record-lows-but-history-shows-buying-the-panic-could-backfire/",
+     "date": "2026-12-04T16:50:32+00:00",
+     "summary": "Alternative.me\u2019s index fell from 13 after Bitcoin slipped below $53,000, marking 22 straight days of Extreme Fear. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T16:50:32+00:00",
+   "last_seen": "2026-12-04T16:50:32+00:00",
+   "summary": "Alternative.me\u2019s index fell from 13 after Bitcoin slipped below $53,000, marking 22 straight days of Extreme Fear. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "e291285d94",
+   "title": "CFTC moves to cement sports betting oversight with public interest rule",
+   "date": "2026-12-04T16:49:11+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "CFTC moves to cement sports betting oversight with public interest rule",
+     "url": "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651",
+     "date": "2026-12-04T16:49:11+00:00",
+     "summary": "The CFTC said it approved the rule, first proposed in June, which will limit contracts related to terrorism, assassination, war, and gaming."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T16:49:11+00:00",
+   "last_seen": "2026-12-04T16:49:11+00:00",
+   "summary": "The CFTC said it approved the rule, first proposed in June, which will limit contracts related to terrorism, assassination, war, and gaming.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "fa2d509540",
+   "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+   "date": "2026-12-04T16:40:07+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+     "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+     "date": "2026-12-04T16:40:07+00:00",
+     "summary": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T16:40:07+00:00",
+   "last_seen": "2026-12-04T16:40:07+00:00",
+   "summary": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday.",
+   "tags": [
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "4fe603e070",
+   "title": "Kraken Launches After-Hours Stock Perps for US Traders",
+   "date": "2026-12-04T16:20:41+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Kraken Launches After-Hours Stock Perps for US Traders",
+     "url": "https://thedefiant.io/converge/cefi/kraken-launches-after-hours-stock-perps-for-us-traders",
+     "date": "2026-12-04T16:20:41+00:00",
+     "summary": "The cash-settled contracts start at 0.01 share of exposure. Kraken plans to expand access to eligible US customers on Dec. 7."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T16:20:41+00:00",
+   "last_seen": "2026-12-04T16:20:41+00:00",
+   "summary": "The cash-settled contracts start at 0.01 share of exposure. Kraken plans to expand access to eligible US customers on Dec. 7.",
+   "tags": [
+    "exchanges"
+   ]
+  },
+  {
+   "id": "8105ff0bdf",
+   "title": "Bitcoin Hovers Near $51,000 After 10% Selloff",
+   "date": "2026-12-04T16:19:52+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Bitcoin Hovers Near $51,000 After 10% Selloff",
+     "url": "https://thedefiant.io/news/markets/bitcoin-hovers-near-51-000-after-10-selloff",
+     "date": "2026-12-04T16:19:52+00:00",
+     "summary": "Strategy and Coinbase extended their losses Friday after a Thursday session in which four cybersecurity stocks gained more than 11%."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T16:19:52+00:00",
+   "last_seen": "2026-12-04T16:19:52+00:00",
+   "summary": "Strategy and Coinbase extended their losses Friday after a Thursday session in which four cybersecurity stocks gained more than 11%.",
+   "tags": [
+    "bitcoin",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "b7f441509e",
+   "title": "\u2018Big comms failure\u2019: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
+   "date": "2026-12-04T16:16:47+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "\u2018Big comms failure\u2019: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
+     "date": "2026-12-04T16:16:47+00:00",
+     "summary": "EthLabs researchers said Ethereum has been preparing for post-quantum readiness for years and described the current period as its moment."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T16:16:47+00:00",
+   "last_seen": "2026-12-04T16:16:47+00:00",
+   "summary": "EthLabs researchers said Ethereum has been preparing for post-quantum readiness for years and described the current period as its moment.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "afcf4e7af8",
+   "title": "Threshold Proposal Would Cut tBTC Bridge Operators to 10",
+   "date": "2026-12-04T16:15:09+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Threshold Proposal Would Cut tBTC Bridge Operators to 10",
+     "url": "https://thedefiant.io/news/security/threshold-proposal-would-cut-tbtc-bridge-operators-to-10",
+     "date": "2026-12-04T16:15:09+00:00",
+     "summary": "The plan would lower the signer budget and require operators joining new wallets to keep operator keys and the keys that encrypt signing shares off disk."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T16:15:09+00:00",
+   "last_seen": "2026-12-04T16:15:09+00:00",
+   "summary": "The plan would lower the signer budget and require operators joining new wallets to keep operator keys and the keys that encrypt signing shares off disk.",
+   "tags": []
+  },
+  {
+   "id": "b1901bcc01",
+   "title": "Espresso Systems Says Bitcoin Can Go Quantum-Safe Today, No Upgrade Needed",
+   "date": "2026-12-04T16:05:00+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Espresso Systems Says Bitcoin Can Go Quantum-Safe Today, No Upgrade Needed",
+     "url": "https://bitcoinmagazine.com/news/espresso-systems-quantum-safe-bitcoin-pqsb",
+     "date": "2026-12-04T16:05:00+00:00",
+     "summary": "Bitcoin Magazine Espresso Systems Says Bitcoin Can Go Quantum-Safe Today, No Upgrade Needed Espresso Systems unveiled PQSB, a hash-based method it says lets holders protect bitcoin against quantum and AI-driven attacks today without a protocol change, and confirmed it sent the..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T16:05:00+00:00",
+   "last_seen": "2026-12-04T16:05:00+00:00",
+   "summary": "Bitcoin Magazine Espresso Systems Says Bitcoin Can Go Quantum-Safe Today, No Upgrade Needed Espresso Systems unveiled PQSB, a hash-based method it says lets holders protect bitcoin against quantum and AI-driven attacks today without a protocol change, and confirmed it sent the...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "a6d8417c22",
+   "title": "About 4,900 BTC Moves From 2009 and 2010 Addresses",
+   "date": "2026-12-04T16:01:26+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "About 4,900 BTC Moves From 2009 and 2010 Addresses",
+     "url": "https://thedefiant.io/news/blockchains/about-4-900-btc-moves-from-2009-and-2010-addresses",
+     "date": "2026-12-04T16:01:26+00:00",
+     "summary": "BTCparser logged outgoing funds from 98 early Bitcoin addresses. Thirty-four also appear on a 2020 signature list rebutting Craig Wright\u2019s claim to be Satoshi."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T16:01:26+00:00",
+   "last_seen": "2026-12-04T16:01:26+00:00",
+   "summary": "BTCparser logged outgoing funds from 98 early Bitcoin addresses. Thirty-four also appear on a 2020 signature list rebutting Craig Wright\u2019s claim to be Satoshi.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "8921b3a383",
+   "title": "CFTC Proposes New Rules for Direct Derivatives Clearing",
+   "date": "2026-12-04T16:00:46+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "CFTC Proposes New Rules for Direct Derivatives Clearing",
+     "url": "https://thedefiant.io/converge/regulation/cftc-proposes-new-rules-for-direct-derivatives-clearing",
+     "date": "2026-12-04T16:00:46+00:00",
+     "summary": "The retail protection proposal covers marketing, incentives and customer safeguards. A separate final rule governs how the CFTC reviews certain prediction-market contracts."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T16:00:46+00:00",
+   "last_seen": "2026-12-04T16:00:46+00:00",
+   "summary": "The retail protection proposal covers marketing, incentives and customer safeguards. A separate final rule governs how the CFTC reviews certain prediction-market contracts.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "298cd33782",
+   "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+   "date": "2026-12-04T16:00:00+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+     "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-04T16:00:00+00:00",
+     "summary": "Across five MacBook Pro tests, Espresso timed only the puzzle-solving step for spending protected Bitcoin, excluding final signing and confirmation."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T16:00:00+00:00",
+   "last_seen": "2026-12-04T16:00:00+00:00",
+   "summary": "Across five MacBook Pro tests, Espresso timed only the puzzle-solving step for spending protected Bitcoin, excluding final signing and confirmation.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "092b0c1f96",
+   "title": "Espresso reveals \u2018quantum-safe\u2019 Bitcoin method behind unusual mainnet transaction",
+   "date": "2026-12-04T16:00:00+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Espresso reveals \u2018quantum-safe\u2019 Bitcoin method behind unusual mainnet transaction",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625",
+     "date": "2026-12-04T16:00:00+00:00",
+     "summary": "Espresso Systems said it sent the quantum-safe Bitcoin transaction that developer Mononaut spotted in the mempool this week."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T16:00:00+00:00",
+   "last_seen": "2026-12-04T16:00:00+00:00",
+   "summary": "Espresso Systems said it sent the quantum-safe Bitcoin transaction that developer Mononaut spotted in the mempool this week.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "ae9e490323",
+   "title": "Mercado Bitcoin Targets Dec. 17 for Crypto Withdrawals",
+   "date": "2026-12-04T15:52:01+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Mercado Bitcoin Targets Dec. 17 for Crypto Withdrawals",
+     "url": "https://thedefiant.io/news/hacks/mercado-bitcoin-targets-dec-17-for-crypto-withdrawals",
+     "date": "2026-12-04T15:52:01+00:00",
+     "summary": "The Brazilian exchange plans to reopen crypto deposits Dec. 11 and credit transfers sent during the pause that followed its November hack."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T15:52:01+00:00",
+   "last_seen": "2026-12-04T15:52:01+00:00",
+   "summary": "The Brazilian exchange plans to reopen crypto deposits Dec. 11 and credit transfers sent during the pause that followed its November hack.",
+   "tags": [
+    "bitcoin",
+    "exchanges",
+    "security"
+   ]
+  },
+  {
+   "id": "e1c362c8da",
+   "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
+   "date": "2026-12-04T15:45:42+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
+     "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
+     "date": "2026-12-04T15:45:42+00:00",
+     "summary": "The bank now sees Bitcoin ending 2026 at $60,000, as holders lock in what Glassnode called \"the largest capitulation day ever.\""
+    },
+    {
+     "source": "The Block",
+     "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+     "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+     "date": "2026-12-04T18:22:11+00:00",
+     "summary": "Standard Chartered has halved its bitcoin price forecasts for 2027 through 2030, citing advances in AI and quantum computing."
+    }
+   ],
+   "score": 20,
+   "first_seen": "2026-12-04T15:45:42+00:00",
+   "last_seen": "2026-12-04T18:22:11+00:00",
+   "summary": "The bank now sees Bitcoin ending 2026 at $60,000, as holders lock in what Glassnode called \"the largest capitulation day ever.\"",
+   "tags": [
+    "ai",
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "95d75acdf6",
+   "title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
+   "date": "2026-12-04T15:41:36+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
+     "url": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
+     "date": "2026-12-04T15:41:36+00:00",
+     "summary": "The Hyperliquid Policy Center argues perpetuals are futures, not swaps, in the CFTC's court fight with CME Group."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T15:41:36+00:00",
+   "last_seen": "2026-12-04T15:41:36+00:00",
+   "summary": "The Hyperliquid Policy Center argues perpetuals are futures, not swaps, in the CFTC's court fight with CME Group.",
+   "tags": [
+    "legal",
+    "regulation"
+   ]
+  },
+  {
+   "id": "a5a899c7d7",
+   "title": "Trump Signs Law Making Bitcoin Miners Pay Their Own Grid Costs",
+   "date": "2026-12-04T15:35:00+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Trump Signs Law Making Bitcoin Miners Pay Their Own Grid Costs",
+     "url": "https://bitcoinmagazine.com/politics/trump-signs-law-bitcoin-grid-costs",
+     "date": "2026-12-04T15:35:00+00:00",
+     "summary": "Bitcoin Magazine Trump Signs Law Making Bitcoin Miners Pay Their Own Grid Costs President Donald Trump signed a permitting law that requires bitcoin miners and data centers to pay the full cost of the grid power and infrastructure they need. This post Trump Signs Law Making..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T15:35:00+00:00",
+   "last_seen": "2026-12-04T15:35:00+00:00",
+   "summary": "Bitcoin Magazine Trump Signs Law Making Bitcoin Miners Pay Their Own Grid Costs President Donald Trump signed a permitting law that requires bitcoin miners and data centers to pay the full cost of the grid power and infrastructure they need. This post Trump Signs Law Making...",
+   "tags": [
+    "bitcoin",
+    "regulation"
+   ]
+  },
+  {
+   "id": "49c0dd289a",
+   "title": "Bitcoin ETF investors are sitting on $28 billion in losses as the exodus spreads beyond BlackRock",
+   "date": "2026-12-04T15:30:02+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Bitcoin ETF investors are sitting on $28 billion in losses as the exodus spreads beyond BlackRock",
+     "url": "https://cryptoslate.com/bitcoin-etf-investors-are-sitting-on-28-billion-in-losses-as-the-exodus-spreads-beyond-blackrock/",
+     "date": "2026-12-04T15:30:02+00:00",
+     "summary": "U.S. spot Bitcoin ETFs posted $715.6 million in net outflows Thursday, setting up a test of whether any post-payroll rebound draws inflows across issuers. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T15:30:02+00:00",
+   "last_seen": "2026-12-04T15:30:02+00:00",
+   "summary": "U.S. spot Bitcoin ETFs posted $715.6 million in net outflows Thursday, setting up a test of whether any post-payroll rebound draws inflows across issuers. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in...",
+   "tags": [
+    "bitcoin",
+    "etfs"
+   ]
+  },
+  {
+   "id": "0c148c38b2",
+   "title": "Cosmos Hub Opens Onchain Vote to Slow ATOM Issuance",
+   "date": "2026-12-04T15:25:12+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Cosmos Hub Opens Onchain Vote to Slow ATOM Issuance",
+     "url": "https://thedefiant.io/news/blockchains/cosmos-hub-opens-onchain-vote-to-slow-atom-issuance",
+     "date": "2026-12-04T15:25:12+00:00",
+     "summary": "The authors of Proposal 1063 estimate it would bring annualized issuance from about 12.8% to roughly 10%, leaving fewer new ATOM for staking rewards."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T15:25:12+00:00",
+   "last_seen": "2026-12-04T15:25:12+00:00",
+   "summary": "The authors of Proposal 1063 estimate it would bring annualized issuance from about 12.8% to roughly 10%, leaving fewer new ATOM for staking rewards.",
+   "tags": [
+    "defi"
+   ]
+  },
+  {
+   "id": "14d0aac9e4",
+   "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+   "date": "2026-12-04T15:10:31+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+     "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+     "date": "2026-12-04T15:10:31+00:00",
+     "summary": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegot\u00e1 upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a smaller upgrade as early as March."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-04T15:10:31+00:00",
+   "last_seen": "2026-12-04T15:10:31+00:00",
+   "summary": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegot\u00e1 upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a smaller upgrade as early as March.",
+   "tags": [
+    "ethereum"
+   ]
+  },
   {
    "id": "69f3339217",
    "title": "Aave\u2019s Savings App Is Open on iOS and Android",
@@ -178,12 +1539,19 @@
      "url": "https://thedefiant.io/news/infrastructure/token-terminal-to-buy-artemis-s-crypto-data-business",
      "date": "2026-12-04T13:39:54+00:00",
      "summary": "Artemis\u2019s crypto data customers will move to Token Terminal, while Artemis stays independent and focuses on investing tools."
+    },
+    {
+     "source": "Cointelegraph",
+     "title": "Token Terminal to acquire Artemis\u2019 crypto data business",
+     "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-04T19:52:10+00:00",
+     "summary": "Artemis will focus on AI-powered investment research across asset classes, with its crypto data customers moving to Token Terminal."
     }
    ],
-   "score": 10,
+   "score": 20,
    "first_seen": "2026-12-04T13:39:54+00:00",
-   "last_seen": "2026-12-04T13:39:54+00:00",
-   "summary": "Artemis\u2019s crypto data customers will move to Token Terminal, while Artemis stays independent and focuses on investing tools.",
+   "last_seen": "2026-12-04T19:52:10+00:00",
+   "summary": "Artemis will focus on AI-powered investment research across asset classes, with its crypto data customers moving to Token Terminal.",
    "tags": []
   },
   {
@@ -1253,11 +2621,18 @@
      "url": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
      "date": "2026-12-04T02:39:51+00:00",
      "summary": "Bitcoin Magazine Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals Nine Bitcoin developers, including Pieter Wuille and Matt Corallo, said post-quantum signatures are now their top priority and plan to draft proposals by the end of January..."
+    },
+    {
+     "source": "The Block",
+     "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
+     "date": "2026-12-04T16:28:51+00:00",
+     "summary": "Bitcoin's push toward quantum-resistant cryptography is gaining support from miners and developers."
     }
    ],
-   "score": 20,
+   "score": 30,
    "first_seen": "2026-12-04T00:26:13+00:00",
-   "last_seen": "2026-12-04T02:39:51+00:00",
+   "last_seen": "2026-12-04T16:28:51+00:00",
    "summary": "Bitcoin Magazine Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals Nine Bitcoin developers, including Pieter Wuille and Matt Corallo, said post-quantum signatures are now their top priority and plan to draft proposals by the end of January...",
    "tags": [
     "bitcoin"
@@ -2880,12 +4255,19 @@
      "url": "https://thedefiant.io/news/blockchains/ethereum-s-hegot-could-lose-its-anti-censorship-feature",
      "date": "2026-12-03T14:42:17+00:00",
      "summary": "The draft still lists FOCIL as scheduled for inclusion. Core developers already agreed to drop a separate proposal for faster blocks."
+    },
+    {
+     "source": "The Defiant",
+     "title": "Ethereum Teams Back Dropping Hegot\u00e1\u2019s Anti-Censorship Feature",
+     "url": "https://thedefiant.io/news/blockchains/ethereum-teams-back-dropping-hegot-s-anti-censorship-feature",
+     "date": "2026-12-04T15:24:10+00:00",
+     "summary": "Six execution-client teams backed removing FOCIL, leaving formal sign-off to a consensus call. Execution call facilitator Ansgar Dietrichs floated March or April for a smaller upgrade; no date was agreed."
     }
    ],
-   "score": 10,
+   "score": 11,
    "first_seen": "2026-12-03T14:42:17+00:00",
-   "last_seen": "2026-12-03T14:42:17+00:00",
-   "summary": "The draft still lists FOCIL as scheduled for inclusion. Core developers already agreed to drop a separate proposal for faster blocks.",
+   "last_seen": "2026-12-04T15:24:10+00:00",
+   "summary": "Six execution-client teams backed removing FOCIL, leaving formal sign-off to a consensus call. Execution call facilitator Ansgar Dietrichs floated March or April for a smaller upgrade; no date was agreed.",
    "tags": [
     "ethereum"
    ]
@@ -3371,12 +4753,19 @@
      "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-51-000-on-coinbase-lowest-since-august-2024",
      "date": "2026-12-03T13:09:36+00:00",
      "summary": "Bitcoin fell to $50,730.05 on Coinbase at 7:55 a.m. ET, down 15.4% from the same time a day earlier."
+    },
+    {
+     "source": "The Defiant",
+     "title": "Bitcoin Falls Below $48,000 to Lowest Since February 2024",
+     "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-to-lowest-since-february-2024",
+     "date": "2026-12-04T22:09:07+00:00",
+     "summary": "Bitcoin\u2019s market value was below $1 trillion, and its Coinbase low was about 62% below its 2025 peak."
     }
    ],
-   "score": 10,
+   "score": 11,
    "first_seen": "2026-12-03T13:09:36+00:00",
-   "last_seen": "2026-12-03T13:09:36+00:00",
-   "summary": "Bitcoin fell to $50,730.05 on Coinbase at 7:55 a.m. ET, down 15.4% from the same time a day earlier.",
+   "last_seen": "2026-12-04T22:09:07+00:00",
+   "summary": "Bitcoin\u2019s market value was below $1 trillion, and its Coinbase low was about 62% below its 2025 peak.",
    "tags": [
     "bitcoin",
     "exchanges"
@@ -4532,13 +5921,22 @@
      "url": "https://thedefiant.io/frontier/technology/apple-google-and-openai-back-faster-post-quantum-shift",
      "date": "2026-12-03T04:19:12+00:00",
      "summary": "The eight companies say they are working to help governments and organizations adopt NIST standards. Their statement sets no rollout schedule."
+    },
+    {
+     "source": "The Defiant",
+     "title": "Tech Firms Back Faster Post-Quantum Shift After AI Findings",
+     "url": "https://thedefiant.io/frontier/ai/tech-firms-back-faster-post-quantum-shift-after-ai-findings",
+     "date": "2026-12-04T16:06:45+00:00",
+     "summary": "US cyber officials called for faster security upgrades on Dec. 2. They said recent AI advances did not pose an immediate and widespread threat to the cryptography affected by the findings."
     }
    ],
-   "score": 10,
+   "score": 11,
    "first_seen": "2026-12-03T04:19:12+00:00",
-   "last_seen": "2026-12-03T04:19:12+00:00",
-   "summary": "The eight companies say they are working to help governments and organizations adopt NIST standards. Their statement sets no rollout schedule.",
-   "tags": []
+   "last_seen": "2026-12-04T16:06:45+00:00",
+   "summary": "US cyber officials called for faster security upgrades on Dec. 2. They said recent AI advances did not pose an immediate and widespread threat to the cryptography affected by the findings.",
+   "tags": [
+    "ai"
+   ]
   },
   {
    "id": "ed42359d96",

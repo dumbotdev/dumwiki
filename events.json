@@ -1,6 +1,492 @@
 {
- "updated": "2026-12-05T14:29:14.837439+00:00",
+ "updated": "2026-12-05T22:22:22.415235+00:00",
  "events": [
+  {
+   "id": "3642c8aab1",
+   "title": "Starknet\u2019s STRK Jumps 67% as Bitcoin and Ether Slide",
+   "date": "2026-12-05T22:03:52+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Starknet\u2019s STRK Jumps 67% as Bitcoin and Ether Slide",
+     "url": "https://thedefiant.io/news/markets/starknet-s-strk-jumps-67-as-bitcoin-and-ether-slide",
+     "date": "2026-12-05T22:03:52+00:00",
+     "summary": "The token traded 19% above its Dec. 3 high on Binance. It had already cleared that mark before Anthropic shared its joint cryptography statement with OpenAI on X."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T22:03:52+00:00",
+   "last_seen": "2026-12-05T22:03:52+00:00",
+   "summary": "The token traded 19% above its Dec. 3 high on Binance. It had already cleared that mark before Anthropic shared its joint cryptography statement with OpenAI on X.",
+   "tags": [
+    "bitcoin",
+    "ethereum",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "105d779fcc",
+   "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+   "date": "2026-12-05T21:31:28+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+     "date": "2026-12-05T21:31:28+00:00",
+     "summary": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T21:31:28+00:00",
+   "last_seen": "2026-12-05T21:31:28+00:00",
+   "summary": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
+   "tags": [
+    "ai",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "d01cf44383",
+   "title": "Algorand Extends Rally to 71% in a Week as Bitcoin Sinks",
+   "date": "2026-12-05T21:24:19+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Algorand Extends Rally to 71% in a Week as Bitcoin Sinks",
+     "url": "https://thedefiant.io/news/markets/algorand-extends-rally-to-71-in-a-week-as-bitcoin-sinks",
+     "date": "2026-12-05T21:24:19+00:00",
+     "summary": "ALGO rose 39% in the 24 hours through Saturday afternoon on Coinbase, while bitcoin fell 10% and the total crypto market lost nearly 9% of its value."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T21:24:19+00:00",
+   "last_seen": "2026-12-05T21:24:19+00:00",
+   "summary": "ALGO rose 39% in the 24 hours through Saturday afternoon on Coinbase, while bitcoin fell 10% and the total crypto market lost nearly 9% of its value.",
+   "tags": [
+    "bitcoin",
+    "exchanges",
+    "markets"
+   ]
+  },
+  {
+   "id": "d943817dd7",
+   "title": "Cloudflare Moves Its Post-Quantum Target Up to 2027",
+   "date": "2026-12-05T20:01:26+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Cloudflare Moves Its Post-Quantum Target Up to 2027",
+     "url": "https://thedefiant.io/frontier/technology/cloudflare-moves-its-post-quantum-target-up-to-2027",
+     "date": "2026-12-05T20:01:26+00:00",
+     "summary": "CEO Matthew Prince expects Cloudflare\u2019s post-quantum certificate authority to go live in March 2027. The new certificates are meant to help browsers verify a website\u2019s identity."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T20:01:26+00:00",
+   "last_seen": "2026-12-05T20:01:26+00:00",
+   "summary": "CEO Matthew Prince expects Cloudflare\u2019s post-quantum certificate authority to go live in March 2027. The new certificates are meant to help browsers verify a website\u2019s identity.",
+   "tags": []
+  },
+  {
+   "id": "8829292565",
+   "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
+   "date": "2026-12-05T19:48:22+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
+     "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
+     "date": "2026-12-05T19:48:22+00:00",
+     "summary": "Bitcoin Magazine Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat Anthropic and OpenAI said the cryptography weaknesses their AI models found are not an immediate threat, sending bitcoin briefly back toward $45,000. This post Anthropic, OpenAI Say..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T19:48:22+00:00",
+   "last_seen": "2026-12-05T19:48:22+00:00",
+   "summary": "Bitcoin Magazine Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat Anthropic and OpenAI said the cryptography weaknesses their AI models found are not an immediate threat, sending bitcoin briefly back toward $45,000. This post Anthropic, OpenAI Say...",
+   "tags": [
+    "ai",
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "332b0cce8d",
+   "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+   "date": "2026-12-05T19:26:21+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+     "date": "2026-12-05T19:26:21+00:00",
+     "summary": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T19:26:21+00:00",
+   "last_seen": "2026-12-05T19:26:21+00:00",
+   "summary": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "e6b4b5c081",
+   "title": "MI6 Chief Warns of AI Risks to Infrastructure and Cryptography",
+   "date": "2026-12-05T18:58:16+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "MI6 Chief Warns of AI Risks to Infrastructure and Cryptography",
+     "url": "https://thedefiant.io/frontier/ai/mi6-chief-warns-of-ai-risks-to-infrastructure-and-cryptography",
+     "date": "2026-12-05T18:58:16+00:00",
+     "summary": "Blaise Metreweli urged businesses and individuals to follow cybersecurity guidance. Her advice to \u2018stock up on the basics\u2019 came in a separate appeal for emergency preparedness."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T18:58:16+00:00",
+   "last_seen": "2026-12-05T18:58:16+00:00",
+   "summary": "Blaise Metreweli urged businesses and individuals to follow cybersecurity guidance. Her advice to \u2018stock up on the basics\u2019 came in a separate appeal for emergency preparedness.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "f16f240eae",
+   "title": "Eclair\u2019s Lightning security patch requires Bitcoin Core 32.x",
+   "date": "2026-12-05T18:20:37+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Eclair\u2019s Lightning security patch requires Bitcoin Core 32.x",
+     "url": "https://cryptoslate.com/eclairs-lightning-security-patch-requires-bitcoin-core-32-x/",
+     "date": "2026-12-05T18:20:37+00:00",
+     "summary": "Eclair 0.14.8 fixes a crash during payment cleanup after a restart and follows a patch for bugs that could force channels to close. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T18:20:37+00:00",
+   "last_seen": "2026-12-05T18:20:37+00:00",
+   "summary": "Eclair 0.14.8 fixes a crash during payment cleanup after a restart and follows a patch for bugs that could force channels to close. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "6a486adaf2",
+   "title": "Matt Huang Urges Bitcoin to Plan Post-Quantum Shift",
+   "date": "2026-12-05T18:12:23+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Matt Huang Urges Bitcoin to Plan Post-Quantum Shift",
+     "url": "https://thedefiant.io/news/security/matt-huang-urges-bitcoin-to-plan-post-quantum-shift",
+     "date": "2026-12-05T18:12:23+00:00",
+     "summary": "Huang says the theoretical attacks span multiple elliptic curves. OpenAI, Anthropic and US agencies haven\u2019t named the affected algorithms."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T18:12:23+00:00",
+   "last_seen": "2026-12-05T18:12:23+00:00",
+   "summary": "Huang says the theoretical attacks span multiple elliptic curves. OpenAI, Anthropic and US agencies haven\u2019t named the affected algorithms.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "b3985a77d4",
+   "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+   "date": "2026-12-05T17:56:00+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+     "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+     "date": "2026-12-05T17:56:00+00:00",
+     "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T17:56:00+00:00",
+   "last_seen": "2026-12-05T17:56:00+00:00",
+   "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "32e1747039",
+   "title": "White House Shares AI Labs' Update on Cryptography Risks",
+   "date": "2026-12-05T17:43:44+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "White House Shares AI Labs' Update on Cryptography Risks",
+     "url": "https://thedefiant.io/frontier/ai/white-house-shares-ai-labs-update-on-cryptography-risks",
+     "date": "2026-12-05T17:43:44+00:00",
+     "summary": "OpenAI and Anthropic say the findings don\u2019t affect US post-quantum standards. The labs moved up their own upgrades to the first half of 2027."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T17:43:44+00:00",
+   "last_seen": "2026-12-05T17:43:44+00:00",
+   "summary": "OpenAI and Anthropic say the findings don\u2019t affect US post-quantum standards. The labs moved up their own upgrades to the first half of 2027.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "67209bbbf0",
+   "title": "OpenAI and Anthropic Say AI Tests Found Cryptography Flaws",
+   "date": "2026-12-05T17:31:44+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "OpenAI and Anthropic Say AI Tests Found Cryptography Flaws",
+     "url": "https://thedefiant.io/frontier/ai/openai-and-anthropic-say-ai-tests-found-cryptography-flaws",
+     "date": "2026-12-05T17:31:44+00:00",
+     "summary": "The labs say NIST\u2019s post-quantum standards are unaffected and have moved up their own transition to the first half of 2027."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T17:31:44+00:00",
+   "last_seen": "2026-12-05T17:31:44+00:00",
+   "summary": "The labs say NIST\u2019s post-quantum standards are unaffected and have moved up their own transition to the first half of 2027.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "fab58b3922",
+   "title": "Bitcoin and Ether Rebound as Crypto Longs Take a Hit",
+   "date": "2026-12-05T17:04:34+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Bitcoin and Ether Rebound as Crypto Longs Take a Hit",
+     "url": "https://thedefiant.io/news/markets/bitcoin-and-ether-rebound-as-crypto-longs-take-a-hit",
+     "date": "2026-12-05T17:04:34+00:00",
+     "summary": "Bitcoin and ether recovered from Saturday morning lows, but the crypto market was still worth $1.62 trillion, down about 15% in 24 hours."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T17:04:34+00:00",
+   "last_seen": "2026-12-05T17:04:34+00:00",
+   "summary": "Bitcoin and ether recovered from Saturday morning lows, but the crypto market was still worth $1.62 trillion, down about 15% in 24 hours.",
+   "tags": [
+    "bitcoin",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "e591d9f660",
+   "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+   "date": "2026-12-05T17:01:02+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+     "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+     "date": "2026-12-05T17:01:02+00:00",
+     "summary": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T17:01:02+00:00",
+   "last_seen": "2026-12-05T17:01:02+00:00",
+   "summary": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
+   "tags": []
+  },
+  {
+   "id": "cd3a260f83",
+   "title": "Threshold Plan Would Fund tBTC Security, Change Signing",
+   "date": "2026-12-05T16:49:13+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Threshold Plan Would Fund tBTC Security, Change Signing",
+     "url": "https://thedefiant.io/news/defi/threshold-plan-would-fund-tbtc-security-change-signing",
+     "date": "2026-12-05T16:49:13+00:00",
+     "summary": "Alongside the operating budget, the proposal calls for grants of up to 10 million T a month. New wallets would keep the same Bitcoin address types."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T16:49:13+00:00",
+   "last_seen": "2026-12-05T16:49:13+00:00",
+   "summary": "Alongside the operating budget, the proposal calls for grants of up to 10 million T a month. New wallets would keep the same Bitcoin address types.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "5b9404ed6a",
+   "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+   "date": "2026-12-05T16:46:36+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+     "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+     "date": "2026-12-05T16:46:36+00:00",
+     "summary": "The Bank Policy Institute, a nonpartisan research firm that represents leading banks, opposed Payward's application in a June comment letter."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T16:46:36+00:00",
+   "last_seen": "2026-12-05T16:46:36+00:00",
+   "summary": "The Bank Policy Institute, a nonpartisan research firm that represents leading banks, opposed Payward's application in a June comment letter.",
+   "tags": [
+    "exchanges"
+   ]
+  },
+  {
+   "id": "397b311fac",
+   "title": "Iran Orders Halt to Online Rial Withdrawals at 8 Crypto Exchanges",
+   "date": "2026-12-05T16:25:46+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Iran Orders Halt to Online Rial Withdrawals at 8 Crypto Exchanges",
+     "url": "https://thedefiant.io/news/regulation/iran-orders-halt-to-online-rial-withdrawals-at-8-crypto-exchanges",
+     "date": "2026-12-05T16:25:46+00:00",
+     "summary": "The three-day order runs until noon Tuesday, Tehran time. AbanTether, one of the exchanges named in local reporting, said rial withdrawals would remain available but could be delayed."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T16:25:46+00:00",
+   "last_seen": "2026-12-05T16:25:46+00:00",
+   "summary": "The three-day order runs until noon Tuesday, Tehran time. AbanTether, one of the exchanges named in local reporting, said rial withdrawals would remain available but could be delayed.",
+   "tags": []
+  },
+  {
+   "id": "dcc9815ab7",
+   "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+   "date": "2026-12-05T16:10:48+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+     "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+     "date": "2026-12-05T16:10:48+00:00",
+     "summary": "The crackdown comes as annual inflation reaches 80% and the rial weakens past 3 million per dollar."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T16:10:48+00:00",
+   "last_seen": "2026-12-05T16:10:48+00:00",
+   "summary": "The crackdown comes as annual inflation reaches 80% and the rial weakens past 3 million per dollar.",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "af1f75d356",
+   "title": "AI data centers are reserving electricity years in advance, and households could end up paying for forecasting mistakes",
+   "date": "2026-12-05T16:10:13+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "AI data centers are reserving electricity years in advance, and households could end up paying for forecasting mistakes",
+     "url": "https://cryptoslate.com/ohio-data-center-power-costs/",
+     "date": "2026-12-05T16:10:13+00:00",
+     "summary": "On one October afternoon, residents hoping to weigh in on a proposed 450-megawatt natural gas power plant gathered inside the Early Learning Center in New Albany, Ohio. State officials scheduled the Licking County hearing to give neighbors three minutes apiece to provide sworn..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T16:10:13+00:00",
+   "last_seen": "2026-12-05T16:10:13+00:00",
+   "summary": "On one October afternoon, residents hoping to weigh in on a proposed 450-megawatt natural gas power plant gathered inside the Early Learning Center in New Albany, Ohio. State officials scheduled the Licking County hearing to give neighbors three minutes apiece to provide sworn...",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "a111c42508",
+   "title": "NEAR Users Can Switch to Post-Quantum Keys in Place",
+   "date": "2026-12-05T16:06:22+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "NEAR Users Can Switch to Post-Quantum Keys in Place",
+     "url": "https://thedefiant.io/news/blockchains/near-users-can-switch-to-post-quantum-keys-in-place",
+     "date": "2026-12-05T16:06:22+00:00",
+     "summary": "Support went live on mainnet in July. Users can keep their address and assets, but adding a new key does not disable the old one."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T16:06:22+00:00",
+   "last_seen": "2026-12-05T16:06:22+00:00",
+   "summary": "Support went live on mainnet in July. Users can keep their address and assets, but adding a new key does not disable the old one.",
+   "tags": []
+  },
+  {
+   "id": "6269786bf8",
+   "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don\u2019t Really Know",
+   "date": "2026-12-05T16:01:02+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don\u2019t Really Know",
+     "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+     "date": "2026-12-05T16:01:02+00:00",
+     "summary": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T16:01:02+00:00",
+   "last_seen": "2026-12-05T16:01:02+00:00",
+   "summary": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.",
+   "tags": [
+    "ai",
+    "security"
+   ]
+  },
+  {
+   "id": "88ec6861cf",
+   "title": "LlamaRisk Seeks to Halt New WETH Loans on Aave V3\u2019s Ethereum Core",
+   "date": "2026-12-05T15:31:27+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "LlamaRisk Seeks to Halt New WETH Loans on Aave V3\u2019s Ethereum Core",
+     "url": "https://thedefiant.io/news/defi/llamarisk-seeks-to-halt-new-weth-loans-on-aave-v3-s-ethereum-core",
+     "date": "2026-12-05T15:31:27+00:00",
+     "summary": "Aave V3\u2019s Ethereum Core market showed just $18.6 million in WETH available for withdrawals. The proposed cap would block new loans without forcing existing borrowers to repay."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T15:31:27+00:00",
+   "last_seen": "2026-12-05T15:31:27+00:00",
+   "summary": "Aave V3\u2019s Ethereum Core market showed just $18.6 million in WETH available for withdrawals. The proposed cap would block new loans without forcing existing borrowers to repay.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "a7a13d0d4b",
+   "title": "Bitcoin heads into Fed week with a quarter-point hike nearly priced in",
+   "date": "2026-12-05T15:00:00+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Bitcoin heads into Fed week with a quarter-point hike nearly priced in",
+     "url": "https://cryptoslate.com/bitcoin-heads-into-fed-week-with-a-quarter-point-hike-nearly-priced-in/",
+     "date": "2026-12-05T15:00:00+00:00",
+     "summary": "Futures still favored a quarter-point December hike as US spot Bitcoin ETFs logged another day of outflows. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T15:00:00+00:00",
+   "last_seen": "2026-12-05T15:00:00+00:00",
+   "summary": "Futures still favored a quarter-point December hike as US spot Bitcoin ETFs logged another day of outflows. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin",
+    "etfs",
+    "macro"
+   ]
+  },
   {
    "id": "56234c8685",
    "title": "Binance announces post-quantum upgrade for blockchain security",
@@ -75,12 +561,19 @@
      "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-41-000-on-coinbase-hits-lowest-since-january-2024",
      "date": "2026-12-05T13:23:26+00:00",
      "summary": "Saturday\u2019s drop undercut Friday\u2019s $41,679 low on Coinbase. Bitstamp also recorded a trade below $41,000 in the same minute."
+    },
+    {
+     "source": "The Defiant",
+     "title": "Bitcoin Falls Below $41,000 on Coinbase and Bitstamp",
+     "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-41-000-on-coinbase-and-bitstamp",
+     "date": "2026-12-05T15:42:38+00:00",
+     "summary": "Coinbase and Bitstamp both registered fresh lows at 8:09 a.m. ET Saturday. At its trough, bitcoin was 49% below its Nov. 4 close on Coinbase."
     }
    ],
-   "score": 10,
+   "score": 11,
    "first_seen": "2026-12-05T13:23:26+00:00",
-   "last_seen": "2026-12-05T13:23:26+00:00",
-   "summary": "Saturday\u2019s drop undercut Friday\u2019s $41,679 low on Coinbase. Bitstamp also recorded a trade below $41,000 in the same minute.",
+   "last_seen": "2026-12-05T15:42:38+00:00",
+   "summary": "Coinbase and Bitstamp both registered fresh lows at 8:09 a.m. ET Saturday. At its trough, bitcoin was 49% below its Nov. 4 close on Coinbase.",
    "tags": [
     "bitcoin",
     "exchanges"
@@ -3411,12 +3904,19 @@
      "url": "https://thedefiant.io/news/markets/glassnode-reports-record-4b-in-bitcoin-realized-losses",
      "date": "2026-12-04T08:31:37+00:00",
      "summary": "Coins acquired in the past two years accounted for almost all of Thursday\u2019s losses, the analytics provider said."
+    },
+    {
+     "source": "The Defiant",
+     "title": "Bitcoin\u2019s Realized Losses Hit Record $5B, Glassnode Says",
+     "url": "https://thedefiant.io/news/markets/bitcoin-s-realized-losses-hit-record-5b-glassnode-says",
+     "date": "2026-12-05T19:54:52+00:00",
+     "summary": "The blockchain analytics firm again put Thursday\u2019s losses at about $4 billion, bringing its two-day tally to roughly $9 billion."
     }
    ],
-   "score": 10,
+   "score": 11,
    "first_seen": "2026-12-04T08:31:37+00:00",
-   "last_seen": "2026-12-04T08:31:37+00:00",
-   "summary": "Coins acquired in the past two years accounted for almost all of Thursday\u2019s losses, the analytics provider said.",
+   "last_seen": "2026-12-05T19:54:52+00:00",
+   "summary": "The blockchain analytics firm again put Thursday\u2019s losses at about $4 billion, bringing its two-day tally to roughly $9 billion.",
    "tags": [
     "bitcoin"
    ]

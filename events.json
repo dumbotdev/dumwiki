@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-05T22:22:22.415235+00:00",
+ "updated": "2026-12-06T04:01:08.387528+00:00",
  "events": [
+  {
+   "id": "5d1abdc9ad",
+   "title": "Morpho Sees $118 Million in cbBTC Seized in a Day",
+   "date": "2026-12-06T02:47:50+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Morpho Sees $118 Million in cbBTC Seized in a Day",
+     "url": "https://thedefiant.io/news/defi/morpho-sees-118-million-in-cbbtc-seized-in-a-day",
+     "date": "2026-12-06T02:47:50+00:00",
+     "summary": "Liquidations hit 5,750 borrower wallets on Base on Dec. 4 as bitcoin fell below $48,000. The day before, 326 wallets accounted for 85% of the collateral seized."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-06T02:47:50+00:00",
+   "last_seen": "2026-12-06T02:47:50+00:00",
+   "summary": "Liquidations hit 5,750 borrower wallets on Base on Dec. 4 as bitcoin fell below $48,000. The day before, 326 wallets accounted for 85% of the collateral seized.",
+   "tags": [
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "0c6203ec66",
+   "title": "Just 326 wallets accounted for 85% of the cbBTC seized in one Morpho market",
+   "date": "2026-12-06T02:30:31+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Just 326 wallets accounted for 85% of the cbBTC seized in one Morpho market",
+     "url": "https://cryptoslate.com/just-326-wallets-accounted-for-85-of-the-cbbtc-seized-in-one-morpho-market/",
+     "date": "2026-12-06T02:30:31+00:00",
+     "summary": "Morpho\u2019s 86% threshold shows how little room borrowers at higher loan-to-value ratios have when the price of their collateral falls. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-06T02:30:31+00:00",
+   "last_seen": "2026-12-06T02:30:31+00:00",
+   "summary": "Morpho\u2019s 86% threshold shows how little room borrowers at higher loan-to-value ratios have when the price of their collateral falls. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "id": "7f3e3d7142",
+   "title": "OKX Plans Custody Changes After AI Cryptography Warning",
+   "date": "2026-12-05T23:49:13+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "OKX Plans Custody Changes After AI Cryptography Warning",
+     "url": "https://thedefiant.io/news/security/okx-plans-custody-changes-after-ai-cryptography-warning",
+     "date": "2026-12-05T23:49:13+00:00",
+     "summary": "The exchange plans to limit how much any one wallet or key can put at risk and use addresses with unexposed public keys for deep cold storage where possible."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T23:49:13+00:00",
+   "last_seen": "2026-12-05T23:49:13+00:00",
+   "summary": "The exchange plans to limit how much any one wallet or key can put at risk and use addresses with unexposed public keys for deep cold storage where possible.",
+   "tags": [
+    "ai",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "49b1d11864",
+   "title": "Firelight drew nearly $45 million in requests to renew DeFi protection as XRP fell",
+   "date": "2026-12-05T23:30:00+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Firelight drew nearly $45 million in requests to renew DeFi protection as XRP fell",
+     "url": "https://cryptoslate.com/firelight-drew-nearly-45-million-in-requests-to-renew-defi-protection-as-xrp-fell/",
+     "date": "2026-12-05T23:30:00+00:00",
+     "summary": "Firelight logged $44.7 million in renewal requests before its December rollover as higher leverage cushioned the price decline\u2019s effect on modeled capacity. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T23:30:00+00:00",
+   "last_seen": "2026-12-05T23:30:00+00:00",
+   "summary": "Firelight logged $44.7 million in renewal requests before its December rollover as higher leverage cushioned the price decline\u2019s effect on modeled capacity. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in...",
+   "tags": [
+    "defi",
+    "markets"
+   ]
+  },
+  {
+   "id": "91446c65eb",
+   "title": "\u201cNot Satoshi\u201d \u2013 Bitcoin wallet moves 50 BTC mined in 2009",
+   "date": "2026-12-05T22:50:49+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "\u201cNot Satoshi\u201d \u2013 Bitcoin wallet moves 50 BTC mined in 2009",
+     "url": "https://cryptoslate.com/not-satoshi-bitcoin-wallet-moves-50-btc-mined-in-2009/",
+     "date": "2026-12-05T22:50:49+00:00",
+     "summary": "After Lookonchain reported an earlier Satoshi label, Arkham said the spend likely came from the entity behind similar transfers. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-05T22:50:49+00:00",
+   "last_seen": "2026-12-05T22:50:49+00:00",
+   "summary": "After Lookonchain reported an earlier Satoshi label, Arkham said the spend likely came from the entity behind similar transfers. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin"
+   ]
+  },
   {
    "id": "3642c8aab1",
    "title": "Starknet\u2019s STRK Jumps 67% as Bitcoin and Ether Slide",

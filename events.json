@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:17:51.622445+00:00",
+ "updated": "2026-12-13T16:10:57.651130+00:00",
  "events": [
   {
    "id": "f93eb0b7ef",
@@ -22,6 +22,282 @@
     "ai",
     "exchanges",
     "stablecoins"
+   ]
+  },
+  {
+   "id": "0982805081",
+   "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+   "date": "2026-12-13T15:31:17+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+     "url": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+     "date": "2026-12-13T15:31:17+00:00",
+     "summary": "Addresses associated with 29 vintage physical bitcoins were spent from on Saturday, including three 100 BTC bars. Developers are debating how to protect sealed coins without forcing collectors to destroy them."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T15:31:17+00:00",
+   "last_seen": "2026-12-13T15:31:17+00:00",
+   "summary": "Addresses associated with 29 vintage physical bitcoins were spent from on Saturday, including three 100 BTC bars. Developers are debating how to protect sealed coins without forcing collectors to destroy them.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "d5b34971ef",
+   "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
+   "date": "2026-12-13T15:29:42+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
+     "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+     "date": "2026-12-13T15:29:42+00:00",
+     "summary": "Nearly 1.5 million ETH is waiting to leave staking, reversing the queue seen in October. Separately, developers rejected Lido's request to delay Ethereum's next major upgrade."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T15:29:42+00:00",
+   "last_seen": "2026-12-13T15:29:42+00:00",
+   "summary": "Nearly 1.5 million ETH is waiting to leave staking, reversing the queue seen in October. Separately, developers rejected Lido's request to delay Ethereum's next major upgrade.",
+   "tags": [
+    "defi",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "4d5233a73b",
+   "title": "Why Loopscale paused two Solana vaults after the Hylo attack",
+   "date": "2026-12-13T15:15:58+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Why Loopscale paused two Solana vaults after the Hylo attack",
+     "url": "https://cryptoslate.com/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack/",
+     "date": "2026-12-13T15:15:58+00:00",
+     "summary": "One vault was designed to lend USDC against assets tied to Hylo\u2019s Earn Pool, where the attack burned 9.86 million hyUSD. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T15:15:58+00:00",
+   "last_seen": "2026-12-13T15:15:58+00:00",
+   "summary": "One vault was designed to lend USDC against assets tied to Hylo\u2019s Earn Pool, where the attack burned 9.86 million hyUSD. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "security",
+    "solana",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "b6b8cc069c",
+   "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+   "date": "2026-12-13T15:01:03+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+     "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+     "date": "2026-12-13T15:01:03+00:00",
+     "summary": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T15:01:03+00:00",
+   "last_seen": "2026-12-13T15:01:03+00:00",
+   "summary": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
+   "tags": [
+    "bitcoin",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "095698e89f",
+   "title": "A Stanford robot learned to pour wine in 22 minutes and passed all 16 pouring tests",
+   "date": "2026-12-13T14:15:14+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "A Stanford robot learned to pour wine in 22 minutes and passed all 16 pouring tests",
+     "url": "https://cryptoslate.com/a-stanford-robot-learned-to-pour-wine-in-22-minutes-and-passed-all-16-pouring-tests/",
+     "date": "2026-12-13T14:15:14+00:00",
+     "summary": "A two-armed robot passed every paper-cutting and wine-pouring trial after live training, while needle threading exposed the limits of hand-guided corrections. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T14:15:14+00:00",
+   "last_seen": "2026-12-13T14:15:14+00:00",
+   "summary": "A two-armed robot passed every paper-cutting and wine-pouring trial after live training, while needle threading exposed the limits of hand-guided corrections. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in...",
+   "tags": [
+    "legal"
+   ]
+  },
+  {
+   "id": "3564b69274",
+   "title": "How a Bitcoin ETF can record an inflow without a new market purchase",
+   "date": "2026-12-13T13:15:39+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "How a Bitcoin ETF can record an inflow without a new market purchase",
+     "url": "https://cryptoslate.com/how-a-bitcoin-etf-can-record-an-inflow-without-a-new-market-purchase/",
+     "date": "2026-12-13T13:15:39+00:00",
+     "summary": "An indicative 1.7 BTC basket shows how eligible holders can exchange existing coins for new shares through an approved intermediary. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T13:15:39+00:00",
+   "last_seen": "2026-12-13T13:15:39+00:00",
+   "summary": "An indicative 1.7 BTC basket shows how eligible holders can exchange existing coins for new shares through an approved intermediary. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin",
+    "etfs",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "0d588746a5",
+   "title": "South Korea Clears KDAC to Broker Off-Exchange Crypto Trades",
+   "date": "2026-12-13T12:30:34+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "South Korea Clears KDAC to Broker Off-Exchange Crypto Trades",
+     "url": "https://thedefiant.io/converge/regulation/south-korea-clears-kdac-to-broker-off-exchange-crypto-trades",
+     "date": "2026-12-13T12:30:34+00:00",
+     "summary": "The custodian can arrange trades between existing clients through a trading desk and a bulletin board. Regulators say brokers must register even without an exchange-style matching system."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T12:30:34+00:00",
+   "last_seen": "2026-12-13T12:30:34+00:00",
+   "summary": "The custodian can arrange trades between existing clients through a trading desk and a bulletin board. Regulators say brokers must register even without an exchange-style matching system.",
+   "tags": []
+  },
+  {
+   "id": "02d84fed7e",
+   "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+   "date": "2026-12-13T12:15:00+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+     "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-13T12:15:00+00:00",
+     "summary": "\u201cFor the average citizen, online sports betting is inescapable,\u201d the report said."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T12:15:00+00:00",
+   "last_seen": "2026-12-13T12:15:00+00:00",
+   "summary": "\u201cFor the average citizen, online sports betting is inescapable,\u201d the report said.",
+   "tags": []
+  },
+  {
+   "id": "5f1cee7b8a",
+   "title": "XRP Ledger came days away from activating lending software that could double-charge borrowers",
+   "date": "2026-12-13T11:30:00+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "XRP Ledger came days away from activating lending software that could double-charge borrowers",
+     "url": "https://cryptoslate.com/xrp-ledger-lending-validator-vote/",
+     "date": "2026-12-13T11:30:00+00:00",
+     "summary": "Plans to launch built-in lending and shared asset vaults on the XRP Ledger are on hold after late-stage audits uncovered software bugs. Vaults were set to activate on Dec. 9, followed by institutional lending on Dec. 11, until validators pulled their support and stopped the..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T11:30:00+00:00",
+   "last_seen": "2026-12-13T11:30:00+00:00",
+   "summary": "Plans to launch built-in lending and shared asset vaults on the XRP Ledger are on hold after late-stage audits uncovered software bugs. Vaults were set to activate on Dec. 9, followed by institutional lending on Dec. 11, until validators pulled their support and stopped the...",
+   "tags": [
+    "defi"
+   ]
+  },
+  {
+   "id": "6078def814",
+   "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+   "date": "2026-12-13T10:11:00+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+     "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-13T10:11:00+00:00",
+     "summary": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T10:11:00+00:00",
+   "last_seen": "2026-12-13T10:11:00+00:00",
+   "summary": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "e4a569cf4c",
+   "title": "Testing a used Bitcoin mining rig can now cost more than the machine\u2019s wholesale price",
+   "date": "2026-12-13T08:30:56+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Testing a used Bitcoin mining rig can now cost more than the machine\u2019s wholesale price",
+     "url": "https://cryptoslate.com/bitcoin-mining-rigs-electricity-costs/",
+     "date": "2026-12-13T08:30:56+00:00",
+     "summary": "In November 2026, Luxor&#039;s ASIC hardware desk told CryptoSlate it completed a US bulk sale of 10,000 used Bitmain Antminer S19j Pro machines at roughly $38 apiece. Every Bitcoin mining rig is a purpose-built computer designed to run cryptographic lottery guesses competing..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T08:30:56+00:00",
+   "last_seen": "2026-12-13T08:30:56+00:00",
+   "summary": "In November 2026, Luxor&#039;s ASIC hardware desk told CryptoSlate it completed a US bulk sale of 10,000 used Bitmain Antminer S19j Pro machines at roughly $38 apiece. Every Bitcoin mining rig is a purpose-built computer designed to run cryptographic lottery guesses competing...",
+   "tags": [
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "06bc600140",
+   "title": "Kremlin-Backed A7 Took In $10.4 Billion in USDT, FT Says",
+   "date": "2026-12-13T06:52:24+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Kremlin-Backed A7 Took In $10.4 Billion in USDT, FT Says",
+     "url": "https://thedefiant.io/news/regulation/kremlin-backed-a7-took-in-10-4-billion-in-usdt-ft-says",
+     "date": "2026-12-13T06:52:24+00:00",
+     "summary": "The Financial Times traced six months of inflows to wallets controlled by the Russian fintech. The report says Tether froze six of the 169 wallets it identified."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T06:52:24+00:00",
+   "last_seen": "2026-12-13T06:52:24+00:00",
+   "summary": "The Financial Times traced six months of inflows to wallets controlled by the Russian fintech. The report says Tether froze six of the 169 wallets it identified.",
+   "tags": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "25d62466b2",
+   "title": "Conflux Plans Emergency Hard Fork After Block Disruption",
+   "date": "2026-12-13T04:43:53+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Conflux Plans Emergency Hard Fork After Block Disruption",
+     "url": "https://thedefiant.io/news/blockchains/conflux-plans-emergency-hard-fork-after-block-disruption",
+     "date": "2026-12-13T04:43:53+00:00",
+     "summary": "Upbit and Bithumb paused CFX deposits and withdrawals but kept trading open. For the half-hour ending at 11:30 p.m. ET, Upbit\u2019s CFX closing price was more than twice Bithumb\u2019s."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T04:43:53+00:00",
+   "last_seen": "2026-12-13T04:43:53+00:00",
+   "summary": "Upbit and Bithumb paused CFX deposits and withdrawals but kept trading open. For the half-hour ending at 11:30 p.m. ET, Upbit\u2019s CFX closing price was more than twice Bithumb\u2019s.",
+   "tags": [
+    "markets"
    ]
   },
   {
@@ -860,12 +1136,19 @@
      "url": "https://thedefiant.io/news/hacks/hylo-offers-10-bounty-to-recover-funds-from-exploit",
      "date": "2026-12-12T06:32:20+00:00",
      "summary": "The Solana protocol says its Earn Pool lost 9.86 million hyUSD and estimates the attacker netted $5.19 million."
+    },
+    {
+     "source": "Cointelegraph",
+     "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+     "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-13T07:07:00+00:00",
+     "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool."
     }
    ],
-   "score": 10,
+   "score": 20,
    "first_seen": "2026-12-12T06:32:20+00:00",
-   "last_seen": "2026-12-12T06:32:20+00:00",
-   "summary": "The Solana protocol says its Earn Pool lost 9.86 million hyUSD and estimates the attacker netted $5.19 million.",
+   "last_seen": "2026-12-13T07:07:00+00:00",
+   "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
    "tags": [
     "security",
     "solana"

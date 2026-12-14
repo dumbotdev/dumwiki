@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:10:57.651130+00:00",
+ "updated": "2026-12-14T06:31:17.301945+00:00",
  "events": [
   {
    "id": "f93eb0b7ef",
@@ -22,6 +22,394 @@
     "ai",
     "exchanges",
     "stablecoins"
+   ]
+  },
+  {
+   "id": "a919ddac01",
+   "title": "Bitcoin\u2019s forced selling is over, says analyst who called the crash from $126,000",
+   "date": "2026-12-14T06:29:54+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Bitcoin\u2019s forced selling is over, says analyst who called the crash from $126,000",
+     "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
+     "date": "2026-12-14T06:29:54+00:00",
+     "summary": "Renewed ETF inflows and declining implied volatility suggest the worst may be behind us, 10x Research said."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-14T06:29:54+00:00",
+   "last_seen": "2026-12-14T06:29:54+00:00",
+   "summary": "Renewed ETF inflows and declining implied volatility suggest the worst may be behind us, 10x Research said.",
+   "tags": [
+    "bitcoin",
+    "etfs",
+    "markets"
+   ]
+  },
+  {
+   "id": "642270d021",
+   "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
+   "date": "2026-12-14T05:16:13+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
+     "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
+     "date": "2026-12-14T05:16:13+00:00",
+     "summary": "BitGo CEO Mike Belshe warns that SHRINCS, a leading post-quantum proposal, could weaken Bitcoin by making wallet security depend on flawlessly tracking every one-time key."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-14T05:16:13+00:00",
+   "last_seen": "2026-12-14T05:16:13+00:00",
+   "summary": "BitGo CEO Mike Belshe warns that SHRINCS, a leading post-quantum proposal, could weaken Bitcoin by making wallet security depend on flawlessly tracking every one-time key.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "8f5ba48631",
+   "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
+   "date": "2026-12-14T04:34:37+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
+     "url": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
+     "date": "2026-12-14T04:34:37+00:00",
+     "summary": "The bitcoin OG received 3,901 BTC when the stack was valued at about $35.77 million in 2020., according to onchain data."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-14T04:34:37+00:00",
+   "last_seen": "2026-12-14T04:34:37+00:00",
+   "summary": "The bitcoin OG received 3,901 BTC when the stack was valued at about $35.77 million in 2020., according to onchain data.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "28a518e510",
+   "title": "Crypto.com Exchange to Delist WBTC at 10 p.m. ET Dec. 17",
+   "date": "2026-12-14T04:00:26+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Crypto.com Exchange to Delist WBTC at 10 p.m. ET Dec. 17",
+     "url": "https://thedefiant.io/news/tokens/crypto-com-exchange-to-delist-wbtc-at-10-p-m-et-dec-17",
+     "date": "2026-12-14T04:00:26+00:00",
+     "summary": "VVS Finance says Cronos holders can still deposit WBTC before the cutoff. Withdrawals are already disabled, and the exchange will convert remaining balances to bitcoin later."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-14T04:00:26+00:00",
+   "last_seen": "2026-12-14T04:00:26+00:00",
+   "summary": "VVS Finance says Cronos holders can still deposit WBTC before the cutoff. Withdrawals are already disabled, and the exchange will convert remaining balances to bitcoin later.",
+   "tags": [
+    "bitcoin",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "9188d3d7d9",
+   "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "date": "2026-12-14T02:25:13+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+     "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-14T02:25:13+00:00",
+     "summary": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-14T02:25:13+00:00",
+   "last_seen": "2026-12-14T02:25:13+00:00",
+   "summary": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "ce1eba9f7c",
+   "title": "Alibaba\u2019s HappyWan Tops Six AI Video Benchmarks",
+   "date": "2026-12-14T02:24:25+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Alibaba\u2019s HappyWan Tops Six AI Video Benchmarks",
+     "url": "https://thedefiant.io/frontier/ai/alibaba-s-happywan-tops-six-ai-video-benchmarks",
+     "date": "2026-12-14T02:24:25+00:00",
+     "summary": "Artificial Analysis found the biggest rank gain over Wan 3.0 in animating still images. Alibaba lists the same Singapore International rates for both standard models at 1080p."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-14T02:24:25+00:00",
+   "last_seen": "2026-12-14T02:24:25+00:00",
+   "summary": "Artificial Analysis found the biggest rank gain over Wan 3.0 in animating still images. Alibaba lists the same Singapore International rates for both standard models at 1080p.",
+   "tags": [
+    "ai",
+    "macro"
+   ]
+  },
+  {
+   "id": "e7b8692ad1",
+   "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+   "date": "2026-12-14T00:02:43+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+     "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-14T00:02:43+00:00",
+     "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-14T00:02:43+00:00",
+   "last_seen": "2026-12-14T00:02:43+00:00",
+   "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "81f94385fb",
+   "title": "Google Opens Gemini 4 to Outside Coding Agents in Ultra Pilot",
+   "date": "2026-12-13T23:43:58+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Google Opens Gemini 4 to Outside Coding Agents in Ultra Pilot",
+     "url": "https://thedefiant.io/frontier/ai/google-opens-gemini-4-to-outside-coding-agents-in-ultra-pilot",
+     "date": "2026-12-13T23:43:58+00:00",
+     "summary": "OpenClaw, OpenCode, Pi and four other tools share one monthly allowance that leaves subscribers\u2019 limits in Google\u2019s own apps untouched."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T23:43:58+00:00",
+   "last_seen": "2026-12-13T23:43:58+00:00",
+   "summary": "OpenClaw, OpenCode, Pi and four other tools share one monthly allowance that leaves subscribers\u2019 limits in Google\u2019s own apps untouched.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "0144d8a41d",
+   "title": "Vitalik \u2018not selling,\u2019 OG Bitcoin devs back urgent fork and P-521: Hodler\u2019s Digest",
+   "date": "2026-12-13T23:16:27+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Vitalik \u2018not selling,\u2019 OG Bitcoin devs back urgent fork and P-521: Hodler\u2019s Digest",
+     "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-13T23:16:27+00:00",
+     "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin\u2019s most important contributors stressed the need for speed and P-521."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T23:16:27+00:00",
+   "last_seen": "2026-12-13T23:16:27+00:00",
+   "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin\u2019s most important contributors stressed the need for speed and P-521.",
+   "tags": [
+    "ai",
+    "bitcoin",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "4e37d8af10",
+   "title": "Azure Storage Outage Persists as Microsoft Restores Servers",
+   "date": "2026-12-13T22:49:34+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Azure Storage Outage Persists as Microsoft Restores Servers",
+     "url": "https://thedefiant.io/frontier/infrastructure/azure-storage-outage-persists-as-microsoft-restores-servers",
+     "date": "2026-12-13T22:49:34+00:00",
+     "summary": "Microsoft\u2019s incident feed named 37 regions and listed virtual machines, databases and web apps among the affected services."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T22:49:34+00:00",
+   "last_seen": "2026-12-13T22:49:34+00:00",
+   "summary": "Microsoft\u2019s incident feed named 37 regions and listed virtual machines, databases and web apps among the affected services.",
+   "tags": []
+  },
+  {
+   "id": "10e596d96f",
+   "title": "Saylor hints at another bitcoin buy as Strategy\u2019s STRC buybacks top $2 billion this quarter",
+   "date": "2026-12-13T19:49:19+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Saylor hints at another bitcoin buy as Strategy\u2019s STRC buybacks top $2 billion this quarter",
+     "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+     "date": "2026-12-13T19:49:19+00:00",
+     "summary": "Nearly 92% of the money Strategy raised selling common stock in the week ending Dec. 6 went toward STRC buybacks."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T19:49:19+00:00",
+   "last_seen": "2026-12-13T19:49:19+00:00",
+   "summary": "Nearly 92% of the money Strategy raised selling common stock in the week ending Dec. 6 went toward STRC buybacks.",
+   "tags": [
+    "bitcoin",
+    "funding"
+   ]
+  },
+  {
+   "id": "c5a4c23a7e",
+   "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+   "date": "2026-12-13T19:30:00+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+     "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+     "date": "2026-12-13T19:30:00+00:00",
+     "summary": "The prediction market provider said new CFTC rules should send some of the legal cases it's involved in back to appellate courts, though multiple states have now asked the Supreme Court to step in."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T19:30:00+00:00",
+   "last_seen": "2026-12-13T19:30:00+00:00",
+   "summary": "The prediction market provider said new CFTC rules should send some of the legal cases it's involved in back to appellate courts, though multiple states have now asked the Supreme Court to step in.",
+   "tags": [
+    "legal",
+    "regulation"
+   ]
+  },
+  {
+   "id": "4e15bcaf9f",
+   "title": "LND moves closer to letting Bitcoin merchants reuse one Lightning QR code at checkout",
+   "date": "2026-12-13T18:30:58+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "LND moves closer to letting Bitcoin merchants reuse one Lightning QR code at checkout",
+     "url": "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/",
+     "date": "2026-12-13T18:30:58+00:00",
+     "summary": "The Dec. 9 merge enables BOLT 12 receiving in standard builds of the updated code, which has yet to appear in a published release. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T18:30:58+00:00",
+   "last_seen": "2026-12-13T18:30:58+00:00",
+   "summary": "The Dec. 9 merge enables BOLT 12 receiving in standard builds of the updated code, which has yet to appear in a published release. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "96a07df2db",
+   "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+   "date": "2026-12-13T17:56:09+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+     "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+     "date": "2026-12-13T17:56:09+00:00",
+     "summary": "The Wyoming bank backs deposits 1:1 with cash and short-term Treasuries to support around-the-clock payments."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T17:56:09+00:00",
+   "last_seen": "2026-12-13T17:56:09+00:00",
+   "summary": "The Wyoming bank backs deposits 1:1 with cash and short-term Treasuries to support around-the-clock payments.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "5ed4283be4",
+   "title": "Bitcoin\u2019s security scare raises a question for Wall Street\u2019s tokenized stocks",
+   "date": "2026-12-13T17:32:11+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Bitcoin\u2019s security scare raises a question for Wall Street\u2019s tokenized stocks",
+     "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+     "date": "2026-12-13T17:32:11+00:00",
+     "summary": "Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the same tech, and blockchains actually may have an edge."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T17:32:11+00:00",
+   "last_seen": "2026-12-13T17:32:11+00:00",
+   "summary": "Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the same tech, and blockchains actually may have an edge.",
+   "tags": [
+    "ai",
+    "bitcoin",
+    "funding"
+   ]
+  },
+  {
+   "id": "d07c0a6770",
+   "title": "Crypto exchanges publish billions in liquidations and leave their own earnings a mystery",
+   "date": "2026-12-13T17:30:03+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Crypto exchanges publish billions in liquidations and leave their own earnings a mystery",
+     "url": "https://cryptoslate.com/who-gets-money-crypto-liquidations/",
+     "date": "2026-12-13T17:30:03+00:00",
+     "summary": "When Bitcoin fell below $42,000 at the beginning of December, one trader on Binance had a $52 million position forcibly closed. According to Alphractal data, exchanges liquidated more than 832,000 positions worth over $7 billion on Dec. 3 and 4, and nearly $6 billion came from..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T17:30:03+00:00",
+   "last_seen": "2026-12-13T17:30:03+00:00",
+   "summary": "When Bitcoin fell below $42,000 at the beginning of December, one trader on Binance had a $52 million position forcibly closed. According to Alphractal data, exchanges liquidated more than 832,000 positions worth over $7 billion on Dec. 3 and 4, and nearly $6 billion came from...",
+   "tags": [
+    "bitcoin",
+    "exchanges",
+    "markets"
+   ]
+  },
+  {
+   "id": "82d79d42a1",
+   "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether\u2019s USDT in $10 billion scheme: FT",
+   "date": "2026-12-13T17:01:42+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether\u2019s USDT in $10 billion scheme: FT",
+     "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+     "date": "2026-12-13T17:01:42+00:00",
+     "summary": "A7 also ran a business where customers would bring stacks of cash to a Moscow skyscraper and get USDT in return."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T17:01:42+00:00",
+   "last_seen": "2026-12-13T17:01:42+00:00",
+   "summary": "A7 also ran a business where customers would bring stacks of cash to a Moscow skyscraper and get USDT in return.",
+   "tags": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "4ba782841d",
+   "title": "Why moving 340,526 Bitcoin may have said little about selling",
+   "date": "2026-12-13T16:15:34+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Why moving 340,526 Bitcoin may have said little about selling",
+     "url": "https://cryptoslate.com/why-moving-340526-bitcoin-may-have-said-little-about-selling/",
+     "date": "2026-12-13T16:15:34+00:00",
+     "summary": "The firm\u2019s adjustment puts the Dec. 6 reading at 41.9 million coin days, compared with the published 753.9 million. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-13T16:15:34+00:00",
+   "last_seen": "2026-12-13T16:15:34+00:00",
+   "summary": "The firm\u2019s adjustment puts the Dec. 6 reading at 41.9 million coin days, compared with the published 753.9 million. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin"
    ]
   },
   {

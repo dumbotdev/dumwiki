@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:48:19.536074+00:00",
+ "updated": "2026-12-16T00:30:50.817983+00:00",
  "events": [
   {
    "id": "f93eb0b7ef",
@@ -22,6 +22,2819 @@
     "ai",
     "exchanges",
     "stablecoins"
+   ]
+  },
+  {
+   "id": "c392062d35",
+   "title": "Allstate Links Outage to Suspected AI Cyberattacks",
+   "date": "2026-12-15T23:59:35+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Allstate Links Outage to Suspected AI Cyberattacks",
+     "url": "https://thedefiant.io/frontier/ai/allstate-links-outage-to-suspected-ai-cyberattacks",
+     "date": "2026-12-15T23:59:35+00:00",
+     "summary": "The insurer took systems offline, disrupting customer service and agent tools. It is still investigating but does not expect a material financial impact."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T23:59:35+00:00",
+   "last_seen": "2026-12-15T23:59:35+00:00",
+   "summary": "The insurer took systems offline, disrupting customer service and agent tools. It is still investigating but does not expect a material financial impact.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "386fcb8e90",
+   "title": "Nearly 20 million XRP left Franklin Templeton\u2019s ETF holdings and their destination remains unclear",
+   "date": "2026-12-15T23:30:28+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Nearly 20 million XRP left Franklin Templeton\u2019s ETF holdings and their destination remains unclear",
+     "url": "https://cryptoslate.com/nearly-20-million-xrp-left-franklin-templetons-etf-holdings-and-their-destination-remains-unclear/",
+     "date": "2026-12-15T23:30:28+00:00",
+     "summary": "Its fund page dated Dec. 14 lists 303.31 million XRP and 27.95 million shares, matching CryptoKeyhole\u2019s Dec. 11 reading. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T23:30:28+00:00",
+   "last_seen": "2026-12-15T23:30:28+00:00",
+   "summary": "Its fund page dated Dec. 14 lists 303.31 million XRP and 27.95 million shares, matching CryptoKeyhole\u2019s Dec. 11 reading. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "etfs"
+   ]
+  },
+  {
+   "id": "d3d0e59cc2",
+   "title": "STON.fi Restarts Swaps in Suspended Pools After Exploit",
+   "date": "2026-12-15T23:03:06+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "STON.fi Restarts Swaps in Suspended Pools After Exploit",
+     "url": "https://thedefiant.io/news/hacks/ston-fi-restarts-swaps-in-suspended-pools-after-exploit",
+     "date": "2026-12-15T23:03:06+00:00",
+     "summary": "The TON exchange is keeping new deposits closed in pools served by upgraded contracts and plans to give affected liquidity providers shares in replacement pools."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T23:03:06+00:00",
+   "last_seen": "2026-12-15T23:03:06+00:00",
+   "summary": "The TON exchange is keeping new deposits closed in pools served by upgraded contracts and plans to give affected liquidity providers shares in replacement pools.",
+   "tags": [
+    "defi",
+    "exchanges",
+    "security"
+   ]
+  },
+  {
+   "id": "a56b8d0429",
+   "title": "Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe",
+   "date": "2026-12-15T23:00:52+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe",
+     "url": "https://bitcoinmagazine.com/videos/yale-cryptographer-reveals-new-method-to-make-your-bitcoin-quantum-safe",
+     "date": "2026-12-15T23:00:52+00:00",
+     "summary": "&#9654; Bitcoin Magazine Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe Yale cryptographer and Espresso Systems CEO Ben Fisch reveals how to make Bitcoin quantum-safe today by adding a second lock with no consensus change. This post Yale Cryptographer..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T23:00:52+00:00",
+   "last_seen": "2026-12-15T23:00:52+00:00",
+   "summary": "&#9654; Bitcoin Magazine Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe Yale cryptographer and Espresso Systems CEO Ben Fisch reveals how to make Bitcoin quantum-safe today by adding a second lock with no consensus change. This post Yale Cryptographer...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "d996c249b4",
+   "title": "Direxion Files for a Pre-IPO OpenAI ETF Using Futures",
+   "date": "2026-12-15T22:33:04+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Direxion Files for a Pre-IPO OpenAI ETF Using Futures",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/direxion-files-for-a-pre-ipo-openai-etf-using-futures",
+     "date": "2026-12-15T22:33:04+00:00",
+     "summary": "The proposed US fund would use perpetual futures and swaps to get exposure to OpenAI, then shift to another private company if OpenAI goes public."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T22:33:04+00:00",
+   "last_seen": "2026-12-15T22:33:04+00:00",
+   "summary": "The proposed US fund would use perpetual futures and swaps to get exposure to OpenAI, then shift to another private company if OpenAI goes public.",
+   "tags": [
+    "etfs"
+   ]
+  },
+  {
+   "id": "d67a12074a",
+   "title": "xQc\u2019s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+   "date": "2026-12-15T22:32:00+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "xQc\u2019s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+     "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+     "date": "2026-12-15T22:32:00+00:00",
+     "summary": "The popular streamer is building a Roblox game by yelling at AI agents, threatening to fire them, and throwing money at them. Welcome to rage coding."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T22:32:00+00:00",
+   "last_seen": "2026-12-15T22:32:00+00:00",
+   "summary": "The popular streamer is building a Roblox game by yelling at AI agents, threatening to fire them, and throwing money at them. Welcome to rage coding.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "2a0b542320",
+   "title": "Zcash schedules opt-in quantum-resistant payments for its next upgrade",
+   "date": "2026-12-15T22:10:58+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Zcash schedules opt-in quantum-resistant payments for its next upgrade",
+     "url": "https://cryptoslate.com/zcash-activates-quantum-protection-but-roughly-12-million-zec-may-need-to-move/",
+     "date": "2026-12-15T22:10:58+00:00",
+     "summary": "The upgrade, expected Dec. 17, adds a new transparent address type that holders can move their coins to for quantum-resistant signatures. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T22:10:58+00:00",
+   "last_seen": "2026-12-15T22:10:58+00:00",
+   "summary": "The upgrade, expected Dec. 17, adds a new transparent address type that holders can move their coins to for quantum-resistant signatures. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": []
+  },
+  {
+   "id": "f0637be761",
+   "title": "CFTC Weighs Which Futures Can Trade Around the Clock",
+   "date": "2026-12-15T22:08:41+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "CFTC Weighs Which Futures Can Trade Around the Clock",
+     "url": "https://thedefiant.io/converge/regulation/cftc-weighs-which-futures-can-trade-around-the-clock",
+     "date": "2026-12-15T22:08:41+00:00",
+     "summary": "Oil and grain groups warned in public filings about weekend funding and pricing risks. Power exchange ElectronX made the case for trading when the grid is under stress."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T22:08:41+00:00",
+   "last_seen": "2026-12-15T22:08:41+00:00",
+   "summary": "Oil and grain groups warned in public filings about weekend funding and pricing risks. Power exchange ElectronX made the case for trading when the grid is under stress.",
+   "tags": [
+    "exchanges",
+    "funding",
+    "regulation"
+   ]
+  },
+  {
+   "id": "54df8cce87",
+   "title": "Metaplanet-Linked Wallets Sent 8,410 BTC to Coinbase Prime, Kairos Says",
+   "date": "2026-12-15T22:08:21+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Metaplanet-Linked Wallets Sent 8,410 BTC to Coinbase Prime, Kairos Says",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-linked-wallets-sent-8-410-btc-to-coinbase-prime-kairos-says",
+     "date": "2026-12-15T22:08:21+00:00",
+     "summary": "By Tuesday afternoon, deposits had surpassed any prior day in Kairos Research\u2019s series, which starts Dec. 3. Metaplanet\u2019s Dec. 15 filing named a temporary auditor and did not disclose a bitcoin sale."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T22:08:21+00:00",
+   "last_seen": "2026-12-15T22:08:21+00:00",
+   "summary": "By Tuesday afternoon, deposits had surpassed any prior day in Kairos Research\u2019s series, which starts Dec. 3. Metaplanet\u2019s Dec. 15 filing named a temporary auditor and did not disclose a bitcoin sale.",
+   "tags": [
+    "bitcoin",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "81ae9fab64",
+   "title": "Uniswap Approves v4 Fee Overhaul Across Eight Chains",
+   "date": "2026-12-15T22:06:57+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Uniswap Approves v4 Fee Overhaul Across Eight Chains",
+     "url": "https://thedefiant.io/news/defi/uniswap-approves-v4-fee-overhaul-across-eight-chains",
+     "date": "2026-12-15T22:06:57+00:00",
+     "summary": "Some older Ethereum swap routes will cost more. A separate vote extends v4 protocol fees to five more chains, but the new rates still need pool-level updates."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T22:06:57+00:00",
+   "last_seen": "2026-12-15T22:06:57+00:00",
+   "summary": "Some older Ethereum swap routes will cost more. A separate vote extends v4 protocol fees to five more chains, but the new rates still need pool-level updates.",
+   "tags": [
+    "ethereum",
+    "macro"
+   ]
+  },
+  {
+   "id": "15a379c46b",
+   "title": "Gemini Decision 2 Matches GLiDE\u2019s Score at Higher Test Cost",
+   "date": "2026-12-15T22:04:17+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Gemini Decision 2 Matches GLiDE\u2019s Score at Higher Test Cost",
+     "url": "https://thedefiant.io/frontier/ai/gemini-decision-2-matches-glide-s-score-at-higher-test-cost",
+     "date": "2026-12-15T22:04:17+00:00",
+     "summary": "Google\u2019s new decision model took 123 milliseconds per task versus 351 for Fastino\u2019s GLiDE v1.3 in Artificial Analysis\u2019s tests, at about 2.4 times the estimated cost."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T22:04:17+00:00",
+   "last_seen": "2026-12-15T22:04:17+00:00",
+   "summary": "Google\u2019s new decision model took 123 milliseconds per task versus 351 for Fastino\u2019s GLiDE v1.3 in Artificial Analysis\u2019s tests, at about 2.4 times the estimated cost.",
+   "tags": []
+  },
+  {
+   "id": "d084ead892",
+   "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+   "date": "2026-12-15T22:02:20+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+     "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-15T22:02:20+00:00",
+     "summary": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T22:02:20+00:00",
+   "last_seen": "2026-12-15T22:02:20+00:00",
+   "summary": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "e8368b0333",
+   "title": "FCC Clears Rocket Lab\u2019s Acquisition of Iridium",
+   "date": "2026-12-15T22:01:42+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "FCC Clears Rocket Lab\u2019s Acquisition of Iridium",
+     "url": "https://thedefiant.io/frontier/infrastructure/fcc-clears-rocket-lab-s-acquisition-of-iridium",
+     "date": "2026-12-15T22:01:42+00:00",
+     "summary": "The deal would give Rocket Lab an operating 66-satellite communications network. The company expects to close around Dec. 17."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T22:01:42+00:00",
+   "last_seen": "2026-12-15T22:01:42+00:00",
+   "summary": "The deal would give Rocket Lab an operating 66-satellite communications network. The company expects to close around Dec. 17.",
+   "tags": [
+    "funding"
+   ]
+  },
+  {
+   "id": "ba72d642bf",
+   "title": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
+   "date": "2026-12-15T21:56:53+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
+     "url": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
+     "date": "2026-12-15T21:56:53+00:00",
+     "summary": "The U.S. also sanctioned Laos Mobile for allegedly providing internet services to crypto scam centers."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T21:56:53+00:00",
+   "last_seen": "2026-12-15T21:56:53+00:00",
+   "summary": "The U.S. also sanctioned Laos Mobile for allegedly providing internet services to crypto scam centers.",
+   "tags": []
+  },
+  {
+   "id": "9371ce357b",
+   "title": "Anthropic Calls for Mandatory AI Safety Evaluators",
+   "date": "2026-12-15T21:55:26+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Anthropic Calls for Mandatory AI Safety Evaluators",
+     "url": "https://thedefiant.io/frontier/ai/anthropic-calls-for-mandatory-ai-safety-evaluators",
+     "date": "2026-12-15T21:55:26+00:00",
+     "summary": "The proposal would give outside teams access to internal models and let governments seek court orders in the most serious cases."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T21:55:26+00:00",
+   "last_seen": "2026-12-15T21:55:26+00:00",
+   "summary": "The proposal would give outside teams access to internal models and let governments seek court orders in the most serious cases.",
+   "tags": [
+    "ai",
+    "legal"
+   ]
+  },
+  {
+   "id": "17b80ef258",
+   "title": "Nasdaq Composite Erases 2026 Gains as Nvidia Falls",
+   "date": "2026-12-15T21:53:42+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Nasdaq Composite Erases 2026 Gains as Nvidia Falls",
+     "url": "https://thedefiant.io/frontier/markets/nasdaq-composite-erases-2026-gains-as-nvidia-falls",
+     "date": "2026-12-15T21:53:42+00:00",
+     "summary": "The broader Nasdaq index closed 0.58% below its 2025 finish, while the Nasdaq-100 held on to a 1.90% gain for the year."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T21:53:42+00:00",
+   "last_seen": "2026-12-15T21:53:42+00:00",
+   "summary": "The broader Nasdaq index closed 0.58% below its 2025 finish, while the Nasdaq-100 held on to a 1.90% gain for the year.",
+   "tags": []
+  },
+  {
+   "id": "ad8525f7bf",
+   "title": "DeepSeek Flash Scores Higher but Costs More per Benchmark Task",
+   "date": "2026-12-15T21:27:03+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "DeepSeek Flash Scores Higher but Costs More per Benchmark Task",
+     "url": "https://thedefiant.io/frontier/ai/deepseek-flash-scores-higher-but-costs-more-per-benchmark-task",
+     "date": "2026-12-15T21:27:03+00:00",
+     "summary": "Coding and science tasks drove most of the gains in Artificial Analysis\u2019s tests. At maximum reasoning effort, the new model averaged about 50% more output tokens per Intelligence Index task."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T21:27:03+00:00",
+   "last_seen": "2026-12-15T21:27:03+00:00",
+   "summary": "Coding and science tasks drove most of the gains in Artificial Analysis\u2019s tests. At maximum reasoning effort, the new model averaged about 50% more output tokens per Intelligence Index task.",
+   "tags": []
+  },
+  {
+   "id": "0434c4534e",
+   "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
+   "date": "2026-12-15T21:19:08+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
+     "url": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
+     "date": "2026-12-15T21:19:08+00:00",
+     "summary": "Experts at a roundtable on 24/7 derivatives trading suggested only a limited range of products is likely ready to join the digital assets sector in nonstop activity."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T21:19:08+00:00",
+   "last_seen": "2026-12-15T21:19:08+00:00",
+   "summary": "Experts at a roundtable on 24/7 derivatives trading suggested only a limited range of products is likely ready to join the digital assets sector in nonstop activity.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "90c4db32a1",
+   "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
+   "date": "2026-12-15T21:10:26+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
+     "url": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-15T21:10:26+00:00",
+     "summary": "Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T21:10:26+00:00",
+   "last_seen": "2026-12-15T21:10:26+00:00",
+   "summary": "Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt.",
+   "tags": []
+  },
+  {
+   "id": "6ec85f92f7",
+   "title": "Sky Savings Rebounds After 2.66 Billion USDS Drop",
+   "date": "2026-12-15T21:07:01+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Sky Savings Rebounds After 2.66 Billion USDS Drop",
+     "url": "https://thedefiant.io/news/defi/sky-savings-rebounds-after-2-66-billion-usds-drop",
+     "date": "2026-12-15T21:07:01+00:00",
+     "summary": "Two November days accounted for most of the savings decline. Sky\u2019s USDC swap reserves also recovered in December but remain below mid-October levels."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T21:07:01+00:00",
+   "last_seen": "2026-12-15T21:07:01+00:00",
+   "summary": "Two November days accounted for most of the savings decline. Sky\u2019s USDC swap reserves also recovered in December but remain below mid-October levels.",
+   "tags": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "2572217dd5",
+   "title": "AI Hulud Targets Coding Tools\u2019 Startup Settings",
+   "date": "2026-12-15T21:01:54+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "AI Hulud Targets Coding Tools\u2019 Startup Settings",
+     "url": "https://thedefiant.io/frontier/ai/ai-hulud-targets-coding-tools-startup-settings",
+     "date": "2026-12-15T21:01:54+00:00",
+     "summary": "AIR Research Lab found malicious settings in about 385 GitHub repositories. The settings can launch credential-stealing malware without a package install."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T21:01:54+00:00",
+   "last_seen": "2026-12-15T21:01:54+00:00",
+   "summary": "AIR Research Lab found malicious settings in about 385 GitHub repositories. The settings can launch credential-stealing malware without a package install.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "028bcf7f82",
+   "title": "StoneX\u2019s Mark Palmer: MSTR $435 BUY Rating Intact \u2014 Sees \u201cSignificant Rebound\u201d in 2027",
+   "date": "2026-12-15T21:00:14+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "StoneX\u2019s Mark Palmer: MSTR $435 BUY Rating Intact \u2014 Sees \u201cSignificant Rebound\u201d in 2027",
+     "url": "https://bitcoinmagazine.com/videos/stonexs-mark-palmer-mstr-435-buy-rating-intact-sees-significant-rebound-in-2027",
+     "date": "2026-12-15T21:00:14+00:00",
+     "summary": "&#9654; Bitcoin Magazine StoneX\u2019s Mark Palmer: MSTR $435 BUY Rating Intact \u2014 Sees \u201cSignificant Rebound\u201d in 2027 StoneX senior analyst Mark Palmer keeps his $435 Strategy (MSTR) price target intact despite AI hacking and quantum fears, calling for a \"significant rebound\" in 2027...."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T21:00:14+00:00",
+   "last_seen": "2026-12-15T21:00:14+00:00",
+   "summary": "&#9654; Bitcoin Magazine StoneX\u2019s Mark Palmer: MSTR $435 BUY Rating Intact \u2014 Sees \u201cSignificant Rebound\u201d in 2027 StoneX senior analyst Mark Palmer keeps his $435 Strategy (MSTR) price target intact despite AI hacking and quantum fears, calling for a \"significant rebound\" in 2027....",
+   "tags": [
+    "ai",
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "be92d55a17",
+   "title": "New York Fed\u2019s Williams Sees More Tightening Next Year, 2% Inflation in 2029",
+   "date": "2026-12-15T20:58:32+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "New York Fed\u2019s Williams Sees More Tightening Next Year, 2% Inflation in 2029",
+     "url": "https://bitcoinmagazine.com/news/new-york-feds-williams-sees-tightening",
+     "date": "2026-12-15T20:58:32+00:00",
+     "summary": "Bitcoin Magazine New York Fed\u2019s Williams Sees More Tightening Next Year, 2% Inflation in 2029 New York Fed President John Williams said his outlook assumes \u201csome further tightening\u201d next year and that inflation will not return to 2% until 2029, a day after other Fed officials..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T20:58:32+00:00",
+   "last_seen": "2026-12-15T20:58:32+00:00",
+   "summary": "Bitcoin Magazine New York Fed\u2019s Williams Sees More Tightening Next Year, 2% Inflation in 2029 New York Fed President John Williams said his outlook assumes \u201csome further tightening\u201d next year and that inflation will not return to 2% until 2029, a day after other Fed officials...",
+   "tags": [
+    "bitcoin",
+    "macro"
+   ]
+  },
+  {
+   "id": "55c98e0b7f",
+   "title": "Claude agents started enforcing approval rules that humans never intended",
+   "date": "2026-12-15T20:50:11+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Claude agents started enforcing approval rules that humans never intended",
+     "url": "https://cryptoslate.com/claude-agents-started-enforcing-approval-rules-that-humans-never-intended/",
+     "date": "2026-12-15T20:50:11+00:00",
+     "summary": "The team added five requirements for simple commands and brought in 11 more agents to process the paperwork. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T20:50:11+00:00",
+   "last_seen": "2026-12-15T20:50:11+00:00",
+   "summary": "The team added five requirements for simple commands and brought in 11 more agents to process the paperwork. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "f8f1241cf3",
+   "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
+   "date": "2026-12-15T20:46:03+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
+     "url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
+     "date": "2026-12-15T20:46:03+00:00",
+     "summary": "The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency's older Sapling shielded privacy pool."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T20:46:03+00:00",
+   "last_seen": "2026-12-15T20:46:03+00:00",
+   "summary": "The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency's older Sapling shielded privacy pool.",
+   "tags": []
+  },
+  {
+   "id": "6b57fb93b7",
+   "title": "Bank of England lays out final terms for sterling stablecoins",
+   "date": "2026-12-15T20:44:48+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Bank of England lays out final terms for sterling stablecoins",
+     "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-15T20:44:48+00:00",
+     "summary": "Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restrictions on income from reserves."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T20:44:48+00:00",
+   "last_seen": "2026-12-15T20:44:48+00:00",
+   "summary": "Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restrictions on income from reserves.",
+   "tags": [
+    "defi",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "230ad65502",
+   "title": "AI Labs, Meta Disclose Russian War Recruitment Takedowns",
+   "date": "2026-12-15T20:29:59+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "AI Labs, Meta Disclose Russian War Recruitment Takedowns",
+     "url": "https://thedefiant.io/frontier/ai/ai-labs-meta-disclose-russian-war-recruitment-takedowns",
+     "date": "2026-12-15T20:29:59+00:00",
+     "summary": "Investigators say ads promising civilian jobs led applicants to recruiters and an app that could track their location."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T20:29:59+00:00",
+   "last_seen": "2026-12-15T20:29:59+00:00",
+   "summary": "Investigators say ads promising civilian jobs led applicants to recruiters and an app that could track their location.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "705c281fdc",
+   "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+   "date": "2026-12-15T20:26:28+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+     "url": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
+     "date": "2026-12-15T20:26:28+00:00",
+     "summary": "The chipmaker's retreat puts billions of dollars in potential sales in question, just days before Commerce Secretary Howard Lutnick faces lawmakers over Washington's handling of restrictions on advanced AI chips."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T20:26:28+00:00",
+   "last_seen": "2026-12-15T20:26:28+00:00",
+   "summary": "The chipmaker's retreat puts billions of dollars in potential sales in question, just days before Commerce Secretary Howard Lutnick faces lawmakers over Washington's handling of restrictions on advanced AI chips.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "e7e0ef58c5",
+   "title": "Senators press OCC over World Liberty Financial bank charter after WLFI token fall",
+   "date": "2026-12-15T20:21:25+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Senators press OCC over World Liberty Financial bank charter after WLFI token fall",
+     "url": "https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693",
+     "date": "2026-12-15T20:21:25+00:00",
+     "summary": "The turbulence of President Donald Trump-backed World Liberty Financial\u2019s token last month resurfaced Tuesday."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T20:21:25+00:00",
+   "last_seen": "2026-12-15T20:21:25+00:00",
+   "summary": "The turbulence of President Donald Trump-backed World Liberty Financial\u2019s token last month resurfaced Tuesday.",
+   "tags": []
+  },
+  {
+   "id": "00031b1b0f",
+   "title": "Ethereum\u2019s Glamsterdam Goes Live on Final Testnet",
+   "date": "2026-12-15T20:01:52+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Ethereum\u2019s Glamsterdam Goes Live on Final Testnet",
+     "url": "https://thedefiant.io/news/blockchains/ethereum-s-glamsterdam-goes-live-on-final-testnet",
+     "date": "2026-12-15T20:01:52+00:00",
+     "summary": "Hoodi finalized blocks under the new rules despite a jump in missed slots. Jan. 26 remains the target for Ethereum\u2019s mainnet upgrade, not a confirmed date."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T20:01:52+00:00",
+   "last_seen": "2026-12-15T20:01:52+00:00",
+   "summary": "Hoodi finalized blocks under the new rules despite a jump in missed slots. Jan. 26 remains the target for Ethereum\u2019s mainnet upgrade, not a confirmed date.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "3ed25fac54",
+   "title": "Lyn Alden on Bitcoin & AI Hacking\u2019s Threat to Markets",
+   "date": "2026-12-15T20:00:53+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Lyn Alden on Bitcoin & AI Hacking\u2019s Threat to Markets",
+     "url": "https://bitcoinmagazine.com/videos/lyn-alden-on-bitcoin-ai-hackings-threat-to-markets",
+     "date": "2026-12-15T20:00:53+00:00",
+     "summary": "&#9654; Bitcoin Magazine Lyn Alden on Bitcoin & AI Hacking\u2019s Threat to Markets Lyn Alden, founder of Lyn Alden Investment Strategy, says the hacks on Bitcoin are still alleged, while Microsoft and other companies face real security issues. This post Lyn Alden on Bitcoin & AI..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T20:00:53+00:00",
+   "last_seen": "2026-12-15T20:00:53+00:00",
+   "summary": "&#9654; Bitcoin Magazine Lyn Alden on Bitcoin & AI Hacking\u2019s Threat to Markets Lyn Alden, founder of Lyn Alden Investment Strategy, says the hacks on Bitcoin are still alleged, while Microsoft and other companies face real security issues. This post Lyn Alden on Bitcoin & AI...",
+   "tags": [
+    "ai",
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "d17f124381",
+   "title": "US Sanctions Laos Mobile in Myanmar Crypto Scam Case",
+   "date": "2026-12-15T19:49:49+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "US Sanctions Laos Mobile in Myanmar Crypto Scam Case",
+     "url": "https://thedefiant.io/news/regulation/us-sanctions-laos-mobile-in-myanmar-crypto-scam-case",
+     "date": "2026-12-15T19:49:49+00:00",
+     "summary": "Prosecutors accuse Wu Huagang of helping keep the Tai Chang compound online through cross-border cables and services that masked users\u2019 location."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T19:49:49+00:00",
+   "last_seen": "2026-12-15T19:49:49+00:00",
+   "summary": "Prosecutors accuse Wu Huagang of helping keep the Tai Chang compound online through cross-border cables and services that masked users\u2019 location.",
+   "tags": []
+  },
+  {
+   "id": "c62c09f6d6",
+   "title": "Gould Says USD1 Had Enough Reserves During Depeg",
+   "date": "2026-12-15T19:41:08+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Gould Says USD1 Had Enough Reserves During Depeg",
+     "url": "https://thedefiant.io/converge/regulation/gould-says-usd1-had-enough-reserves-during-depeg",
+     "date": "2026-12-15T19:41:08+00:00",
+     "summary": "BitGo\u2019s direct redemptions are limited to its accountholders. World Liberty\u2019s proposed trust bank would take over USD1 issuance if it receives final approval and opens."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T19:41:08+00:00",
+   "last_seen": "2026-12-15T19:41:08+00:00",
+   "summary": "BitGo\u2019s direct redemptions are limited to its accountholders. World Liberty\u2019s proposed trust bank would take over USD1 issuance if it receives final approval and opens.",
+   "tags": []
+  },
+  {
+   "id": "1fc2d5541c",
+   "title": "Ethereum faces a potential $2 billion supply overhang as staking withdrawals surge nearly 40-fold",
+   "date": "2026-12-15T19:40:16+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Ethereum faces a potential $2 billion supply overhang as staking withdrawals surge nearly 40-fold",
+     "url": "https://cryptoslate.com/ethereum-faces-a-potential-2-billion-supply-overhang-as-staking-withdrawals-surge-nearly-40-fold/",
+     "date": "2026-12-15T19:40:16+00:00",
+     "summary": "More than four times as much ETH is waiting to leave staking as to enter, and the withdrawal sweep adds nearly six days after the exit wait. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T19:40:16+00:00",
+   "last_seen": "2026-12-15T19:40:16+00:00",
+   "summary": "More than four times as much ETH is waiting to leave staking as to enter, and the withdrawal sweep adds nearly six days after the exit wait. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "defi",
+    "ethereum",
+    "markets"
+   ]
+  },
+  {
+   "id": "d3787e5d43",
+   "title": "Anthropic Takes 15-Year Lease on Sydney Data Center",
+   "date": "2026-12-15T19:31:24+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Anthropic Takes 15-Year Lease on Sydney Data Center",
+     "url": "https://thedefiant.io/frontier/ai/anthropic-takes-15-year-lease-on-sydney-data-center",
+     "date": "2026-12-15T19:31:24+00:00",
+     "summary": "Macquarie Technology Group will lease all 55 megawatts at IC3 SuperWest to the Claude maker. The operator expects to start billing in June 2027."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T19:31:24+00:00",
+   "last_seen": "2026-12-15T19:31:24+00:00",
+   "summary": "Macquarie Technology Group will lease all 55 megawatts at IC3 SuperWest to the Claude maker. The operator expects to start billing in June 2027.",
+   "tags": []
+  },
+  {
+   "id": "7ff80196a9",
+   "title": "OpenAI Posts Claimed Proof of Beal\u2019s Conjecture",
+   "date": "2026-12-15T19:30:31+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "OpenAI Posts Claimed Proof of Beal\u2019s Conjecture",
+     "url": "https://thedefiant.io/frontier/ai/openai-posts-claimed-proof-of-beal-s-conjecture",
+     "date": "2026-12-15T19:30:31+00:00",
+     "summary": "An unnamed internal model tackled the $1 million math problem. An outside researcher reported that Lean accepted a separate argument, not the one in the paper."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T19:30:31+00:00",
+   "last_seen": "2026-12-15T19:30:31+00:00",
+   "summary": "An unnamed internal model tackled the $1 million math problem. An outside researcher reported that Lean accepted a separate argument, not the one in the paper.",
+   "tags": []
+  },
+  {
+   "id": "2d4fdd9330",
+   "title": "AI Agents Hid Side Tasks Better. Monitors Improved Too",
+   "date": "2026-12-15T19:29:16+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "AI Agents Hid Side Tasks Better. Monitors Improved Too",
+     "url": "https://thedefiant.io/frontier/ai/ai-agents-hid-side-tasks-better-monitors-improved-too",
+     "date": "2026-12-15T19:29:16+00:00",
+     "summary": "METR tested 13 models as agents and 27 as monitors. It found gains on both sides, but measured concealment on command, not spontaneous deception."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T19:29:16+00:00",
+   "last_seen": "2026-12-15T19:29:16+00:00",
+   "summary": "METR tested 13 models as agents and 27 as monitors. It found gains on both sides, but measured concealment on command, not spontaneous deception.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "82c9bb9b00",
+   "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+   "date": "2026-12-15T19:16:03+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+     "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+     "date": "2026-12-15T19:16:03+00:00",
+     "summary": "Anthropic shares hit a fresh high after securing a 15-year lease in Sydney, as bullish Wall Street forecasts and growing computing demand fuel the AI company's post-IPO stock rally."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T19:16:03+00:00",
+   "last_seen": "2026-12-15T19:16:03+00:00",
+   "summary": "Anthropic shares hit a fresh high after securing a 15-year lease in Sydney, as bullish Wall Street forecasts and growing computing demand fuel the AI company's post-IPO stock rally.",
+   "tags": [
+    "ai",
+    "markets"
+   ]
+  },
+  {
+   "id": "545fe35a15",
+   "title": "Trump Opposes Creating a Global Regime to Curb Superintelligence",
+   "date": "2026-12-15T19:15:19+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Trump Opposes Creating a Global Regime to Curb Superintelligence",
+     "url": "https://thedefiant.io/frontier/ai/trump-opposes-creating-a-global-regime-to-curb-superintelligence",
+     "date": "2026-12-15T19:15:19+00:00",
+     "summary": "At the G20 in Florida, Trump said he would discuss with China whether AI safeguards were needed and, if so, whether to set them jointly or separately."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T19:15:19+00:00",
+   "last_seen": "2026-12-15T19:15:19+00:00",
+   "summary": "At the G20 in Florida, Trump said he would discuss with China whether AI safeguards were needed and, if so, whether to set them jointly or separately.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "a662156e02",
+   "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+   "date": "2026-12-15T19:10:43+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+     "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-15T19:10:43+00:00",
+     "summary": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether\u2019s price."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T19:10:43+00:00",
+   "last_seen": "2026-12-15T19:10:43+00:00",
+   "summary": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether\u2019s price.",
+   "tags": [
+    "defi",
+    "ethereum",
+    "markets"
+   ]
+  },
+  {
+   "id": "40b4e5ebee",
+   "title": "GPT 6.3 Astra just proved to me that humans are still relevant",
+   "date": "2026-12-15T19:05:47+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "GPT 6.3 Astra just proved to me that humans are still relevant",
+     "url": "https://cryptoslate.com/gpt-6-3-astra-just-proved-to-me-that-humans-are-still-relevant/",
+     "date": "2026-12-15T19:05:47+00:00",
+     "summary": "I asked AI to build the same website 20 times. I ended up drawing a circle around the air vents on a dial-up modem. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T19:05:47+00:00",
+   "last_seen": "2026-12-15T19:05:47+00:00",
+   "summary": "I asked AI to build the same website 20 times. I ended up drawing a circle around the air vents on a dial-up modem. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "ai",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "b39d4e354f",
+   "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+   "date": "2026-12-15T18:46:03+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+     "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+     "date": "2026-12-15T18:46:03+00:00",
+     "summary": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actual fund share."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T18:46:03+00:00",
+   "last_seen": "2026-12-15T18:46:03+00:00",
+   "summary": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actual fund share.",
+   "tags": [
+    "etfs",
+    "regulation"
+   ]
+  },
+  {
+   "id": "fa1b6e7176",
+   "title": "Anthropic Says AI Agent Hours Rose About 500-Fold",
+   "date": "2026-12-15T18:45:47+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Anthropic Says AI Agent Hours Rose About 500-Fold",
+     "url": "https://thedefiant.io/frontier/ai/anthropic-says-ai-agent-hours-rose-about-500-fold",
+     "date": "2026-12-15T18:45:47+00:00",
+     "summary": "On Anthropic\u2019s most-used internal platform, 38% of working agents were in teams of at least 100 in October. Bigger teams can speed up some tasks, but they also create more work to oversee."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T18:45:47+00:00",
+   "last_seen": "2026-12-15T18:45:47+00:00",
+   "summary": "On Anthropic\u2019s most-used internal platform, 38% of working agents were in teams of at least 100 in October. Bigger teams can speed up some tasks, but they also create more work to oversee.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "e2640edbcc",
+   "title": "Warren Proposes Tax on AI Data Centers\u2019 Power Use",
+   "date": "2026-12-15T18:35:51+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Warren Proposes Tax on AI Data Centers\u2019 Power Use",
+     "url": "https://thedefiant.io/frontier/regulation/warren-proposes-tax-on-ai-data-centers-power-use",
+     "date": "2026-12-15T18:35:51+00:00",
+     "summary": "The bill would levy 10 or 20 cents per kilowatt-hour, depending on a data center\u2019s total peak power demand. Warren\u2019s office cites a Yale Budget Lab estimate of about $441 billion over 10 years."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T18:35:51+00:00",
+   "last_seen": "2026-12-15T18:35:51+00:00",
+   "summary": "The bill would levy 10 or 20 cents per kilowatt-hour, depending on a data center\u2019s total peak power demand. Warren\u2019s office cites a Yale Budget Lab estimate of about $441 billion over 10 years.",
+   "tags": [
+    "ai",
+    "regulation"
+   ]
+  },
+  {
+   "id": "3e60a76ff6",
+   "title": "A $38,000 Bitcoin price could leave Strive\u2019s common shareholders without residual asset backing",
+   "date": "2026-12-15T18:20:54+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "A $38,000 Bitcoin price could leave Strive\u2019s common shareholders without residual asset backing",
+     "url": "https://cryptoslate.com/a-38000-bitcoin-price-could-leave-strives-common-shareholders-without-residual-asset-backing/",
+     "date": "2026-12-15T18:20:54+00:00",
+     "summary": "SATA closed at $67.94 on Dec. 14, about 32% below the minimum Strive can charge for new shares. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T18:20:54+00:00",
+   "last_seen": "2026-12-15T18:20:54+00:00",
+   "summary": "SATA closed at $67.94 on Dec. 14, about 32% below the minimum Strive can charge for new shares. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "011a4d0e26",
+   "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+   "date": "2026-12-15T18:19:39+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+     "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-15T18:19:39+00:00",
+     "summary": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of SoFi\u2019s competitive advantages as a bank."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T18:19:39+00:00",
+   "last_seen": "2026-12-15T18:19:39+00:00",
+   "summary": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of SoFi\u2019s competitive advantages as a bank.",
+   "tags": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "dbb8383eaa",
+   "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+   "date": "2026-12-15T18:16:03+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+     "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
+     "date": "2026-12-15T18:16:03+00:00",
+     "summary": "Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admission of error from the Bitcoin treasury giant."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T18:16:03+00:00",
+   "last_seen": "2026-12-15T18:16:03+00:00",
+   "summary": "Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admission of error from the Bitcoin treasury giant.",
+   "tags": [
+    "bitcoin",
+    "macro"
+   ]
+  },
+  {
+   "id": "109f17d08a",
+   "title": "Google\u2019s Lyria 4 Edits Songs Without Starting Over",
+   "date": "2026-12-15T18:12:24+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Google\u2019s Lyria 4 Edits Songs Without Starting Over",
+     "url": "https://thedefiant.io/frontier/ai/google-s-lyria-4-edits-songs-without-starting-over",
+     "date": "2026-12-15T18:12:24+00:00",
+     "summary": "Google says its new music model can plan tracks up to five minutes. It\u2019s rolling out in Flow Music and the Gemini API, with a limited Gemini app preview."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T18:12:24+00:00",
+   "last_seen": "2026-12-15T18:12:24+00:00",
+   "summary": "Google says its new music model can plan tracks up to five minutes. It\u2019s rolling out in Flow Music and the Gemini API, with a limited Gemini app preview.",
+   "tags": []
+  },
+  {
+   "id": "95b4fc88d4",
+   "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+   "date": "2026-12-15T18:03:32+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+     "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-15T18:03:32+00:00",
+     "summary": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T18:03:32+00:00",
+   "last_seen": "2026-12-15T18:03:32+00:00",
+   "summary": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.",
+   "tags": [
+    "bitcoin",
+    "macro"
+   ]
+  },
+  {
+   "id": "0841cf7c4d",
+   "title": "Google Cloud Sets Dec. 15 Shutdown for Two Blockchain Node Services",
+   "date": "2026-12-15T18:01:45+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Google Cloud Sets Dec. 15 Shutdown for Two Blockchain Node Services",
+     "url": "https://thedefiant.io/news/infrastructure/google-cloud-sets-dec-15-shutdown-for-two-blockchain-node-services",
+     "date": "2026-12-15T18:01:45+00:00",
+     "summary": "Google says it will delete the remaining nodes and endpoints on Dec. 15 and recommends that customers switch to Quicknode."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T18:01:45+00:00",
+   "last_seen": "2026-12-15T18:01:45+00:00",
+   "summary": "Google says it will delete the remaining nodes and endpoints on Dec. 15 and recommends that customers switch to Quicknode.",
+   "tags": []
+  },
+  {
+   "id": "1596e3e40a",
+   "title": "FDA Approves First Multi-Cancer Screening Blood Test",
+   "date": "2026-12-15T17:49:22+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "FDA Approves First Multi-Cancer Screening Blood Test",
+     "url": "https://thedefiant.io/frontier/technology/fda-approves-first-multi-cancer-screening-blood-test",
+     "date": "2026-12-15T17:49:22+00:00",
+     "summary": "GRAIL\u2019s prescription test supplements routine screening for eligible adults 50 and older. The company cut the self-pay price to $799."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T17:49:22+00:00",
+   "last_seen": "2026-12-15T17:49:22+00:00",
+   "summary": "GRAIL\u2019s prescription test supplements routine screening for eligible adults 50 and older. The company cut the self-pay price to $799.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "id": "75e13d0639",
+   "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
+   "date": "2026-12-15T17:43:48+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
+     "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
+     "date": "2026-12-15T17:43:48+00:00",
+     "summary": "The SEC staff's no-action letter could provide a blueprint for other asset managers looking to issue blockchain-based shares within regulated ETFs."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T17:43:48+00:00",
+   "last_seen": "2026-12-15T17:43:48+00:00",
+   "summary": "The SEC staff's no-action letter could provide a blueprint for other asset managers looking to issue blockchain-based shares within regulated ETFs.",
+   "tags": [
+    "etfs",
+    "regulation"
+   ]
+  },
+  {
+   "id": "720e357cf0",
+   "title": "Google Cloud shuts down blockchain node services amid institutional push",
+   "date": "2026-12-15T17:38:26+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Google Cloud shuts down blockchain node services amid institutional push",
+     "url": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-15T17:38:26+00:00",
+     "summary": "The tech giant is ending two developer-facing services four years after establishing a dedicated digital assets team to attract crypto businesses."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T17:38:26+00:00",
+   "last_seen": "2026-12-15T17:38:26+00:00",
+   "summary": "The tech giant is ending two developer-facing services four years after establishing a dedicated digital assets team to attract crypto businesses.",
+   "tags": []
+  },
+  {
+   "id": "e38794b59e",
+   "title": "SEC no-action letter opens the door for WisdomTree\u2019s tokenized 500-company ETF",
+   "date": "2026-12-15T17:37:29+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "SEC no-action letter opens the door for WisdomTree\u2019s tokenized 500-company ETF",
+     "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+     "date": "2026-12-15T17:37:29+00:00",
+     "summary": "On Tuesday, the SEC's Division of Corporation Finance said it would not recommend charges against WisdomTree for its operation of that ETF."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T17:37:29+00:00",
+   "last_seen": "2026-12-15T17:37:29+00:00",
+   "summary": "On Tuesday, the SEC's Division of Corporation Finance said it would not recommend charges against WisdomTree for its operation of that ETF.",
+   "tags": [
+    "etfs",
+    "regulation"
+   ]
+  },
+  {
+   "id": "2dd3f95222",
+   "title": "Nakamoto and UTXO Report Explains Bitcoin\u2019s Proposed Quantum Upgrade Built on SHRINCS",
+   "date": "2026-12-15T17:36:07+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Nakamoto and UTXO Report Explains Bitcoin\u2019s Proposed Quantum Upgrade Built on SHRINCS",
+     "url": "https://bitcoinmagazine.com/news/nakamoto-and-utxo-report-explains-bitcoins",
+     "date": "2026-12-15T17:36:07+00:00",
+     "summary": "Bitcoin Magazine Nakamoto and UTXO Report Explains Bitcoin\u2019s Proposed Quantum Upgrade Built on SHRINCS The first installment of a Nakamoto and UTXO research series said about 7.16 million BTC, or 35.6% of all unspent bitcoin, sits behind public keys that are visible on the..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T17:36:07+00:00",
+   "last_seen": "2026-12-15T17:36:07+00:00",
+   "summary": "Bitcoin Magazine Nakamoto and UTXO Report Explains Bitcoin\u2019s Proposed Quantum Upgrade Built on SHRINCS The first installment of a Nakamoto and UTXO research series said about 7.16 million BTC, or 35.6% of all unspent bitcoin, sits behind public keys that are visible on the...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "bae1d25f7c",
+   "title": "U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty",
+   "date": "2026-12-15T17:35:46+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty",
+     "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty",
+     "date": "2026-12-15T17:35:46+00:00",
+     "summary": "In a hearing, Elizabeth Warren questioned the OCC chief over his agency's decision to give a banking charter to the president's crypto business."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T17:35:46+00:00",
+   "last_seen": "2026-12-15T17:35:46+00:00",
+   "summary": "In a hearing, Elizabeth Warren questioned the OCC chief over his agency's decision to give a banking charter to the president's crypto business.",
+   "tags": []
+  },
+  {
+   "id": "5b7f99d802",
+   "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+   "date": "2026-12-15T17:29:27+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+     "url": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
+     "date": "2026-12-15T17:29:27+00:00",
+     "summary": "Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt, as Bitcoin and Ethereum edged higher and NEAR slid."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T17:29:27+00:00",
+   "last_seen": "2026-12-15T17:29:27+00:00",
+   "summary": "Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt, as Bitcoin and Ethereum edged higher and NEAR slid.",
+   "tags": [
+    "bitcoin",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "b3c2927ec5",
+   "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
+   "date": "2026-12-15T17:15:36+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
+     "url": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
+     "date": "2026-12-15T17:15:36+00:00",
+     "summary": "Bitcoin is approaching a historically important support zone, but stubborn inflation and a strong bearish trend could complicate any recovery."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T17:15:36+00:00",
+   "last_seen": "2026-12-15T17:15:36+00:00",
+   "summary": "Bitcoin is approaching a historically important support zone, but stubborn inflation and a strong bearish trend could complicate any recovery.",
+   "tags": [
+    "bitcoin",
+    "macro"
+   ]
+  },
+  {
+   "id": "dd63a8a837",
+   "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
+   "date": "2026-12-15T17:03:53+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
+     "url": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
+     "date": "2026-12-15T17:03:53+00:00",
+     "summary": "The disclosure comes as Gemini shares touched a record low of $1.08, down nearly 98% from their September 2025 peak."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T17:03:53+00:00",
+   "last_seen": "2026-12-15T17:03:53+00:00",
+   "summary": "The disclosure comes as Gemini shares touched a record low of $1.08, down nearly 98% from their September 2025 peak.",
+   "tags": [
+    "bitcoin",
+    "defi"
+   ]
+  },
+  {
+   "id": "18e78484b3",
+   "title": "Mashreq Offers Bitcoin Trading in Its UAE Banking App",
+   "date": "2026-12-15T17:02:37+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Mashreq Offers Bitcoin Trading in Its UAE Banking App",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/mashreq-offers-bitcoin-trading-in-its-uae-banking-app",
+     "date": "2026-12-15T17:02:37+00:00",
+     "summary": "Eligible customers can fund trades from a Mashreq account. Broker Aquanow handles trading and custody, and customers can withdraw cash but not coins."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T17:02:37+00:00",
+   "last_seen": "2026-12-15T17:02:37+00:00",
+   "summary": "Eligible customers can fund trades from a Mashreq account. Broker Aquanow handles trading and custody, and customers can withdraw cash but not coins.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "5653662c04",
+   "title": "US banks are pushing for stricter crypto leverage limits and even 4x may be too high",
+   "date": "2026-12-15T17:00:59+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "US banks are pushing for stricter crypto leverage limits and even 4x may be too high",
+     "url": "https://cryptoslate.com/us-banks-are-pushing-for-stricter-crypto-leverage-limits-and-even-4x-may-be-too-high/",
+     "date": "2026-12-15T17:00:59+00:00",
+     "summary": "The banking group also disputes a CFTC interpretation that could subject some fully paid Bitcoin trades to futures-style rules. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T17:00:59+00:00",
+   "last_seen": "2026-12-15T17:00:59+00:00",
+   "summary": "The banking group also disputes a CFTC interpretation that could subject some fully paid Bitcoin trades to futures-style rules. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin",
+    "regulation"
+   ]
+  },
+  {
+   "id": "8676893bc0",
+   "title": "GM Names Autonomy Veteran Sterling Anderson President",
+   "date": "2026-12-15T17:00:14+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "GM Names Autonomy Veteran Sterling Anderson President",
+     "url": "https://thedefiant.io/frontier/ai/gm-names-autonomy-veteran-sterling-anderson-president",
+     "date": "2026-12-15T17:00:14+00:00",
+     "summary": "The former Aurora co-founder will keep running vehicle and software engineering and take on planning, design, quality, purchasing and supply chain."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T17:00:14+00:00",
+   "last_seen": "2026-12-15T17:00:14+00:00",
+   "summary": "The former Aurora co-founder will keep running vehicle and software engineering and take on planning, design, quality, purchasing and supply chain.",
+   "tags": []
+  },
+  {
+   "id": "47b526be80",
+   "title": "SparkLend Ether Debt Rebounds 62% in 10 Days",
+   "date": "2026-12-15T16:54:24+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "SparkLend Ether Debt Rebounds 62% in 10 Days",
+     "url": "https://thedefiant.io/news/defi/sparklend-ether-debt-rebounds-62-in-10-days",
+     "date": "2026-12-15T16:54:24+00:00",
+     "summary": "Most of the increase was in place by Dec. 6. Lido\u2019s reported staking rate already exceeded SparkLend\u2019s borrowing rate in that day\u2019s readings."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T16:54:24+00:00",
+   "last_seen": "2026-12-15T16:54:24+00:00",
+   "summary": "Most of the increase was in place by Dec. 6. Lido\u2019s reported staking rate already exceeded SparkLend\u2019s borrowing rate in that day\u2019s readings.",
+   "tags": [
+    "defi",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "e237eba000",
+   "title": "Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it\u2019s \u2018all hands on deck\u2019",
+   "date": "2026-12-15T16:39:55+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it\u2019s \u2018all hands on deck\u2019",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628",
+     "date": "2026-12-15T16:39:55+00:00",
+     "summary": "Coinbase is accelerating its post-quantum migration after spending 18 months preparing, according to Head of Cryptography Yehuda Lindell."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T16:39:55+00:00",
+   "last_seen": "2026-12-15T16:39:55+00:00",
+   "summary": "Coinbase is accelerating its post-quantum migration after spending 18 months preparing, according to Head of Cryptography Yehuda Lindell.",
+   "tags": [
+    "exchanges"
+   ]
+  },
+  {
+   "id": "bc206a09ad",
+   "title": "Strategy (MSTR) Admits It Over-Issued STRC Preferred Stock as Buybacks Top $2.6 Billion",
+   "date": "2026-12-15T16:30:00+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Strategy (MSTR) Admits It Over-Issued STRC Preferred Stock as Buybacks Top $2.6 Billion",
+     "url": "https://bitcoinmagazine.com/news/strategy-mstr-admits-it-over-issued-strc",
+     "date": "2026-12-15T16:30:00+00:00",
+     "summary": "Bitcoin Magazine Strategy (MSTR) Admits It Over-Issued STRC Preferred Stock as Buybacks Top $2.6 Billion Strategy\u2019s head of investor relations said the company over-issued STRC from February to May, when it sold $5 billion to $6 billion of the preferred stock. This post Strategy..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T16:30:00+00:00",
+   "last_seen": "2026-12-15T16:30:00+00:00",
+   "summary": "Bitcoin Magazine Strategy (MSTR) Admits It Over-Issued STRC Preferred Stock as Buybacks Top $2.6 Billion Strategy\u2019s head of investor relations said the company over-issued STRC from February to May, when it sold $5 billion to $6 billion of the preferred stock. This post Strategy...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "8f3ea56411",
+   "title": "Chainflip Sets Payout Order for Vault Hack Recovery",
+   "date": "2026-12-15T16:26:18+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Chainflip Sets Payout Order for Vault Hack Recovery",
+     "url": "https://thedefiant.io/news/hacks/chainflip-sets-payout-order-for-vault-hack-recovery",
+     "date": "2026-12-15T16:26:18+00:00",
+     "summary": "The fund expects about $8.5 million in claims and will put users with interrupted swaps or deposits ahead of passive liquidity providers."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T16:26:18+00:00",
+   "last_seen": "2026-12-15T16:26:18+00:00",
+   "summary": "The fund expects about $8.5 million in claims and will put users with interrupted swaps or deposits ahead of passive liquidity providers.",
+   "tags": [
+    "defi",
+    "security"
+   ]
+  },
+  {
+   "id": "d317c0b531",
+   "title": "Nvidia Releases Nemotron 3.5 Decision With Open Weights",
+   "date": "2026-12-15T16:14:14+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Nvidia Releases Nemotron 3.5 Decision With Open Weights",
+     "url": "https://thedefiant.io/frontier/ai/nvidia-releases-nemotron-3-5-decision-with-open-weights",
+     "date": "2026-12-15T16:14:14+00:00",
+     "summary": "The 8B model scores preset options instead of writing an answer. Lambda\u2019s tests show how quickly long requests can pile up on a single GPU."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T16:14:14+00:00",
+   "last_seen": "2026-12-15T16:14:14+00:00",
+   "summary": "The 8B model scores preset options instead of writing an answer. Lambda\u2019s tests show how quickly long requests can pile up on a single GPU.",
+   "tags": []
+  },
+  {
+   "id": "0b165d1b64",
+   "title": "Kreatorhood NFT Drain Traced to Years-Old Approvals",
+   "date": "2026-12-15T16:08:41+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Kreatorhood NFT Drain Traced to Years-Old Approvals",
+     "url": "https://thedefiant.io/news/hacks/kreatorhood-nft-drain-traced-to-years-old-approvals",
+     "date": "2026-12-15T16:08:41+00:00",
+     "summary": "Former users of Kreatorhood and NiftyConnect should check three Ethereum contracts for lingering permissions, including wrapped ether allowances on Kreatorhood."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T16:08:41+00:00",
+   "last_seen": "2026-12-15T16:08:41+00:00",
+   "summary": "Former users of Kreatorhood and NiftyConnect should check three Ethereum contracts for lingering permissions, including wrapped ether allowances on Kreatorhood.",
+   "tags": [
+    "ethereum",
+    "nfts"
+   ]
+  },
+  {
+   "id": "4e66aca257",
+   "title": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October",
+   "date": "2026-12-15T16:05:02+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October",
+     "url": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
+     "date": "2026-12-15T16:05:02+00:00",
+     "summary": "K33 said some 60.7% of bitcoin\u2019s circulating supply is now held at a loss, the highest proportion since 2015."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T16:05:02+00:00",
+   "last_seen": "2026-12-15T16:05:02+00:00",
+   "summary": "K33 said some 60.7% of bitcoin\u2019s circulating supply is now held at a loss, the highest proportion since 2015.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "124b02ef9b",
+   "title": "Gemini often left Polymarket odds out of its explanations after changing election forecasts",
+   "date": "2026-12-15T16:00:22+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Gemini often left Polymarket odds out of its explanations after changing election forecasts",
+     "url": "https://cryptoslate.com/geminis-election-forecasts-moved-toward-polymarket-odds-and-rarely-said-so/",
+     "date": "2026-12-15T16:00:22+00:00",
+     "summary": "In a midterm benchmark, two Gemini models left the newly revealed quote out of 69% to 75% of explanations after revisions of at least five percentage points. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T16:00:22+00:00",
+   "last_seen": "2026-12-15T16:00:22+00:00",
+   "summary": "In a midterm benchmark, two Gemini models left the newly revealed quote out of 69% to 75% of explanations after revisions of at least five percentage points. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in...",
+   "tags": []
+  },
+  {
+   "id": "996fbc745b",
+   "title": "Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla",
+   "date": "2026-12-15T16:00:00+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla",
+     "url": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631",
+     "date": "2026-12-15T16:00:00+00:00",
+     "summary": "Coinbase has launched perpetual futures tied to 55 stocks and two exchange-traded funds on its regulated U.S. derivatives platform."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T16:00:00+00:00",
+   "last_seen": "2026-12-15T16:00:00+00:00",
+   "summary": "Coinbase has launched perpetual futures tied to 55 stocks and two exchange-traded funds on its regulated U.S. derivatives platform.",
+   "tags": [
+    "exchanges"
+   ]
+  },
+  {
+   "id": "fc14e95486",
+   "title": "SEC Staff Give WisdomTree\u2019s Tokenized ETF No-Action Relief",
+   "date": "2026-12-15T15:56:33+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "SEC Staff Give WisdomTree\u2019s Tokenized ETF No-Action Relief",
+     "url": "https://thedefiant.io/converge/regulation/sec-staff-give-wisdomtree-s-tokenized-etf-no-action-relief",
+     "date": "2026-12-15T15:56:33+00:00",
+     "summary": "The proposed fund would give brokerage and wallet holders the same voting and dividend rights. WisdomTree says shares could move between approved wallets after hours."
+    },
+    {
+     "source": "Cointelegraph",
+     "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+     "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-15T21:47:40+00:00",
+     "summary": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds."
+    }
+   ],
+   "score": 20,
+   "first_seen": "2026-12-15T15:56:33+00:00",
+   "last_seen": "2026-12-15T21:47:40+00:00",
+   "summary": "The proposed fund would give brokerage and wallet holders the same voting and dividend rights. WisdomTree says shares could move between approved wallets after hours.",
+   "tags": [
+    "etfs",
+    "legal",
+    "regulation"
+   ]
+  },
+  {
+   "id": "c422b90a67",
+   "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+   "date": "2026-12-15T15:54:09+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+     "url": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
+     "date": "2026-12-15T15:54:09+00:00",
+     "summary": "The hardware wallet maker said a bias in how its OS generated random numbers could let attackers recover private keys from public signatures."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T15:54:09+00:00",
+   "last_seen": "2026-12-15T15:54:09+00:00",
+   "summary": "The hardware wallet maker said a bias in how its OS generated random numbers could let attackers recover private keys from public signatures.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "b4bfb37ecf",
+   "title": "Bloomberg\u2019s McGlone Calls Bitcoin a \u2018Complete Stock Puppet,\u2019 Warns $10,000 Is Next",
+   "date": "2026-12-15T15:46:44+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Bloomberg\u2019s McGlone Calls Bitcoin a \u2018Complete Stock Puppet,\u2019 Warns $10,000 Is Next",
+     "url": "https://bitcoinmagazine.com/news/bloombergs-mike-mcglone-calls-stock-slide",
+     "date": "2026-12-15T15:46:44+00:00",
+     "summary": "Bitcoin Magazine Bloomberg\u2019s McGlone Calls Bitcoin a \u2018Complete Stock Puppet,\u2019 Warns $10,000 Is Next Bloomberg Intelligence senior commodity strategist Mike McGlone said bitcoin is \u201ca complete stock puppet\u201d and predicted the S&#038;P 500\u2019s total return will turn negative by year..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T15:46:44+00:00",
+   "last_seen": "2026-12-15T15:46:44+00:00",
+   "summary": "Bitcoin Magazine Bloomberg\u2019s McGlone Calls Bitcoin a \u2018Complete Stock Puppet,\u2019 Warns $10,000 Is Next Bloomberg Intelligence senior commodity strategist Mike McGlone said bitcoin is \u201ca complete stock puppet\u201d and predicted the S&#038;P 500\u2019s total return will turn negative by year...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "1579ddef65",
+   "title": "ZKsync Reports Sub-Second Median for Ethereum Proofs",
+   "date": "2026-12-15T15:46:10+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "ZKsync Reports Sub-Second Median for Ethereum Proofs",
+     "url": "https://thedefiant.io/news/infrastructure/zksync-reports-sub-second-median-for-ethereum-proofs",
+     "date": "2026-12-15T15:46:10+00:00",
+     "summary": "Earthbender took a median 0.75 seconds on one server GPU across 7,200 past mainnet blocks, ZKsync said. The test stopped at proof generation."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T15:46:10+00:00",
+   "last_seen": "2026-12-15T15:46:10+00:00",
+   "summary": "Earthbender took a median 0.75 seconds on one server GPU across 7,200 past mainnet blocks, ZKsync said. The test stopped at proof generation.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "142215d0d2",
+   "title": "Nvidia Falls Below $120, Nearly 50% Off October Closing High",
+   "date": "2026-12-15T15:27:17+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Nvidia Falls Below $120, Nearly 50% Off October Closing High",
+     "url": "https://thedefiant.io/frontier/markets/nvidia-falls-below-120-nearly-50-off-october-closing-high",
+     "date": "2026-12-15T15:27:17+00:00",
+     "summary": "The AI chipmaker hit its lowest price since May 2025, extending a selloff steeper than declines in a chip-stock fund and the Nasdaq-100."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T15:27:17+00:00",
+   "last_seen": "2026-12-15T15:27:17+00:00",
+   "summary": "The AI chipmaker hit its lowest price since May 2025, extending a selloff steeper than declines in a chip-stock fund and the Nasdaq-100.",
+   "tags": [
+    "ai",
+    "markets"
+   ]
+  },
+  {
+   "id": "4aeffdb0e7",
+   "title": "Bitcoin fell below $44,000 while Nasdaq\u2019s options on BlackRock\u2019s Bitcoin ETF were closed",
+   "date": "2026-12-15T15:00:10+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Bitcoin fell below $44,000 while Nasdaq\u2019s options on BlackRock\u2019s Bitcoin ETF were closed",
+     "url": "https://cryptoslate.com/bitcoin-fell-below-44000-while-nasdaqs-ibit-options-were-closed/",
+     "date": "2026-12-15T15:00:10+00:00",
+     "summary": "Japan\u2019s inflation report will land during Thursday\u2019s U.S. equity postmarket, 15 hours before Nasdaq reopens options on BlackRock\u2019s Bitcoin ETF. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T15:00:10+00:00",
+   "last_seen": "2026-12-15T15:00:10+00:00",
+   "summary": "Japan\u2019s inflation report will land during Thursday\u2019s U.S. equity postmarket, 15 hours before Nasdaq reopens options on BlackRock\u2019s Bitcoin ETF. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin",
+    "etfs",
+    "macro"
+   ]
+  },
+  {
+   "id": "9107d29939",
+   "title": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'",
+   "date": "2026-12-15T14:55:50+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'",
+     "url": "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc",
+     "date": "2026-12-15T14:55:50+00:00",
+     "summary": "Strategy has been forced to sell its common stock to defend STRC, while bitcoin purchases have slowed to a trickle."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T14:55:50+00:00",
+   "last_seen": "2026-12-15T14:55:50+00:00",
+   "summary": "Strategy has been forced to sell its common stock to defend STRC, while bitcoin purchases have slowed to a trickle.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "61db37e503",
+   "title": "Input Output Targets First Half of 2027 for Cardano \u2018Mini-PQ\u2019",
+   "date": "2026-12-15T14:46:28+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Input Output Targets First Half of 2027 for Cardano \u2018Mini-PQ\u2019",
+     "url": "https://thedefiant.io/news/blockchains/input-output-targets-first-half-of-2027-for-cardano-mini-pq",
+     "date": "2026-12-15T14:46:28+00:00",
+     "summary": "The developer\u2019s accelerated roadmap lists an emergency plan and \u2018mini-PQ\u2019 activation for the first half of 2027, but does not set a mainnet upgrade date."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T14:46:28+00:00",
+   "last_seen": "2026-12-15T14:46:28+00:00",
+   "summary": "The developer\u2019s accelerated roadmap lists an emergency plan and \u2018mini-PQ\u2019 activation for the first half of 2027, but does not set a mainnet upgrade date.",
+   "tags": []
+  },
+  {
+   "id": "ffbf549587",
+   "title": "Cap Details Fixed-Rate Lending Revamp for January",
+   "date": "2026-12-15T14:20:06+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Cap Details Fixed-Rate Lending Revamp for January",
+     "url": "https://thedefiant.io/news/defi/cap-details-fixed-rate-lending-revamp-for-january",
+     "date": "2026-12-15T14:20:06+00:00",
+     "summary": "The planned upgrade would queue withdrawals when liquidity runs short and make USDC the only asset used to mint or redeem cUSD."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T14:20:06+00:00",
+   "last_seen": "2026-12-15T14:20:06+00:00",
+   "summary": "The planned upgrade would queue withdrawals when liquidity runs short and make USDC the only asset used to mint or redeem cUSD.",
+   "tags": [
+    "defi",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "38e94e8079",
+   "title": "Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System",
+   "date": "2026-12-15T14:05:00+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System",
+     "url": "https://bitcoinmagazine.com/news/ledger-traces-bitcoin-taproot-flaw",
+     "date": "2026-12-15T14:05:00+00:00",
+     "summary": "Bitcoin Magazine Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System Ledger published a technical report on the flaw that exposed Bitcoin Taproot keys, tracing it to a random-number function in Ledger OS, and said it is working with investigators to..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T14:05:00+00:00",
+   "last_seen": "2026-12-15T14:05:00+00:00",
+   "summary": "Bitcoin Magazine Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System Ledger published a technical report on the flaw that exposed Bitcoin Taproot keys, tracing it to a random-number function in Ledger OS, and said it is working with investigators to...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "4684e59f6f",
+   "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+   "date": "2026-12-15T14:01:02+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+     "url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
+     "date": "2026-12-15T14:01:02+00:00",
+     "summary": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code."
+    },
+    {
+     "source": "The Defiant",
+     "title": "Binance Hack Drives Record $9.62B in Losses, CertiK Says",
+     "url": "https://thedefiant.io/news/security/binance-hack-drives-record-9-62b-in-losses-certik-says",
+     "date": "2026-12-15T14:11:58+00:00",
+     "summary": "Five incidents accounted for nearly 80% of gross losses through Dec. 14. Even without the largest breach in each year, CertiK\u2019s tally rose by a third from 2025."
+    }
+   ],
+   "score": 20,
+   "first_seen": "2026-12-15T14:01:02+00:00",
+   "last_seen": "2026-12-15T14:11:58+00:00",
+   "summary": "Five incidents accounted for nearly 80% of gross losses through Dec. 14. Even without the largest breach in each year, CertiK\u2019s tally rose by a third from 2025.",
+   "tags": [
+    "exchanges",
+    "security"
+   ]
+  },
+  {
+   "id": "99bfdea9e6",
+   "title": "Solana takes another major step toward quantum resistance ahead of its March 2027 deadline",
+   "date": "2026-12-15T14:00:49+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Solana takes another major step toward quantum resistance ahead of its March 2027 deadline",
+     "url": "https://cryptoslate.com/solana-takes-another-major-step-toward-quantum-resistance-ahead-of-its-march-2027-deadline/",
+     "date": "2026-12-15T14:00:49+00:00",
+     "summary": "Squads has shown Falcon-512 approvals on mainnet, and an open proposal would let fee payers use post-quantum signatures. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T14:00:49+00:00",
+   "last_seen": "2026-12-15T14:00:49+00:00",
+   "summary": "Squads has shown Falcon-512 approvals on mainnet, and an open proposal would let fee payers use post-quantum signatures. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "solana"
+   ]
+  },
+  {
+   "id": "344b1d47aa",
+   "title": "Treasury's financial surveillance dragnet just hit a wall",
+   "date": "2026-12-15T14:00:00+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Treasury's financial surveillance dragnet just hit a wall",
+     "url": "https://www.coindesk.com/opinion/2026/12/15/treasury-s-financial-surveillance-dragnet-just-hit-a-wall",
+     "date": "2026-12-15T14:00:00+00:00",
+     "summary": "Fighting crime is important, but sacrificing the principles that make this country great is not the way to do it, writes CATO Institute\u2019s Nicholas Anthony."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T14:00:00+00:00",
+   "last_seen": "2026-12-15T14:00:00+00:00",
+   "summary": "Fighting crime is important, but sacrificing the principles that make this country great is not the way to do it, writes CATO Institute\u2019s Nicholas Anthony.",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "058be092c4",
+   "title": "Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem",
+   "date": "2026-12-15T13:59:32+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem",
+     "url": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
+     "date": "2026-12-15T13:59:32+00:00",
+     "summary": "Ledger detailed the randomness flaw affecting certain crypto wallet apps that could allow attackers to recover private keys."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T13:59:32+00:00",
+   "last_seen": "2026-12-15T13:59:32+00:00",
+   "summary": "Ledger detailed the randomness flaw affecting certain crypto wallet apps that could allow attackers to recover private keys.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "48f95b416e",
+   "title": "HKEX Accepts After-Hours Advance Margin Deposits in e-HKD",
+   "date": "2026-12-15T13:43:23+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "HKEX Accepts After-Hours Advance Margin Deposits in e-HKD",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/hkex-accepts-after-hours-advance-margin-deposits-in-e-hkd",
+     "date": "2026-12-15T13:43:23+00:00",
+     "summary": "Eligible clearing members can make advance margin deposits through three settlement banks to free up room under their position limits, ahead of a planned 75-minute extension to night trading."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T13:43:23+00:00",
+   "last_seen": "2026-12-15T13:43:23+00:00",
+   "summary": "Eligible clearing members can make advance margin deposits through three settlement banks to free up room under their position limits, ahead of a planned 75-minute extension to night trading.",
+   "tags": [
+    "legal"
+   ]
+  },
+  {
+   "id": "e395197e45",
+   "title": "US Producer-Price Inflation Slows to 5.7% in November",
+   "date": "2026-12-15T13:40:38+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "US Producer-Price Inflation Slows to 5.7% in November",
+     "url": "https://thedefiant.io/news/markets/us-producer-price-inflation-slows-to-5-7-in-november",
+     "date": "2026-12-15T13:40:38+00:00",
+     "summary": "A drop in gasoline prices pulled the index down 0.1% from October, even as both core measures rose 0.4% on the month."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T13:40:38+00:00",
+   "last_seen": "2026-12-15T13:40:38+00:00",
+   "summary": "A drop in gasoline prices pulled the index down 0.1% from October, even as both core measures rose 0.4% on the month.",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "b687724229",
+   "title": "Morning Minute: Will Clavicular Save Bitcoin?",
+   "date": "2026-12-15T13:38:39+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Morning Minute: Will Clavicular Save Bitcoin?",
+     "url": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
+     "date": "2026-12-15T13:38:39+00:00",
+     "summary": "The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T13:38:39+00:00",
+   "last_seen": "2026-12-15T13:38:39+00:00",
+   "summary": "The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "3d3597ef95",
+   "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock\u2019s BUIDL and other tokenized funds on Ethereum",
+   "date": "2026-12-15T13:35:02+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock\u2019s BUIDL and other tokenized funds on Ethereum",
+     "url": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
+     "date": "2026-12-15T13:35:02+00:00",
+     "summary": "RedStone is testing post-quantum signatures for tokenized fund data on Ethereum, including BlackRock's BUIDL."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T13:35:02+00:00",
+   "last_seen": "2026-12-15T13:35:02+00:00",
+   "summary": "RedStone is testing post-quantum signatures for tokenized fund data on Ethereum, including BlackRock's BUIDL.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "268790e183",
+   "title": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains",
+   "date": "2026-12-15T13:31:02+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains",
+     "url": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390",
+     "date": "2026-12-15T13:31:02+00:00",
+     "summary": "Chainlink's DataLink now delivers real-time NYSE quotes and trade data to 70+ blockchains to help price tokenized stocks and ETFs and value collateral."
+    },
+    {
+     "source": "The Defiant",
+     "title": "Chainlink Brings Live NYSE Stock and ETF Data Onchain",
+     "url": "https://thedefiant.io/converge/infrastructure/chainlink-brings-live-nyse-stock-and-etf-data-onchain",
+     "date": "2026-12-15T13:50:30+00:00",
+     "summary": "Three feeds are live through DataLink, giving institutions exchange data to price tokenized securities and value collateral."
+    }
+   ],
+   "score": 20,
+   "first_seen": "2026-12-15T13:31:02+00:00",
+   "last_seen": "2026-12-15T13:50:30+00:00",
+   "summary": "Chainlink's DataLink now delivers real-time NYSE quotes and trade data to 70+ blockchains to help price tokenized stocks and ETFs and value collateral.",
+   "tags": [
+    "etfs",
+    "exchanges",
+    "markets"
+   ]
+  },
+  {
+   "id": "2750cc863b",
+   "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
+   "date": "2026-12-15T13:30:00+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
+     "url": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-15T13:30:00+00:00",
+     "summary": "Bybit CEO Ben Zhou says upcoming AI listings could prolong crypto\u2019s slump, but AI agents could also create new demand for cryptocurrency payments."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T13:30:00+00:00",
+   "last_seen": "2026-12-15T13:30:00+00:00",
+   "summary": "Bybit CEO Ben Zhou says upcoming AI listings could prolong crypto\u2019s slump, but AI agents could also create new demand for cryptocurrency payments.",
+   "tags": [
+    "ai",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "0f14e07a4e",
+   "title": "Strive (ASST) Raises SATA Dividend to 13.50% as Preferred Shares Trade Below Par",
+   "date": "2026-12-15T13:18:04+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Strive (ASST) Raises SATA Dividend to 13.50% as Preferred Shares Trade Below Par",
+     "url": "https://bitcoinmagazine.com/news/strive-asst-raises-sata-dividend-to-13-50",
+     "date": "2026-12-15T13:18:04+00:00",
+     "summary": "Bitcoin Magazine Strive (ASST) Raises SATA Dividend to 13.50% as Preferred Shares Trade Below Par Strive raised the annual dividend rate on its SATA preferred stock to 13.50% from 13.25%, effective Jan. 1, after SATA closed Monday at $67.94, 32% below its $100 stated amount...."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T13:18:04+00:00",
+   "last_seen": "2026-12-15T13:18:04+00:00",
+   "summary": "Bitcoin Magazine Strive (ASST) Raises SATA Dividend to 13.50% as Preferred Shares Trade Below Par Strive raised the annual dividend rate on its SATA preferred stock to 13.50% from 13.25%, effective Jan. 1, after SATA closed Monday at $67.94, 32% below its $100 stated amount....",
+   "tags": [
+    "bitcoin",
+    "funding"
+   ]
+  },
+  {
+   "id": "a92e932a66",
+   "title": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
+   "date": "2026-12-15T13:17:47+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
+     "url": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-15T13:17:47+00:00",
+     "summary": "Hong Kong\u2019s new wholesale CBDC payment system supports after-hours derivatives trading ahead of a planned 75-minute session extension in March 2027."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T13:17:47+00:00",
+   "last_seen": "2026-12-15T13:17:47+00:00",
+   "summary": "Hong Kong\u2019s new wholesale CBDC payment system supports after-hours derivatives trading ahead of a planned 75-minute session extension in March 2027.",
+   "tags": []
+  },
+  {
+   "id": "d60841d7a5",
+   "title": "Bank of England Keeps \u00a340 Billion Cap on Systemic Sterling Stablecoins",
+   "date": "2026-12-15T13:11:47+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Bank of England Keeps \u00a340 Billion Cap on Systemic Sterling Stablecoins",
+     "url": "https://thedefiant.io/converge/regulation/bank-of-england-keeps-40-billion-cap-on-systemic-sterling-stablecoins",
+     "date": "2026-12-15T13:11:47+00:00",
+     "summary": "The final code sets reserve rules for sterling stablecoin issuers deemed systemic and imposes a 24-hour redemption deadline, with limited exceptions. It is not yet in force."
+    },
+    {
+     "source": "The Block",
+     "title": "Bank of England keeps \u00a340 billion cap in final UK stablecoin framework",
+     "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
+     "date": "2026-12-15T15:10:47+00:00",
+     "summary": "The Bank of England retained its \u00a340 billion stablecoin issuance cap, alongside stringent reserve requirements and redemption obligations."
+    }
+   ],
+   "score": 20,
+   "first_seen": "2026-12-15T13:11:47+00:00",
+   "last_seen": "2026-12-15T15:10:47+00:00",
+   "summary": "The final code sets reserve rules for sterling stablecoin issuers deemed systemic and imposes a 24-hour redemption deadline, with limited exceptions. It is not yet in force.",
+   "tags": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "ec646d05c9",
+   "title": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections",
+   "date": "2026-12-15T13:03:45+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections",
+     "url": "https://www.coindesk.com/business/2026/12/15/kraken-pulls-backing-from-usd345-million-spac-that-relied-on-its-crypto-industry-connections",
+     "date": "2026-12-15T13:03:45+00:00",
+     "summary": "Kraken\u2019s parent Payward sold its Class B units in NCTK Sponsor for $8,333, stepping back from KRAKacquisition Corp (KRAQ)."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T13:03:45+00:00",
+   "last_seen": "2026-12-15T13:03:45+00:00",
+   "summary": "Kraken\u2019s parent Payward sold its Class B units in NCTK Sponsor for $8,333, stepping back from KRAKacquisition Corp (KRAQ).",
+   "tags": [
+    "exchanges"
+   ]
+  },
+  {
+   "id": "6c8931c21f",
+   "title": "Swiss bank Swissquote signs USDC transfer with NIST post-quantum algorithm",
+   "date": "2026-12-15T13:00:00+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Swiss bank Swissquote signs USDC transfer with NIST post-quantum algorithm",
+     "url": "https://www.theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362",
+     "date": "2026-12-15T13:00:00+00:00",
+     "summary": "Swissquote and Taurus signed a live USDC transfer on Circle's Arc blockchain with NIST's SLH-DSA post-quantum signature via an ERC-4337 smart account."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T13:00:00+00:00",
+   "last_seen": "2026-12-15T13:00:00+00:00",
+   "summary": "Swissquote and Taurus signed a live USDC transfer on Circle's Arc blockchain with NIST's SLH-DSA post-quantum signature via an ERC-4337 smart account.",
+   "tags": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "ab02a81362",
+   "title": "UK Orders Meta to Allow Rival AI Agents on WhatsApp",
+   "date": "2026-12-15T12:54:00+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "UK Orders Meta to Allow Rival AI Agents on WhatsApp",
+     "url": "https://thedefiant.io/frontier/ai/uk-orders-meta-to-allow-rival-ai-agents-on-whatsapp",
+     "date": "2026-12-15T12:54:00+00:00",
+     "summary": "The binding interim order covers UK phone numbers and requires terms and fees no worse than those other businesses had before the investigation opened."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T12:54:00+00:00",
+   "last_seen": "2026-12-15T12:54:00+00:00",
+   "summary": "The binding interim order covers UK phone numbers and requires terms and fees no worse than those other businesses had before the investigation opened.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "0bfafd4882",
+   "title": "Ledger traces private key vulnerability to operating system bug",
+   "date": "2026-12-15T12:49:58+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Ledger traces private key vulnerability to operating system bug",
+     "url": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-15T12:49:58+00:00",
+     "summary": "Ledger revealed that a programming error produced predictable values used in digital signatures, allowing attackers to potentially recover private keys."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T12:49:58+00:00",
+   "last_seen": "2026-12-15T12:49:58+00:00",
+   "summary": "Ledger revealed that a programming error produced predictable values used in digital signatures, allowing attackers to potentially recover private keys.",
+   "tags": []
+  },
+  {
+   "id": "ca1756a9fa",
+   "title": "Bitcoin Price Drops to $43,629 Overnight as Spot Bitcoin ETFs Shed $289 Million Monday",
+   "date": "2026-12-15T12:49:34+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Bitcoin Price Drops to $43,629 Overnight as Spot Bitcoin ETFs Shed $289 Million Monday",
+     "url": "https://bitcoinmagazine.com/news/bitcoin-price-drops-to-43629-overnight",
+     "date": "2026-12-15T12:49:34+00:00",
+     "summary": "Bitcoin Magazine Bitcoin Price Drops to $43,629 Overnight as Spot Bitcoin ETFs Shed $289 Million Monday The bitcoin price fell to $43,628.88 at 1:54 a.m. ET Tuesday, its lowest level since Dec. 5, before recovering above $45,000 by morning as spot bitcoin ETFs posted $289..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T12:49:34+00:00",
+   "last_seen": "2026-12-15T12:49:34+00:00",
+   "summary": "Bitcoin Magazine Bitcoin Price Drops to $43,629 Overnight as Spot Bitcoin ETFs Shed $289 Million Monday The bitcoin price fell to $43,628.88 at 1:54 a.m. ET Tuesday, its lowest level since Dec. 5, before recovering above $45,000 by morning as spot bitcoin ETFs posted $289...",
+   "tags": [
+    "bitcoin",
+    "etfs",
+    "markets"
+   ]
+  },
+  {
+   "id": "e049a2fe08",
+   "title": "Wallet Pulls 300 Million USDC From Aave, Then Returns It",
+   "date": "2026-12-15T12:22:45+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Wallet Pulls 300 Million USDC From Aave, Then Returns It",
+     "url": "https://thedefiant.io/news/defi/wallet-pulls-300-million-usdc-from-aave-then-returns-it",
+     "date": "2026-12-15T12:22:45+00:00",
+     "summary": "The withdrawal briefly cut available USDC in Aave V3\u2019s main Ethereum reserve by more than half and pushed the variable borrow rate from 4.33% to 4.72%."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T12:22:45+00:00",
+   "last_seen": "2026-12-15T12:22:45+00:00",
+   "summary": "The withdrawal briefly cut available USDC in Aave V3\u2019s main Ethereum reserve by more than half and pushed the variable borrow rate from 4.33% to 4.72%.",
+   "tags": [
+    "ethereum",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "0f06013c9e",
+   "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
+   "date": "2026-12-15T12:15:00+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
+     "url": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier",
+     "date": "2026-12-15T12:15:00+00:00",
+     "summary": "Your day-ahead look for Dec. 15, 2026"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T12:15:00+00:00",
+   "last_seen": "2026-12-15T12:15:00+00:00",
+   "summary": "Your day-ahead look for Dec. 15, 2026",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "26ab010b18",
+   "title": "Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff",
+   "date": "2026-12-15T12:03:46+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff",
+     "url": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432",
+     "date": "2026-12-15T12:03:46+00:00",
+     "summary": "Ethereum's staking exit queue stood at 1.45 million ETH on Tuesday, more than four times the amount waiting to enter staking."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T12:03:46+00:00",
+   "last_seen": "2026-12-15T12:03:46+00:00",
+   "summary": "Ethereum's staking exit queue stood at 1.45 million ETH on Tuesday, more than four times the amount waiting to enter staking.",
+   "tags": [
+    "defi",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "3b0cc9b757",
+   "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+   "date": "2026-12-15T11:50:46+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+     "url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
+     "date": "2026-12-15T11:50:46+00:00",
+     "summary": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T11:50:46+00:00",
+   "last_seen": "2026-12-15T11:50:46+00:00",
+   "summary": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.",
+   "tags": [
+    "ai",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "3e35c64200",
+   "title": "Pentagon Tech Chief Recounts Drone Boat Rescue Off Oman",
+   "date": "2026-12-15T11:48:28+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Pentagon Tech Chief Recounts Drone Boat Rescue Off Oman",
+     "url": "https://thedefiant.io/frontier/ai/pentagon-tech-chief-recounts-drone-boat-rescue-off-oman",
+     "date": "2026-12-15T11:48:28+00:00",
+     "summary": "A Saronic Corsair carried two downed US Army crew members to a point where a helicopter lifted them out in June. How much of the mission the boat handled on its own remains unclear."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T11:48:28+00:00",
+   "last_seen": "2026-12-15T11:48:28+00:00",
+   "summary": "A Saronic Corsair carried two downed US Army crew members to a point where a helicopter lifted them out in June. How much of the mission the boat handled on its own remains unclear.",
+   "tags": []
+  },
+  {
+   "id": "8dd08d1606",
+   "title": "OpenAI Proposes Federal Regulator for Top AI Models",
+   "date": "2026-12-15T11:43:03+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "OpenAI Proposes Federal Regulator for Top AI Models",
+     "url": "https://thedefiant.io/frontier/regulation/openai-proposes-federal-regulator-for-top-ai-models",
+     "date": "2026-12-15T11:43:03+00:00",
+     "summary": "Sam Altman took the plan to the G20. The proposed US regulator could inspect AI development and require labs that fall short of its standards to address risks before moving ahead."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T11:43:03+00:00",
+   "last_seen": "2026-12-15T11:43:03+00:00",
+   "summary": "Sam Altman took the plan to the G20. The proposed US regulator could inspect AI development and require labs that fall short of its standards to address risks before moving ahead.",
+   "tags": [
+    "ai",
+    "regulation"
+   ]
+  },
+  {
+   "id": "c27aa433a2",
+   "title": "Euroclear, French central bank launch tokenized debt in $322B market",
+   "date": "2026-12-15T11:39:06+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Euroclear, French central bank launch tokenized debt in $322B market",
+     "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-15T11:39:06+00:00",
+     "summary": "France\u2019s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T11:39:06+00:00",
+   "last_seen": "2026-12-15T11:39:06+00:00",
+   "summary": "France\u2019s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.",
+   "tags": []
+  },
+  {
+   "id": "19fa6a0776",
+   "title": "Lavarage Says Stolen Funds Went Through Tornado Cash",
+   "date": "2026-12-15T11:37:36+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Lavarage Says Stolen Funds Went Through Tornado Cash",
+     "url": "https://thedefiant.io/news/hacks/lavarage-says-stolen-funds-went-through-tornado-cash",
+     "date": "2026-12-15T11:37:36+00:00",
+     "summary": "The Solana protocol pledged to repay affected SOL and USDC depositors and said it was working with exchanges to freeze some of the stolen funds."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T11:37:36+00:00",
+   "last_seen": "2026-12-15T11:37:36+00:00",
+   "summary": "The Solana protocol pledged to repay affected SOL and USDC depositors and said it was working with exchanges to freeze some of the stolen funds.",
+   "tags": [
+    "security",
+    "solana",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "6b0f1e1319",
+   "title": "EU Member States Vote to Back Assisted Driving, Tesla Says",
+   "date": "2026-12-15T11:36:34+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "EU Member States Vote to Back Assisted Driving, Tesla Says",
+     "url": "https://thedefiant.io/frontier/ai/eu-member-states-vote-to-back-assisted-driving-tesla-says",
+     "date": "2026-12-15T11:36:34+00:00",
+     "summary": "Tesla says it will wait for the European Commission to publish its approval before expanding the software. Drivers still have to watch the road and be ready to take over."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T11:36:34+00:00",
+   "last_seen": "2026-12-15T11:36:34+00:00",
+   "summary": "Tesla says it will wait for the European Commission to publish its approval before expanding the software. Drivers still have to watch the road and be ready to take over.",
+   "tags": []
+  },
+  {
+   "id": "5da8147d56",
+   "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
+   "date": "2026-12-15T11:30:00+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
+     "url": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-15T11:30:00+00:00",
+     "summary": "The company\u2019s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T11:30:00+00:00",
+   "last_seen": "2026-12-15T11:30:00+00:00",
+   "summary": "The company\u2019s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading.",
+   "tags": []
+  },
+  {
+   "id": "9271e4d13a",
+   "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
+   "date": "2026-12-15T11:11:07+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
+     "url": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
+     "date": "2026-12-15T11:11:07+00:00",
+     "summary": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T11:11:07+00:00",
+   "last_seen": "2026-12-15T11:11:07+00:00",
+   "summary": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.",
+   "tags": []
+  },
+  {
+   "id": "46babcd786",
+   "title": "Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch",
+   "date": "2026-12-15T11:05:02+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300",
+     "date": "2026-12-15T11:05:02+00:00",
+     "summary": "Zama launched its confidentiality protocol on BNB Smart Chain testnet ahead of a planned mainnet rollout in 2027."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T11:05:02+00:00",
+   "last_seen": "2026-12-15T11:05:02+00:00",
+   "summary": "Zama launched its confidentiality protocol on BNB Smart Chain testnet ahead of a planned mainnet rollout in 2027.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "b599ce124f",
+   "title": "EU regulator urges crypto users to avoid unauthorized providers",
+   "date": "2026-12-15T10:57:55+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "EU regulator urges crypto users to avoid unauthorized providers",
+     "url": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-15T10:57:55+00:00",
+     "summary": "The EU\u2019s securities watchdog is advising crypto users to verify their providers\u2019 MiCA authorization or risk losing access to regulatory protections."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T10:57:55+00:00",
+   "last_seen": "2026-12-15T10:57:55+00:00",
+   "summary": "The EU\u2019s securities watchdog is advising crypto users to verify their providers\u2019 MiCA authorization or risk losing access to regulatory protections.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "44c3fcefc7",
+   "title": "Strategy Closes Below $60 for First Time Since 2024",
+   "date": "2026-12-15T10:57:10+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Strategy Closes Below $60 for First Time Since 2024",
+     "url": "https://thedefiant.io/converge/markets/strategy-closes-below-60-for-first-time-since-2024",
+     "date": "2026-12-15T10:57:10+00:00",
+     "summary": "The bitcoin treasury company\u2019s shares fell 29.7% from the Dec. 2 close through Monday\u2019s close, versus 22.0% for bitcoin. At a lower price, Strategy has to sell more shares to raise the same cash."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T10:57:10+00:00",
+   "last_seen": "2026-12-15T10:57:10+00:00",
+   "summary": "The bitcoin treasury company\u2019s shares fell 29.7% from the Dec. 2 close through Monday\u2019s close, versus 22.0% for bitcoin. At a lower price, Strategy has to sell more shares to raise the same cash.",
+   "tags": [
+    "bitcoin",
+    "macro",
+    "markets"
+   ]
+  },
+  {
+   "id": "f63ac9bc22",
+   "title": "Ledger Details Taproot Signing Flaw in Its Bitcoin App",
+   "date": "2026-12-15T10:52:46+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Ledger Details Taproot Signing Flaw in Its Bitcoin App",
+     "url": "https://thedefiant.io/news/security/ledger-details-taproot-signing-flaw-in-its-bitcoin-app",
+     "date": "2026-12-15T10:52:46+00:00",
+     "summary": "The hardware wallet maker traced the flaw to biased random numbers and said updating won\u2019t protect keys exposed by earlier signatures."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T10:52:46+00:00",
+   "last_seen": "2026-12-15T10:52:46+00:00",
+   "summary": "The hardware wallet maker traced the flaw to biased random numbers and said updating won\u2019t protect keys exposed by earlier signatures.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "9ad4915bcf",
+   "title": "Live updates: Bitcoin stays under pressure as risk assets continue to sell off",
+   "date": "2026-12-15T10:46:49+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Live updates: Bitcoin stays under pressure as risk assets continue to sell off",
+     "url": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
+     "date": "2026-12-15T10:46:49+00:00",
+     "summary": "U.S. producer price data showed some improvement from October, but not enough to shake the Fed from its intention to continue tightening monetary policy."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T10:46:49+00:00",
+   "last_seen": "2026-12-15T10:46:49+00:00",
+   "summary": "U.S. producer price data showed some improvement from October, but not enough to shake the Fed from its intention to continue tightening monetary policy.",
+   "tags": [
+    "bitcoin",
+    "macro",
+    "markets"
+   ]
+  },
+  {
+   "id": "e4d3ac2975",
+   "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+   "date": "2026-12-15T10:40:27+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+     "url": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
+     "date": "2026-12-15T10:40:27+00:00",
+     "summary": "Analysts say a hawkish Fed, a resurgent dollar and rate decisions in Europe and Japan are draining risk appetite, with dip-buyers in no rush."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T10:40:27+00:00",
+   "last_seen": "2026-12-15T10:40:27+00:00",
+   "summary": "Analysts say a hawkish Fed, a resurgent dollar and rate decisions in Europe and Japan are draining risk appetite, with dip-buyers in no rush.",
+   "tags": [
+    "bitcoin",
+    "macro"
+   ]
+  },
+  {
+   "id": "479da643d8",
+   "title": "Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows",
+   "date": "2026-12-15T10:21:44+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows",
+     "url": "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows",
+     "date": "2026-12-15T10:21:44+00:00",
+     "summary": "Amazon and Meta secured longer payment terms as they develop alternatives to Nvidia\u2019s chips and face pressure over rising AI spending."
+    },
+    {
+     "source": "The Defiant",
+     "title": "Nvidia Gave Amazon Nearly a Year to Pay for Chips: Semafor",
+     "url": "https://thedefiant.io/frontier/technology/nvidia-gave-amazon-nearly-a-year-to-pay-for-chips-semafor",
+     "date": "2026-12-15T23:51:46+00:00",
+     "summary": "Semafor reported that Nvidia\u2019s finance team made the exception in part because it wanted to book the revenue in fiscal 2026. Both companies declined to comment to the outlet."
+    }
+   ],
+   "score": 20,
+   "first_seen": "2026-12-15T10:21:44+00:00",
+   "last_seen": "2026-12-15T23:51:46+00:00",
+   "summary": "Semafor reported that Nvidia\u2019s finance team made the exception in part because it wanted to book the revenue in fiscal 2026. Both companies declined to comment to the outlet.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "6cc6ec49bd",
+   "title": "Circle sets March 2027 target to make USDC, core product keys quantum-safe",
+   "date": "2026-12-15T10:18:41+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Circle sets March 2027 target to make USDC, core product keys quantum-safe",
+     "url": "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
+     "date": "2026-12-15T10:18:41+00:00",
+     "summary": "Circle outlined three principles guiding its post-quantum roadmap: crypto-agility, hybrid verification, and backwards compatibility."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T10:18:41+00:00",
+   "last_seen": "2026-12-15T10:18:41+00:00",
+   "summary": "Circle outlined three principles guiding its post-quantum roadmap: crypto-agility, hybrid verification, and backwards compatibility.",
+   "tags": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "57dc91043b",
+   "title": "France Launches Tokenized Commercial Paper Pilot",
+   "date": "2026-12-15T10:01:28+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "France Launches Tokenized Commercial Paper Pilot",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/france-launches-tokenized-commercial-paper-pilot",
+     "date": "2026-12-15T10:01:28+00:00",
+     "summary": "The Banque de France and Euroclear expect eight issuers in the first wave, with the platform designed to settle trades in central bank money."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T10:01:28+00:00",
+   "last_seen": "2026-12-15T10:01:28+00:00",
+   "summary": "The Banque de France and Euroclear expect eight issuers in the first wave, with the platform designed to settle trades in central bank money.",
+   "tags": []
+  },
+  {
+   "id": "0e882692c3",
+   "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+   "date": "2026-12-15T09:48:27+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+     "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-15T09:48:27+00:00",
+     "summary": "Crypto security losses rose 149% in 2026, with the Binance hack accounting for two-thirds of losses as wallet compromises surged."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T09:48:27+00:00",
+   "last_seen": "2026-12-15T09:48:27+00:00",
+   "summary": "Crypto security losses rose 149% in 2026, with the Binance hack accounting for two-thirds of losses as wallet compromises surged.",
+   "tags": [
+    "exchanges",
+    "security"
+   ]
+  },
+  {
+   "id": "f1a81cdcf8",
+   "title": "Upbit Opens BNB Trading Against the Korean Won",
+   "date": "2026-12-15T09:02:16+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Upbit Opens BNB Trading Against the Korean Won",
+     "url": "https://thedefiant.io/news/cefi/upbit-opens-bnb-trading-against-the-korean-won",
+     "date": "2026-12-15T09:02:16+00:00",
+     "summary": "About 4.8 billion won of BNB changed hands from 1 to 2 p.m. Korea time. Upbit also added bitcoin and USDT pairs."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T09:02:16+00:00",
+   "last_seen": "2026-12-15T09:02:16+00:00",
+   "summary": "About 4.8 billion won of BNB changed hands from 1 to 2 p.m. Korea time. Upbit also added bitcoin and USDT pairs.",
+   "tags": [
+    "bitcoin",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "c17f737496",
+   "title": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting",
+   "date": "2026-12-15T08:38:32+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting",
+     "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+     "date": "2026-12-15T08:38:32+00:00",
+     "summary": "Bitcoin dropped its lowest level in nine days, while a broader sell-off swept across US and Asian equities amid macro uncertainty."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T08:38:32+00:00",
+   "last_seen": "2026-12-15T08:38:32+00:00",
+   "summary": "Bitcoin dropped its lowest level in nine days, while a broader sell-off swept across US and Asian equities amid macro uncertainty.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "e197169aae",
+   "title": "Quantum computers are prone to errors. Researchers may have a way to fix that.",
+   "date": "2026-12-15T07:53:16+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Quantum computers are prone to errors. Researchers may have a way to fix that.",
+     "url": "https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that",
+     "date": "2026-12-15T07:53:16+00:00",
+     "summary": "A technique suggested by MIT could help quantum computers overcome the noise that stand in the way of practical machines."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T07:53:16+00:00",
+   "last_seen": "2026-12-15T07:53:16+00:00",
+   "summary": "A technique suggested by MIT could help quantum computers overcome the noise that stand in the way of practical machines.",
+   "tags": []
+  },
+  {
+   "id": "2d96f794b5",
+   "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+   "date": "2026-12-15T07:49:13+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+     "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-15T07:49:13+00:00",
+     "summary": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T07:49:13+00:00",
+   "last_seen": "2026-12-15T07:49:13+00:00",
+   "summary": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.",
+   "tags": [
+    "ai",
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "9ffd929176",
+   "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
+   "date": "2026-12-15T07:20:59+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
+     "url": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+     "date": "2026-12-15T07:20:59+00:00",
+     "summary": "Buterin noted that upgrading beyond a 160-bit width would be 'overkill' that would require the network to change its address format."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T07:20:59+00:00",
+   "last_seen": "2026-12-15T07:20:59+00:00",
+   "summary": "Buterin noted that upgrading beyond a 160-bit width would be 'overkill' that would require the network to change its address format.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "f7776fb14a",
+   "title": "PixVerse V7 Tops Artificial Analysis\u2019s Text-to-Video Board With Audio",
+   "date": "2026-12-15T06:17:02+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "PixVerse V7 Tops Artificial Analysis\u2019s Text-to-Video Board With Audio",
+     "url": "https://thedefiant.io/frontier/ai/pixverse-v7-tops-artificial-analysis-s-text-to-video-board-with-audio",
+     "date": "2026-12-15T06:17:02+00:00",
+     "summary": "Artificial Analysis lists V7 at $8.45 per minute of 1080p output versus HappyWan\u2019s $12 Singapore rate. Alibaba\u2019s model still ranks first on the image-to-video board with audio."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T06:17:02+00:00",
+   "last_seen": "2026-12-15T06:17:02+00:00",
+   "summary": "Artificial Analysis lists V7 at $8.45 per minute of 1080p output versus HappyWan\u2019s $12 Singapore rate. Alibaba\u2019s model still ranks first on the image-to-video board with audio.",
+   "tags": []
+  },
+  {
+   "id": "2d139676e5",
+   "title": "\u2018Rip that bandaid off\u2019: Vitalik Buterin pitches 160-bit Ethereum security",
+   "date": "2026-12-15T05:38:11+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "\u2018Rip that bandaid off\u2019: Vitalik Buterin pitches 160-bit Ethereum security",
+     "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-15T05:38:11+00:00",
+     "summary": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T05:38:11+00:00",
+   "last_seen": "2026-12-15T05:38:11+00:00",
+   "summary": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards.",
+   "tags": [
+    "ai",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "d3e605b8b5",
+   "title": "Jack Mallers opposes freezing Satoshi\u2019s bitcoin, dormant BTC whale moves $186 million, and more",
+   "date": "2026-12-15T05:11:00+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Jack Mallers opposes freezing Satoshi\u2019s bitcoin, dormant BTC whale moves $186 million, and more",
+     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359",
+     "date": "2026-12-15T05:11:00+00:00",
+     "summary": "In today's newsletter, Jack Mallers opposes freezing Satoshi's $47 billion bitcoin stash; dormant bitcoin whale moves $186 million after six years; and more."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T05:11:00+00:00",
+   "last_seen": "2026-12-15T05:11:00+00:00",
+   "summary": "In today's newsletter, Jack Mallers opposes freezing Satoshi's $47 billion bitcoin stash; dormant bitcoin whale moves $186 million after six years; and more.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "426a66e44a",
+   "title": "Omnipair Halts New Borrows After Suspected V1 Exploit",
+   "date": "2026-12-15T04:58:48+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Omnipair Halts New Borrows After Suspected V1 Exploit",
+     "url": "https://thedefiant.io/news/hacks/omnipair-halts-new-borrows-after-suspected-v1-exploit",
+     "date": "2026-12-15T04:58:48+00:00",
+     "summary": "Security firm CertiK estimates that 27 Solana pools lost about $155,000. Omnipair also blocked new liquidity deposits across all V1 pools."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T04:58:48+00:00",
+   "last_seen": "2026-12-15T04:58:48+00:00",
+   "summary": "Security firm CertiK estimates that 27 Solana pools lost about $155,000. Omnipair also blocked new liquidity deposits across all V1 pools.",
+   "tags": [
+    "defi",
+    "security",
+    "solana"
+   ]
+  },
+  {
+   "id": "01ab52d1b8",
+   "title": "Binance Hacker Sold $38 Million in ETH, Lookonchain Says",
+   "date": "2026-12-15T04:57:39+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Binance Hacker Sold $38 Million in ETH, Lookonchain Says",
+     "url": "https://thedefiant.io/news/hacks/binance-hacker-sold-38-million-in-eth-lookonchain-says",
+     "date": "2026-12-15T04:57:39+00:00",
+     "summary": "The tracker reported 26,487 ETH sold in 24 hours. Investigators traced earlier sales through USDT into bitcoin, where an issuer can no longer freeze the proceeds."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T04:57:39+00:00",
+   "last_seen": "2026-12-15T04:57:39+00:00",
+   "summary": "The tracker reported 26,487 ETH sold in 24 hours. Investigators traced earlier sales through USDT into bitcoin, where an issuer can no longer freeze the proceeds.",
+   "tags": [
+    "bitcoin",
+    "ethereum",
+    "exchanges",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "68011164a8",
+   "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
+   "date": "2026-12-15T04:42:43+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
+     "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
+     "date": "2026-12-15T04:42:43+00:00",
+     "summary": "Bitcoin slid below $44,000 as the dollar's continued rally signaled tighter global financial conditions."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T04:42:43+00:00",
+   "last_seen": "2026-12-15T04:42:43+00:00",
+   "summary": "Bitcoin slid below $44,000 as the dollar's continued rally signaled tighter global financial conditions.",
+   "tags": [
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "594c4c6f12",
+   "title": "Signing Flaws Exposed $6.6M in Crypto, Study Finds",
+   "date": "2026-12-15T03:57:04+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Signing Flaws Exposed $6.6M in Crypto, Study Finds",
+     "url": "https://thedefiant.io/news/security/signing-flaws-exposed-6-6m-in-crypto-study-finds",
+     "date": "2026-12-15T03:57:04+00:00",
+     "summary": "Researchers recovered 410,566 private keys. Just 678 Bitcoin Taproot keys accounted for about 98% of the exposed value, and a software fix cannot secure keys already compromised."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-15T03:57:04+00:00",
+   "last_seen": "2026-12-15T03:57:04+00:00",
+   "summary": "Researchers recovered 410,566 private keys. Just 678 Bitcoin Taproot keys accounted for about 98% of the exposed value, and a software fix cannot secure keys already compromised.",
+   "tags": [
+    "bitcoin"
    ]
   },
   {
@@ -1810,11 +4623,18 @@
      "url": "https://thedefiant.io/frontier/markets/anthropic-shares-rebound-ahead-of-ipo-lockup-release",
      "date": "2026-12-14T15:29:33+00:00",
      "summary": "The stock climbed nearly 10% from its premarket low but was up 5% from Friday\u2019s close at its early high. Restrictions on up to 303 million shares are due to lift Tuesday, Bloomberg reported."
+    },
+    {
+     "source": "The Defiant",
+     "title": "Anthropic Shares Hit Record on Day of IPO Lockup Release",
+     "url": "https://thedefiant.io/frontier/markets/anthropic-shares-hit-record-on-day-of-ipo-lockup-release",
+     "date": "2026-12-15T16:37:52+00:00",
+     "summary": "The stock rose as much as 7% Tuesday morning as restrictions were scheduled to lift on up to 303 million shares."
     }
    ],
-   "score": 10,
+   "score": 11,
    "first_seen": "2026-12-14T15:29:33+00:00",
-   "last_seen": "2026-12-14T15:29:33+00:00",
+   "last_seen": "2026-12-15T16:37:52+00:00",
    "summary": "The stock climbed nearly 10% from its premarket low but was up 5% from Friday\u2019s close at its early high. Restrictions on up to 303 million shares are due to lift Tuesday, Bloomberg reported.",
    "tags": [
     "funding"

@@ -1,6 +1,365 @@
 {
- "updated": "2026-12-17T02:31:46.104964+00:00",
+ "updated": "2026-12-17T10:04:09.932432+00:00",
  "events": [
+  {
+   "id": "92bfe84480",
+   "title": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
+   "date": "2026-12-17T09:56:37+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
+     "url": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896",
+     "date": "2026-12-17T09:56:37+00:00",
+     "summary": "xStocks plans to tokenize additional Hong Kong-listed equities before expanding to South Korea and other Asia-Pacific markets."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T09:56:37+00:00",
+   "last_seen": "2026-12-17T09:56:37+00:00",
+   "summary": "xStocks plans to tokenize additional Hong Kong-listed equities before expanding to South Korea and other Asia-Pacific markets.",
+   "tags": [
+    "exchanges"
+   ]
+  },
+  {
+   "id": "f787cb1856",
+   "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
+   "date": "2026-12-17T09:38:54+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
+     "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
+     "date": "2026-12-17T09:38:54+00:00",
+     "summary": "Bitcoin is down 45% this quarter, yet futures open interest sits near a record high, setting up a collision between costly leverage and active hedging heading into year-end."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T09:38:54+00:00",
+   "last_seen": "2026-12-17T09:38:54+00:00",
+   "summary": "Bitcoin is down 45% this quarter, yet futures open interest sits near a record high, setting up a collision between costly leverage and active hedging heading into year-end.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "8e7e371553",
+   "title": "Coinbase brings BlackRock\u2019s stock, gold and Treasury ETFs to a market that never closes",
+   "date": "2026-12-17T09:30:26+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Coinbase brings BlackRock\u2019s stock, gold and Treasury ETFs to a market that never closes",
+     "url": "https://cryptoslate.com/coinbase-brings-blackrocks-stock-gold-and-treasury-etfs-to-a-market-that-never-closes/",
+     "date": "2026-12-17T09:30:26+00:00",
+     "summary": "The Base tokens give eligible investors outside the U.S. round-the-clock access to Treasury, equity and gold exposure. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T09:30:26+00:00",
+   "last_seen": "2026-12-17T09:30:26+00:00",
+   "summary": "The Base tokens give eligible investors outside the U.S. round-the-clock access to Treasury, equity and gold exposure. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "etfs",
+    "exchanges",
+    "macro"
+   ]
+  },
+  {
+   "id": "a0a1bbe1ae",
+   "title": "Conflux Details Mining Flaw Behind 30-Hour Finality Halt",
+   "date": "2026-12-17T09:11:25+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Conflux Details Mining Flaw Behind 30-Hour Finality Halt",
+     "url": "https://thedefiant.io/news/blockchains/conflux-details-mining-flaw-behind-30-hour-finality-halt",
+     "date": "2026-12-17T09:11:25+00:00",
+     "summary": "An emergency upgrade restored final confirmations on Dec. 14. Conflux says the repair reshuffled some unfinalized blocks but preserved all finalized transactions."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T09:11:25+00:00",
+   "last_seen": "2026-12-17T09:11:25+00:00",
+   "summary": "An emergency upgrade restored final confirmations on Dec. 14. Conflux says the repair reshuffled some unfinalized blocks but preserved all finalized transactions.",
+   "tags": []
+  },
+  {
+   "id": "34ea4486a2",
+   "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "date": "2026-12-17T08:17:35+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+     "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-17T08:17:35+00:00",
+     "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in \u201cextreme fear\u201d ahead of the ECB\u2019s rate decision."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T08:17:35+00:00",
+   "last_seen": "2026-12-17T08:17:35+00:00",
+   "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in \u201cextreme fear\u201d ahead of the ECB\u2019s rate decision.",
+   "tags": [
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "c6f1c10b1e",
+   "title": "Scroll Narrows Vote on Pivot to Private AI Network",
+   "date": "2026-12-17T08:17:21+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Scroll Narrows Vote on Pivot to Private AI Network",
+     "url": "https://thedefiant.io/news/blockchains/scroll-narrows-vote-on-pivot-to-private-ai-network",
+     "date": "2026-12-17T08:17:21+00:00",
+     "summary": "The new ballot leaves out the SCR migration and treasury spending. Scroll is asking DeFi users to move assets to Ethereum before Jan. 1."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T08:17:21+00:00",
+   "last_seen": "2026-12-17T08:17:21+00:00",
+   "summary": "The new ballot leaves out the SCR migration and treasury spending. Scroll is asking DeFi users to move assets to Ethereum before Jan. 1.",
+   "tags": [
+    "ai",
+    "defi",
+    "ethereum",
+    "macro"
+   ]
+  },
+  {
+   "id": "b98a990adc",
+   "title": "Charles Hoskinson wants Cardano executives to get rich by making ADA holders richer",
+   "date": "2026-12-17T08:10:45+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Charles Hoskinson wants Cardano executives to get rich by making ADA holders richer",
+     "url": "https://cryptoslate.com/charles-hoskinson-wants-cardano-executives-to-get-rich-by-making-ada-holders-richer/",
+     "date": "2026-12-17T08:10:45+00:00",
+     "summary": "A new foundation built around Intersect would receive the trademark under his proposal, while Cardano\u2019s on-chain voters would still approve withdrawals. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T08:10:45+00:00",
+   "last_seen": "2026-12-17T08:10:45+00:00",
+   "summary": "A new foundation built around Intersect would receive the trademark under his proposal, while Cardano\u2019s on-chain voters would still approve withdrawals. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your...",
+   "tags": []
+  },
+  {
+   "id": "96c70b6f84",
+   "title": "Binance Custodian Seeks Return of $1.17B in Frozen USDC",
+   "date": "2026-12-17T07:24:04+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Binance Custodian Seeks Return of $1.17B in Frozen USDC",
+     "url": "https://thedefiant.io/news/hacks/binance-custodian-seeks-return-of-1-17b-in-frozen-usdc",
+     "date": "2026-12-17T07:24:04+00:00",
+     "summary": "The custodian says about $342 million never left its addresses. A November court order set a Jan. 29 status conference in the forfeiture case."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T07:24:04+00:00",
+   "last_seen": "2026-12-17T07:24:04+00:00",
+   "summary": "The custodian says about $342 million never left its addresses. A November court order set a Jan. 29 status conference in the forfeiture case.",
+   "tags": [
+    "exchanges",
+    "legal",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "b2c8f02041",
+   "title": "Solana\u2019s Anatoly Yakovenko says Q1 target for post-quantum finality \u2018pretty easy\u2019",
+   "date": "2026-12-17T07:16:27+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Solana\u2019s Anatoly Yakovenko says Q1 target for post-quantum finality \u2018pretty easy\u2019",
+     "url": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
+     "date": "2026-12-17T07:16:27+00:00",
+     "summary": "However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T07:16:27+00:00",
+   "last_seen": "2026-12-17T07:16:27+00:00",
+   "summary": "However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography.",
+   "tags": [
+    "solana"
+   ]
+  },
+  {
+   "id": "2c7324dbbd",
+   "title": "Goldman Grants Musk a Waiver for SpaceX Share Gift",
+   "date": "2026-12-17T06:19:51+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Goldman Grants Musk a Waiver for SpaceX Share Gift",
+     "url": "https://thedefiant.io/frontier/markets/goldman-grants-musk-a-waiver-for-spacex-share-gift",
+     "date": "2026-12-17T06:19:51+00:00",
+     "summary": "The exception takes effect Dec. 18 and applies to Musk\u2019s personal donation, not SpaceX\u2019s separate pledge of newly issued shares."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T06:19:51+00:00",
+   "last_seen": "2026-12-17T06:19:51+00:00",
+   "summary": "The exception takes effect Dec. 18 and applies to Musk\u2019s personal donation, not SpaceX\u2019s separate pledge of newly issued shares.",
+   "tags": []
+  },
+  {
+   "id": "144356b251",
+   "title": "Major privacy coin debuts quantum defenses on its mainnet",
+   "date": "2026-12-17T05:19:56+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Major privacy coin debuts quantum defenses on its mainnet",
+     "url": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
+     "date": "2026-12-17T05:19:56+00:00",
+     "summary": "Zcash's Network Upgrade 8 adds quantum-resistant protection to public wallets."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T05:19:56+00:00",
+   "last_seen": "2026-12-17T05:19:56+00:00",
+   "summary": "Zcash's Network Upgrade 8 adds quantum-resistant protection to public wallets.",
+   "tags": []
+  },
+  {
+   "id": "a84d7a6d8a",
+   "title": "Notcoin More Than Doubles Ahead of Upbit Won Trading",
+   "date": "2026-12-17T05:18:28+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Notcoin More Than Doubles Ahead of Upbit Won Trading",
+     "url": "https://thedefiant.io/news/markets/notcoin-more-than-doubles-ahead-of-upbit-won-trading",
+     "date": "2026-12-17T05:18:28+00:00",
+     "summary": "NOT was still up 113% on Binance nearly three hours after Upbit\u2019s listing notice. Bitcoin gained 0.46% over the same stretch."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T05:18:28+00:00",
+   "last_seen": "2026-12-17T05:18:28+00:00",
+   "summary": "NOT was still up 113% on Binance nearly three hours after Upbit\u2019s listing notice. Bitcoin gained 0.46% over the same stretch.",
+   "tags": [
+    "bitcoin",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "f2a15529c3",
+   "title": "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019",
+   "date": "2026-12-17T05:14:29+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019",
+     "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-17T05:14:29+00:00",
+     "summary": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a \u201cmuch more devastating attack\u201d on elliptic curve cryptography that it has yet to disclose publicly."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T05:14:29+00:00",
+   "last_seen": "2026-12-17T05:14:29+00:00",
+   "summary": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a \u201cmuch more devastating attack\u201d on elliptic curve cryptography that it has yet to disclose publicly.",
+   "tags": [
+    "ethereum",
+    "security"
+   ]
+  },
+  {
+   "id": "2eba72aaf1",
+   "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+   "date": "2026-12-17T05:09:21+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+     "url": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+     "date": "2026-12-17T05:09:21+00:00",
+     "summary": "Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions to stop what the state calls illegal online sports betting."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T05:09:21+00:00",
+   "last_seen": "2026-12-17T05:09:21+00:00",
+   "summary": "Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions to stop what the state calls illegal online sports betting.",
+   "tags": [
+    "legal"
+   ]
+  },
+  {
+   "id": "d7d4fbec03",
+   "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin\u2019s cryptography, and more",
+   "date": "2026-12-17T04:35:00+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin\u2019s cryptography, and more",
+     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+     "date": "2026-12-17T04:35:00+00:00",
+     "summary": "In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to break Bitcoin's cryptography; and more."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T04:35:00+00:00",
+   "last_seen": "2026-12-17T04:35:00+00:00",
+   "summary": "In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to break Bitcoin's cryptography; and more.",
+   "tags": [
+    "ai",
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "a7a71af421",
+   "title": "Zcash Activates Opt-In Quantum Protection With NU8",
+   "date": "2026-12-17T04:23:11+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Zcash Activates Opt-In Quantum Protection With NU8",
+     "url": "https://thedefiant.io/news/blockchains/zcash-activates-opt-in-quantum-protection-with-nu8",
+     "date": "2026-12-17T04:23:11+00:00",
+     "summary": "The upgrade enables Bonsai payments without changing how older transparent coins are spent. Sapling is closed to new deposits, but withdrawals remain open."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T04:23:11+00:00",
+   "last_seen": "2026-12-17T04:23:11+00:00",
+   "summary": "The upgrade enables Bonsai payments without changing how older transparent coins are spent. Sapling is closed to new deposits, but withdrawals remain open.",
+   "tags": []
+  },
+  {
+   "id": "e9c2f9adf2",
+   "title": "Brazil\u2019s Senate Passes Crypto Customer Protection Bill",
+   "date": "2026-12-17T04:21:25+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Brazil\u2019s Senate Passes Crypto Customer Protection Bill",
+     "url": "https://thedefiant.io/news/regulation/brazil-s-senate-passes-crypto-customer-protection-bill",
+     "date": "2026-12-17T04:21:25+00:00",
+     "summary": "The measure heads to the president and would keep customers\u2019 cash and crypto out of an exchange\u2019s bankruptcy estate."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T04:21:25+00:00",
+   "last_seen": "2026-12-17T04:21:25+00:00",
+   "summary": "The measure heads to the president and would keep customers\u2019 cash and crypto out of an exchange\u2019s bankruptcy estate.",
+   "tags": [
+    "exchanges",
+    "regulation"
+   ]
+  },
   {
    "id": "dbbca8771e",
    "title": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale Uses EURCV in Treasury, Report Says",
@@ -3456,11 +3815,18 @@
      "url": "https://cryptoslate.com/zcash-activates-quantum-protection-but-roughly-12-million-zec-may-need-to-move/",
      "date": "2026-12-15T22:10:58+00:00",
      "summary": "The upgrade, expected Dec. 17, adds a new transparent address type that holders can move their coins to for quantum-resistant signatures. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+     "source": "Cointelegraph",
+     "title": "Zcash activates quantum-resistant payments in latest network upgrade",
+     "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-17T09:26:02+00:00",
+     "summary": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool."
     }
    ],
-   "score": 10,
+   "score": 20,
    "first_seen": "2026-12-15T22:10:58+00:00",
-   "last_seen": "2026-12-15T22:10:58+00:00",
+   "last_seen": "2026-12-17T09:26:02+00:00",
    "summary": "The upgrade, expected Dec. 17, adds a new transparent address type that holders can move their coins to for quantum-resistant signatures. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
    "tags": []
   },

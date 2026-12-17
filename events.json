@@ -1,6 +1,403 @@
 {
- "updated": "2026-12-16T21:49:27.401191+00:00",
+ "updated": "2026-12-17T02:31:46.104964+00:00",
  "events": [
+  {
+   "id": "dbbca8771e",
+   "title": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale Uses EURCV in Treasury, Report Says",
+   "date": "2026-12-17T02:23:23+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale Uses EURCV in Treasury, Report Says",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/soci-t-g-n-rale-uses-eurcv-in-treasury-report-says",
+     "date": "2026-12-17T02:23:23+00:00",
+     "summary": "The bank uses its euro stablecoin for internal transfers, The Big Whale reports. Ethereum records show three mints put 500 million EURCV in one wallet but do not link the mints to the rollout."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T02:23:23+00:00",
+   "last_seen": "2026-12-17T02:23:23+00:00",
+   "summary": "The bank uses its euro stablecoin for internal transfers, The Big Whale reports. Ethereum records show three mints put 500 million EURCV in one wallet but do not link the mints to the rollout.",
+   "tags": [
+    "ethereum",
+    "macro",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "99ffeef21e",
+   "title": "LayerZero Sets Dec. 18 for First Fork in Zero\u2019s Post-Quantum Plan",
+   "date": "2026-12-17T02:19:39+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "LayerZero Sets Dec. 18 for First Fork in Zero\u2019s Post-Quantum Plan",
+     "url": "https://thedefiant.io/news/blockchains/layerzero-sets-dec-18-for-first-fork-in-zero-s-post-quantum-plan",
+     "date": "2026-12-17T02:19:39+00:00",
+     "summary": "The four-upgrade plan targets Feb. 5 for end-to-end quantum resistance, but LayerZero\u2019s roadmap doesn\u2019t specify what Gingerbread activates."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T02:19:39+00:00",
+   "last_seen": "2026-12-17T02:19:39+00:00",
+   "summary": "The four-upgrade plan targets Feb. 5 for end-to-end quantum resistance, but LayerZero\u2019s roadmap doesn\u2019t specify what Gingerbread activates.",
+   "tags": []
+  },
+  {
+   "id": "105dc62e1f",
+   "title": "G20 Leaders\u2019 Miami Declaration Leaves Out Crypto",
+   "date": "2026-12-17T02:12:58+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "G20 Leaders\u2019 Miami Declaration Leaves Out Crypto",
+     "url": "https://thedefiant.io/news/regulation/g20-leaders-miami-declaration-leaves-out-crypto",
+     "date": "2026-12-17T02:12:58+00:00",
+     "summary": "The US presidency put digital assets on its finance agenda, but the summit declaration gave regulators and standard-setters no new crypto mandate."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T02:12:58+00:00",
+   "last_seen": "2026-12-17T02:12:58+00:00",
+   "summary": "The US presidency put digital assets on its finance agenda, but the summit declaration gave regulators and standard-setters no new crypto mandate.",
+   "tags": []
+  },
+  {
+   "id": "8f0aa1a4d4",
+   "title": "Artificial Analysis Ranks AI Models on What They Refuse",
+   "date": "2026-12-17T01:54:15+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Artificial Analysis Ranks AI Models on What They Refuse",
+     "url": "https://thedefiant.io/frontier/ai/artificial-analysis-ranks-ai-models-on-what-they-refuse",
+     "date": "2026-12-17T01:54:15+00:00",
+     "summary": "Claude Fable 5.2 led the launch rankings, but GPT-6.1 Terra had the highest compliance rate on harmless requests in Artificial Analysis\u2019s follow-up."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T01:54:15+00:00",
+   "last_seen": "2026-12-17T01:54:15+00:00",
+   "summary": "Claude Fable 5.2 led the launch rankings, but GPT-6.1 Terra had the highest compliance rate on harmless requests in Artificial Analysis\u2019s follow-up.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "bc2dd31d44",
+   "title": "SEC staff says certain DeFi lending activities don\u2019t require registration",
+   "date": "2026-12-17T00:44:15+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "SEC staff says certain DeFi lending activities don\u2019t require registration",
+     "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-17T00:44:15+00:00",
+     "summary": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T00:44:15+00:00",
+   "last_seen": "2026-12-17T00:44:15+00:00",
+   "summary": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
+   "tags": [
+    "defi",
+    "regulation"
+   ]
+  },
+  {
+   "id": "3bdb003c85",
+   "title": "Ex-OpenAI and Anthropic Staff Question Safety Decisions",
+   "date": "2026-12-17T00:41:25+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Ex-OpenAI and Anthropic Staff Question Safety Decisions",
+     "url": "https://thedefiant.io/frontier/ai/ex-openai-and-anthropic-staff-question-safety-decisions",
+     "date": "2026-12-17T00:41:25+00:00",
+     "summary": "Sworn statements filed in Rhode Island federal court describe pressure to shorten outside testing at OpenAI and a security rule Anthropic narrowed before launching Claude Opus 4."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T00:41:25+00:00",
+   "last_seen": "2026-12-17T00:41:25+00:00",
+   "summary": "Sworn statements filed in Rhode Island federal court describe pressure to shorten outside testing at OpenAI and a security rule Anthropic narrowed before launching Claude Opus 4.",
+   "tags": [
+    "legal"
+   ]
+  },
+  {
+   "id": "7c18fdc658",
+   "title": "Trump Clears Amazon and Microsoft to Sign AI Safety Pact",
+   "date": "2026-12-17T00:32:03+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Trump Clears Amazon and Microsoft to Sign AI Safety Pact",
+     "url": "https://thedefiant.io/frontier/ai/trump-clears-amazon-and-microsoft-to-sign-ai-safety-pact",
+     "date": "2026-12-17T00:32:03+00:00",
+     "summary": "Six companies signed the voluntary White House accord in September, committing to outside checks of AI safeguards and oversight by an independent board committee."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T00:32:03+00:00",
+   "last_seen": "2026-12-17T00:32:03+00:00",
+   "summary": "Six companies signed the voluntary White House accord in September, committing to outside checks of AI safeguards and oversight by an independent board committee.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "de3a9efb95",
+   "title": "WisdomTree sees tokenization helping US ETFs reach $50 trillion, but liquidity remains a major hurdle",
+   "date": "2026-12-17T00:10:07+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "WisdomTree sees tokenization helping US ETFs reach $50 trillion, but liquidity remains a major hurdle",
+     "url": "https://cryptoslate.com/wisdomtree-sees-tokenization-helping-us-etfs-reach-50-trillion-but-liquidity-remains-a-major-hurdle/",
+     "date": "2026-12-17T00:10:07+00:00",
+     "summary": "A holder facing a poor after-hours bid could switch the same share to its listed form, then sell through a broker once the account is credited. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T00:10:07+00:00",
+   "last_seen": "2026-12-17T00:10:07+00:00",
+   "summary": "A holder facing a poor after-hours bid could switch the same share to its listed form, then sell through a broker once the account is credited. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "defi",
+    "etfs"
+   ]
+  },
+  {
+   "id": "12cefd9940",
+   "title": "Robinhood joins crypto firms seeking US national bank charters",
+   "date": "2026-12-16T23:54:23+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Robinhood joins crypto firms seeking US national bank charters",
+     "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-16T23:54:23+00:00",
+     "summary": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-16T23:54:23+00:00",
+   "last_seen": "2026-12-16T23:54:23+00:00",
+   "summary": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
+   "tags": [
+    "exchanges"
+   ]
+  },
+  {
+   "id": "42c9a0eda3",
+   "title": "Tunica-Biloxi Tribe Opens Trading on Kalshi-Backed SaltTrade",
+   "date": "2026-12-16T23:26:02+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Tunica-Biloxi Tribe Opens Trading on Kalshi-Backed SaltTrade",
+     "url": "https://thedefiant.io/converge/regulation/tunica-biloxi-tribe-opens-trading-on-kalshi-backed-salttrade",
+     "date": "2026-12-16T23:26:02+00:00",
+     "summary": "The Louisiana tribe owns the prediction market website, while Kalshi runs the exchange. The launch comes as other tribes challenge sports contracts in court."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-16T23:26:02+00:00",
+   "last_seen": "2026-12-16T23:26:02+00:00",
+   "summary": "The Louisiana tribe owns the prediction market website, while Kalshi runs the exchange. The launch comes as other tribes challenge sports contracts in court.",
+   "tags": [
+    "exchanges",
+    "legal"
+   ]
+  },
+  {
+   "id": "0ae43b6fef",
+   "title": "Meta\u2019s Muse Video 2 Tops DesignArena\u2019s Video Rankings",
+   "date": "2026-12-16T23:21:42+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Meta\u2019s Muse Video 2 Tops DesignArena\u2019s Video Rankings",
+     "url": "https://thedefiant.io/frontier/ai/meta-s-muse-video-2-tops-designarena-s-video-rankings",
+     "date": "2026-12-16T23:21:42+00:00",
+     "summary": "Meta is rolling out the model in Muse and through its developer API. In DesignArena\u2019s user-voted tests, its biggest lead came when it had several images to work from."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-16T23:21:42+00:00",
+   "last_seen": "2026-12-16T23:21:42+00:00",
+   "summary": "Meta is rolling out the model in Muse and through its developer API. In DesignArena\u2019s user-voted tests, its biggest lead came when it had several images to work from.",
+   "tags": []
+  },
+  {
+   "id": "878b83bcac",
+   "title": "Solana Draft Outlines Quantum-Resistant Finality",
+   "date": "2026-12-16T23:20:24+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Solana Draft Outlines Quantum-Resistant Finality",
+     "url": "https://thedefiant.io/news/blockchains/solana-draft-outlines-quantum-resistant-finality",
+     "date": "2026-12-16T23:20:24+00:00",
+     "summary": "The proposal would give exchanges a new way to verify that a block is final without changing how users sign transactions."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-16T23:20:24+00:00",
+   "last_seen": "2026-12-16T23:20:24+00:00",
+   "summary": "The proposal would give exchanges a new way to verify that a block is final without changing how users sign transactions.",
+   "tags": [
+    "solana"
+   ]
+  },
+  {
+   "id": "0be8359464",
+   "title": "PoolTogether Users Urged to Revoke Old Pod Approvals",
+   "date": "2026-12-16T23:18:48+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "PoolTogether Users Urged to Revoke Old Pod Approvals",
+     "url": "https://thedefiant.io/news/hacks/pooltogether-users-urged-to-revoke-old-pod-approvals",
+     "date": "2026-12-16T23:18:48+00:00",
+     "summary": "Revoke.cash estimates $165,000 was stolen in the Ethereum exploit. Even wallets with no USDC or DAI can be exposed if they still have an active approval."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-16T23:18:48+00:00",
+   "last_seen": "2026-12-16T23:18:48+00:00",
+   "summary": "Revoke.cash estimates $165,000 was stolen in the Ethereum exploit. Even wallets with no USDC or DAI can be exposed if they still have an active approval.",
+   "tags": [
+    "ethereum",
+    "security",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "004f4f4cc3",
+   "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+   "date": "2026-12-16T22:35:09+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+     "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+     "date": "2026-12-16T22:35:09+00:00",
+     "summary": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-16T22:35:09+00:00",
+   "last_seen": "2026-12-16T22:35:09+00:00",
+   "summary": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.",
+   "tags": [
+    "defi",
+    "regulation"
+   ]
+  },
+  {
+   "id": "765f3f38a7",
+   "title": "BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs\u2019 $809 million rebound",
+   "date": "2026-12-16T22:30:22+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs\u2019 $809 million rebound",
+     "url": "https://cryptoslate.com/blackrock-and-fidelity-wipe-out-nearly-all-of-bitcoin-etfs-809-million-rebound/",
+     "date": "2026-12-16T22:30:22+00:00",
+     "summary": "BlackRock and Fidelity accounted for $719 million in net outflows over four sessions through Dec. 15. Just $26.9 million of the three-day rebound remained. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-16T22:30:22+00:00",
+   "last_seen": "2026-12-16T22:30:22+00:00",
+   "summary": "BlackRock and Fidelity accounted for $719 million in net outflows over four sessions through Dec. 15. Just $26.9 million of the three-day rebound remained. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in...",
+   "tags": [
+    "bitcoin",
+    "etfs"
+   ]
+  },
+  {
+   "id": "eb4df8d229",
+   "title": "X Opens Its Payments Service to All Eligible US Users",
+   "date": "2026-12-16T22:16:52+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "X Opens Its Payments Service to All Eligible US Users",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/x-opens-its-payments-service-to-all-eligible-us-users",
+     "date": "2026-12-16T22:16:52+00:00",
+     "summary": "The service offers in-app transfers, direct deposit and a Visa debit card without a paid subscription."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-16T22:16:52+00:00",
+   "last_seen": "2026-12-16T22:16:52+00:00",
+   "summary": "The service offers in-app transfers, direct deposit and a Visa debit card without a paid subscription.",
+   "tags": []
+  },
+  {
+   "id": "20adddcb60",
+   "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+   "date": "2026-12-16T22:15:02+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+     "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+     "date": "2026-12-16T22:15:02+00:00",
+     "summary": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-16T22:15:02+00:00",
+   "last_seen": "2026-12-16T22:15:02+00:00",
+   "summary": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.",
+   "tags": []
+  },
+  {
+   "id": "cf93830c80",
+   "title": "ZKsync Swaps Tokenholder Approval for Upgrade Veto",
+   "date": "2026-12-16T21:55:31+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "ZKsync Swaps Tokenholder Approval for Upgrade Veto",
+     "url": "https://thedefiant.io/news/blockchains/zksync-swaps-tokenholder-approval-for-upgrade-veto",
+     "date": "2026-12-16T21:55:31+00:00",
+     "summary": "ZIP-21 gives an eight-seat council the power to advance standard upgrades. Delegates need 630 million ZK to veto one, and the Foundation has its own safety veto on Era."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-16T21:55:31+00:00",
+   "last_seen": "2026-12-16T21:55:31+00:00",
+   "summary": "ZIP-21 gives an eight-seat council the power to advance standard upgrades. Delegates need 630 million ZK to veto one, and the Foundation has its own safety veto on Era.",
+   "tags": []
+  },
+  {
+   "id": "30ee21e3de",
+   "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+   "date": "2026-12-16T21:44:46+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+     "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-16T21:44:46+00:00",
+     "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-16T21:44:46+00:00",
+   "last_seen": "2026-12-16T21:44:46+00:00",
+   "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
+   "tags": [
+    "ai",
+    "bitcoin"
+   ]
+  },
   {
    "id": "ee2051fa7b",
    "title": "Trump Media Closes All-Stock Merger With Fusion Firm TAE",
@@ -19,6 +416,27 @@
    "last_seen": "2026-12-16T21:41:55+00:00",
    "summary": "Each side\u2019s shareholders were expected to own roughly half of the combined company on a fully diluted basis. The deal itself does not trigger early repayment of the Blockchain.com loan.",
    "tags": []
+  },
+  {
+   "id": "db9903ee02",
+   "title": "Alex Thorn: \u201cPeople Will Be Shocked\u201d at Speed of Bitcoin\u2019s Post-Quantum Upgrade",
+   "date": "2026-12-16T21:30:12+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Alex Thorn: \u201cPeople Will Be Shocked\u201d at Speed of Bitcoin\u2019s Post-Quantum Upgrade",
+     "url": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
+     "date": "2026-12-16T21:30:12+00:00",
+     "summary": "&#9654; Bitcoin Magazine Alex Thorn: \u201cPeople Will Be Shocked\u201d at Speed of Bitcoin\u2019s Post-Quantum Upgrade Galaxy Digital head of firmwide research Alex Thorn says people will be shocked at how fast Bitcoin's post-quantum upgrade arrives. This post Alex Thorn: \u201cPeople Will Be..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-16T21:30:12+00:00",
+   "last_seen": "2026-12-16T21:30:12+00:00",
+   "summary": "&#9654; Bitcoin Magazine Alex Thorn: \u201cPeople Will Be Shocked\u201d at Speed of Bitcoin\u2019s Post-Quantum Upgrade Galaxy Digital head of firmwide research Alex Thorn says people will be shocked at how fast Bitcoin's post-quantum upgrade arrives. This post Alex Thorn: \u201cPeople Will Be...",
+   "tags": [
+    "bitcoin"
+   ]
   },
   {
    "id": "1360fa0d4c",
@@ -101,6 +519,28 @@
    "summary": "A December preprint found 97.5% success on short simulated tasks and 18.5% on long detours using INTACT\u2019s Direct planner. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
    "tags": [
     "ai"
+   ]
+  },
+  {
+   "id": "69cc9970d1",
+   "title": "Willem Middelkoop Sees Bitcoin Bottom at $35K Before \u201cUnbelievable Moves to the Upside\u201d",
+   "date": "2026-12-16T21:00:20+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Willem Middelkoop Sees Bitcoin Bottom at $35K Before \u201cUnbelievable Moves to the Upside\u201d",
+     "url": "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside",
+     "date": "2026-12-16T21:00:20+00:00",
+     "summary": "&#9654; Bitcoin Magazine Willem Middelkoop Sees Bitcoin Bottom at $35K Before \u201cUnbelievable Moves to the Upside\u201d Commodity Discovery Fund founder Willem Middelkoop sees Bitcoin bottoming near $35,000 before a potential surge into hard assets. This post Willem Middelkoop Sees..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-16T21:00:20+00:00",
+   "last_seen": "2026-12-16T21:00:20+00:00",
+   "summary": "&#9654; Bitcoin Magazine Willem Middelkoop Sees Bitcoin Bottom at $35K Before \u201cUnbelievable Moves to the Upside\u201d Commodity Discovery Fund founder Willem Middelkoop sees Bitcoin bottoming near $35,000 before a potential surge into hard assets. This post Willem Middelkoop Sees...",
+   "tags": [
+    "bitcoin",
+    "markets"
    ]
   },
   {

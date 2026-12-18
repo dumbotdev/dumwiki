@@ -1,6 +1,386 @@
 {
- "updated": "2026-12-18T01:32:27.233801+00:00",
+ "updated": "2026-12-18T08:27:42.214321+00:00",
  "events": [
+  {
+   "id": "e8897a1249",
+   "title": "Monad\u2019s MON Jumps 34% in a Week Ahead of Token Unlock",
+   "date": "2026-12-18T08:26:01+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Monad\u2019s MON Jumps 34% in a Week Ahead of Token Unlock",
+     "url": "https://thedefiant.io/news/tokens/monad-s-mon-jumps-34-in-a-week-ahead-of-token-unlock",
+     "date": "2026-12-18T08:26:01+00:00",
+     "summary": "MON outpaced Bitcoin, Ether and Solana but remained about 6% below the low it set when its first insider lockup ended in November."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T08:26:01+00:00",
+   "last_seen": "2026-12-18T08:26:01+00:00",
+   "summary": "MON outpaced Bitcoin, Ether and Solana but remained about 6% below the low it set when its first insider lockup ended in November.",
+   "tags": [
+    "bitcoin",
+    "ethereum",
+    "solana"
+   ]
+  },
+  {
+   "id": "4c29023083",
+   "title": "BOJ lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+   "date": "2026-12-18T07:52:10+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "BOJ lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+     "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+     "date": "2026-12-18T07:52:10+00:00",
+     "summary": "Bitcoin held steady while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious headwind for cryptocurrencies and other assets."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T07:52:10+00:00",
+   "last_seen": "2026-12-18T07:52:10+00:00",
+   "summary": "Bitcoin held steady while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious headwind for cryptocurrencies and other assets.",
+   "tags": [
+    "bitcoin",
+    "macro"
+   ]
+  },
+  {
+   "id": "c67770854b",
+   "title": "Telos Begins EVM Recovery With Transactions Still Paused",
+   "date": "2026-12-18T07:51:16+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Telos Begins EVM Recovery With Transactions Still Paused",
+     "url": "https://thedefiant.io/news/hacks/telos-begins-evm-recovery-with-transactions-still-paused",
+     "date": "2026-12-18T07:51:16+00:00",
+     "summary": "The Telos Foundation says it has taken on the full loss of about 23 million TLOS. Read-only access is back, but the bridge remains closed."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T07:51:16+00:00",
+   "last_seen": "2026-12-18T07:51:16+00:00",
+   "summary": "The Telos Foundation says it has taken on the full loss of about 23 million TLOS. Read-only access is back, but the bridge remains closed.",
+   "tags": []
+  },
+  {
+   "id": "38fb672e80",
+   "title": "PlatON Pauses Cross-Chain Bridge After Security Incident",
+   "date": "2026-12-18T07:40:22+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "PlatON Pauses Cross-Chain Bridge After Security Incident",
+     "url": "https://thedefiant.io/news/security/platon-pauses-cross-chain-bridge-after-security-incident",
+     "date": "2026-12-18T07:40:22+00:00",
+     "summary": "The network asked LAT holders to stop moving or trading the token until further notice. It did not say whether users lost funds."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T07:40:22+00:00",
+   "last_seen": "2026-12-18T07:40:22+00:00",
+   "summary": "The network asked LAT holders to stop moving or trading the token until further notice. It did not say whether users lost funds.",
+   "tags": []
+  },
+  {
+   "id": "c29cd79f6b",
+   "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+   "date": "2026-12-18T07:24:15+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+     "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-18T07:24:15+00:00",
+     "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T07:24:15+00:00",
+   "last_seen": "2026-12-18T07:24:15+00:00",
+   "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
+   "tags": [
+    "bitcoin",
+    "etfs",
+    "ethereum",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "9216fa8129",
+   "title": "THORChain Says It Halted Ethereum Double-Spend Attempt",
+   "date": "2026-12-18T07:17:31+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "THORChain Says It Halted Ethereum Double-Spend Attempt",
+     "url": "https://thedefiant.io/news/hacks/thorchain-says-it-halted-ethereum-double-spend-attempt",
+     "date": "2026-12-18T07:17:31+00:00",
+     "summary": "The cross-chain exchange said the attacker deposited more than they withdrew. Ethereum swaps still pause when payouts back up."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T07:17:31+00:00",
+   "last_seen": "2026-12-18T07:17:31+00:00",
+   "summary": "The cross-chain exchange said the attacker deposited more than they withdrew. Ethereum swaps still pause when payouts back up.",
+   "tags": [
+    "ethereum",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "6ffcaf5c25",
+   "title": "Micron Shares Slide Despite Forecast Above Estimates",
+   "date": "2026-12-18T06:23:41+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Micron Shares Slide Despite Forecast Above Estimates",
+     "url": "https://thedefiant.io/frontier/ai/micron-shares-slide-despite-forecast-above-estimates",
+     "date": "2026-12-18T06:23:41+00:00",
+     "summary": "The memory chipmaker\u2019s sales, margin and earnings outlook topped analyst estimates reported by Bloomberg. Micron says its high-bandwidth memory is sold out for 2027."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T06:23:41+00:00",
+   "last_seen": "2026-12-18T06:23:41+00:00",
+   "summary": "The memory chipmaker\u2019s sales, margin and earnings outlook topped analyst estimates reported by Bloomberg. Micron says its high-bandwidth memory is sold out for 2027.",
+   "tags": []
+  },
+  {
+   "id": "d02c8136df",
+   "title": "Jack Dorsey\u2019s Block to pay $964 million to settle DOJ anti-money laundering charges",
+   "date": "2026-12-18T06:12:39+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Jack Dorsey\u2019s Block to pay $964 million to settle DOJ anti-money laundering charges",
+     "url": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
+     "date": "2026-12-18T06:12:39+00:00",
+     "summary": "The DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the terms of the agreement."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T06:12:39+00:00",
+   "last_seen": "2026-12-18T06:12:39+00:00",
+   "summary": "The DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the terms of the agreement.",
+   "tags": []
+  },
+  {
+   "id": "5dc4f54eb4",
+   "title": "JPMorgan says quantum fears turn bitcoin traders \u2018extremely bearish\u2019, Justin Drake warns of a more serious cryptographic attack, and more",
+   "date": "2026-12-18T05:40:00+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "JPMorgan says quantum fears turn bitcoin traders \u2018extremely bearish\u2019, Justin Drake warns of a more serious cryptographic attack, and more",
+     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+     "date": "2026-12-18T05:40:00+00:00",
+     "summary": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T05:40:00+00:00",
+   "last_seen": "2026-12-18T05:40:00+00:00",
+   "summary": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more.",
+   "tags": [
+    "bitcoin",
+    "ethereum",
+    "security"
+   ]
+  },
+  {
+   "id": "8073e608cf",
+   "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+   "date": "2026-12-18T05:30:56+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+     "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+     "date": "2026-12-18T05:30:56+00:00",
+     "summary": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T05:30:56+00:00",
+   "last_seen": "2026-12-18T05:30:56+00:00",
+   "summary": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "988817d1eb",
+   "title": "Bitcoin developers publish revised \u2018Waystone\u2019 quantum upgrade proposal following community pushback",
+   "date": "2026-12-18T04:44:13+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Bitcoin developers publish revised \u2018Waystone\u2019 quantum upgrade proposal following community pushback",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+     "date": "2026-12-18T04:44:13+00:00",
+     "summary": "Bitcoin developers released the revised 'Waystone' proposal, removing the Tripwire feature and expected disabling."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T04:44:13+00:00",
+   "last_seen": "2026-12-18T04:44:13+00:00",
+   "summary": "Bitcoin developers released the revised 'Waystone' proposal, removing the Tripwire feature and expected disabling.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "3f72d8e3af",
+   "title": "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade",
+   "date": "2026-12-18T04:43:46+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade",
+     "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-18T04:43:46+00:00",
+     "summary": "Crypto firms have warned that Ethereum developers\u2019 choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T04:43:46+00:00",
+   "last_seen": "2026-12-18T04:43:46+00:00",
+   "summary": "Crypto firms have warned that Ethereum developers\u2019 choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "0ee55dc1ee",
+   "title": "Ethereum\u2019s January upgrade could leave stETH balances temporarily out of sync with staking rewards",
+   "date": "2026-12-18T03:30:54+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Ethereum\u2019s January upgrade could leave stETH balances temporarily out of sync with staking rewards",
+     "url": "https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards/",
+     "date": "2026-12-18T03:30:54+00:00",
+     "summary": "Ethereum confirmed Jan. 26 for Glamsterdam, giving Lido a tight window to keep stETH balance updates and wstETH conversion rates on schedule. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T03:30:54+00:00",
+   "last_seen": "2026-12-18T03:30:54+00:00",
+   "summary": "Ethereum confirmed Jan. 26 for Glamsterdam, giving Lido a tight window to keep stETH balance updates and wstETH conversion rates on schedule. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "defi",
+    "ethereum",
+    "macro"
+   ]
+  },
+  {
+   "id": "5566fc84be",
+   "title": "Bank of Japan Raises Overnight Rate Target to Around 1.5%",
+   "date": "2026-12-18T03:13:29+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Bank of Japan Raises Overnight Rate Target to Around 1.5%",
+     "url": "https://thedefiant.io/news/markets/bank-of-japan-raises-overnight-rate-target-to-around-1-5",
+     "date": "2026-12-18T03:13:29+00:00",
+     "summary": "The board voted 7\u20132 for a hike that can squeeze yen-funded trades and spill into crypto if investors sell assets to raise cash."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T03:13:29+00:00",
+   "last_seen": "2026-12-18T03:13:29+00:00",
+   "summary": "The board voted 7\u20132 for a hike that can squeeze yen-funded trades and spill into crypto if investors sell assets to raise cash.",
+   "tags": [
+    "funding"
+   ]
+  },
+  {
+   "id": "12e0060e59",
+   "title": "\u2018No longer just a crypto company\u2019: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
+   "date": "2026-12-18T02:36:49+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "\u2018No longer just a crypto company\u2019: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
+     "url": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+     "date": "2026-12-18T02:36:49+00:00",
+     "summary": "Coinbase has already rolled out its in-app AI agents and a feature allowing users to connect their agents to the trading app."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T02:36:49+00:00",
+   "last_seen": "2026-12-18T02:36:49+00:00",
+   "summary": "Coinbase has already rolled out its in-app AI agents and a feature allowing users to connect their agents to the trading app.",
+   "tags": [
+    "ai",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "21782580e5",
+   "title": "Node.js 26.15.1 Fixes Critical Flaw in JSON Parsing",
+   "date": "2026-12-18T02:11:14+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Node.js 26.15.1 Fixes Critical Flaw in JSON Parsing",
+     "url": "https://thedefiant.io/frontier/technology/node-js-26-15-1-fixes-critical-flaw-in-json-parsing",
+     "date": "2026-12-18T02:11:14+00:00",
+     "summary": "The project says the bug can crash older Node.js 26 releases and let attackers run code in some setups. Versions 24.x and 22.x are unaffected."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T02:11:14+00:00",
+   "last_seen": "2026-12-18T02:11:14+00:00",
+   "summary": "The project says the bug can crash older Node.js 26 releases and let attackers run code in some setups. Versions 24.x and 22.x are unaffected.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "id": "dbfb59b8dd",
+   "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+   "date": "2026-12-18T01:45:14+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+     "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-18T01:45:14+00:00",
+     "summary": "The launch adds to competition among crypto exchanges racing to become \u201ceverything exchanges\u201d in Australia and globally."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T01:45:14+00:00",
+   "last_seen": "2026-12-18T01:45:14+00:00",
+   "summary": "The launch adds to competition among crypto exchanges racing to become \u201ceverything exchanges\u201d in Australia and globally.",
+   "tags": [
+    "exchanges"
+   ]
+  },
+  {
+   "id": "b514d86105",
+   "title": "Thinking Machines Opens Inkling Interaction Preview",
+   "date": "2026-12-18T01:40:35+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Thinking Machines Opens Inkling Interaction Preview",
+     "url": "https://thedefiant.io/frontier/ai/thinking-machines-opens-inkling-interaction-preview",
+     "date": "2026-12-18T01:40:35+00:00",
+     "summary": "The voice model led an independent test of simulated support calls with an Inkling 2 backend. The free US playground uses a different setup."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T01:40:35+00:00",
+   "last_seen": "2026-12-18T01:40:35+00:00",
+   "summary": "The voice model led an independent test of simulated support calls with an Inkling 2 backend. The free US playground uses a different setup.",
+   "tags": []
+  },
   {
    "id": "bcee49c070",
    "title": "US Banks Face AI-Assisted Cyberattacks, WSJ Reports",

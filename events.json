@@ -1,6 +1,380 @@
 {
- "updated": "2026-12-17T21:19:04.828484+00:00",
+ "updated": "2026-12-18T01:32:27.233801+00:00",
  "events": [
+  {
+   "id": "bcee49c070",
+   "title": "US Banks Face AI-Assisted Cyberattacks, WSJ Reports",
+   "date": "2026-12-18T01:14:08+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "US Banks Face AI-Assisted Cyberattacks, WSJ Reports",
+     "url": "https://thedefiant.io/frontier/ai/us-banks-face-ai-assisted-cyberattacks-wsj-reports",
+     "date": "2026-12-18T01:14:08+00:00",
+     "summary": "Several major banks suspect China and other state actors were behind a significant share of the attacks. The Journal did not confirm any bank breaches."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T01:14:08+00:00",
+   "last_seen": "2026-12-18T01:14:08+00:00",
+   "summary": "Several major banks suspect China and other state actors were behind a significant share of the attacks. The Journal did not confirm any bank breaches.",
+   "tags": []
+  },
+  {
+   "id": "df6b36fcd0",
+   "title": "Zcash activates an opt-in quantum defense for its $8 billion public pool",
+   "date": "2026-12-18T01:10:45+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Zcash activates an opt-in quantum defense for its $8 billion public pool",
+     "url": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/",
+     "date": "2026-12-18T01:10:45+00:00",
+     "summary": "ZEC rose about 11% over 24 hours, and holders need a compatible wallet and a new address to use the protection. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T01:10:45+00:00",
+   "last_seen": "2026-12-18T01:10:45+00:00",
+   "summary": "ZEC rose about 11% over 24 hours, and holders need a compatible wallet and a new address to use the protection. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": []
+  },
+  {
+   "id": "88109a9058",
+   "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "date": "2026-12-18T00:18:02+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+     "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-18T00:18:02+00:00",
+     "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T00:18:02+00:00",
+   "last_seen": "2026-12-18T00:18:02+00:00",
+   "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "b74c9af0f7",
+   "title": "Uphold\u2019s new XRP yield product could leave users waiting days to recover their tokens",
+   "date": "2026-12-17T23:50:43+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Uphold\u2019s new XRP yield product could leave users waiting days to recover their tokens",
+     "url": "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/",
+     "date": "2026-12-17T23:50:43+00:00",
+     "summary": "The wait can depend on how quickly the vault frees assets and how quickly Flare\u2019s system turns FXRP back into native XRP. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T23:50:43+00:00",
+   "last_seen": "2026-12-17T23:50:43+00:00",
+   "summary": "The wait can depend on how quickly the vault frees assets and how quickly Flare\u2019s system turns FXRP back into native XRP. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "defi"
+   ]
+  },
+  {
+   "id": "eca8173d5c",
+   "title": "FBI Warns of North Korean Job Scam Targeting Crypto Staff",
+   "date": "2026-12-17T23:46:29+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "FBI Warns of North Korean Job Scam Targeting Crypto Staff",
+     "url": "https://thedefiant.io/news/security/fbi-warns-of-north-korean-job-scam-targeting-crypto-staff",
+     "date": "2026-12-17T23:46:29+00:00",
+     "summary": "The bureau listed four domains tied to the fake company CITA Lab and asked anyone who had contact with it to come forward."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T23:46:29+00:00",
+   "last_seen": "2026-12-17T23:46:29+00:00",
+   "summary": "The bureau listed four domains tied to the fake company CITA Lab and asked anyone who had contact with it to come forward.",
+   "tags": []
+  },
+  {
+   "id": "9c3bd5fa63",
+   "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker\u2019s Reviews Vendor",
+   "date": "2026-12-17T22:59:41+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker\u2019s Reviews Vendor",
+     "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+     "date": "2026-12-17T22:59:41+00:00",
+     "summary": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company\u2019s support staff."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T22:59:41+00:00",
+   "last_seen": "2026-12-17T22:59:41+00:00",
+   "summary": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company\u2019s support staff.",
+   "tags": [
+    "bitcoin",
+    "security"
+   ]
+  },
+  {
+   "id": "9c11bf7e17",
+   "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+   "date": "2026-12-17T22:41:13+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+     "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+     "date": "2026-12-17T22:41:13+00:00",
+     "summary": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T22:41:13+00:00",
+   "last_seen": "2026-12-17T22:41:13+00:00",
+   "summary": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
+   "tags": [
+    "bitcoin",
+    "legal"
+   ]
+  },
+  {
+   "id": "09b66e6917",
+   "title": "Solana\u2019s inflation overhaul could cut staking issuance rewards by 22% over three years",
+   "date": "2026-12-17T22:40:30+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Solana\u2019s inflation overhaul could cut staking issuance rewards by 22% over three years",
+     "url": "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/",
+     "date": "2026-12-17T22:40:30+00:00",
+     "summary": "With activation still pending, the proposed schedule would cut issuance rewards for delegators and reduce dilution for unstaked holders. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T22:40:30+00:00",
+   "last_seen": "2026-12-17T22:40:30+00:00",
+   "summary": "With activation still pending, the proposed schedule would cut issuance rewards for delegators and reduce dilution for unstaked holders. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "defi",
+    "macro",
+    "solana"
+   ]
+  },
+  {
+   "id": "e99aee721a",
+   "title": "Bitcoin\u2019s Waystone Proposal Drops the P-521 Tripwire",
+   "date": "2026-12-17T22:38:07+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Bitcoin\u2019s Waystone Proposal Drops the P-521 Tripwire",
+     "url": "https://thedefiant.io/news/security/bitcoin-s-waystone-proposal-drops-the-p-521-tripwire",
+     "date": "2026-12-17T22:38:07+00:00",
+     "summary": "The revised design recommends, rather than requires, a hash-based fallback for wallets. No activation is scheduled."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T22:38:07+00:00",
+   "last_seen": "2026-12-17T22:38:07+00:00",
+   "summary": "The revised design recommends, rather than requires, a hash-based fallback for wallets. No activation is scheduled.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "a101c27d36",
+   "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
+   "date": "2026-12-17T22:27:14+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
+     "url": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
+     "date": "2026-12-17T22:27:14+00:00",
+     "summary": "&#9654; Bitcoin Magazine Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin BitHedge founder and managing partner Daniel Holbrook explains why stress in commercial real estate could push capital toward Bitcoin. This post Daniel Holbrook: Why Distressed..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T22:27:14+00:00",
+   "last_seen": "2026-12-17T22:27:14+00:00",
+   "summary": "&#9654; Bitcoin Magazine Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin BitHedge founder and managing partner Daniel Holbrook explains why stress in commercial real estate could push capital toward Bitcoin. This post Daniel Holbrook: Why Distressed...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "54f0123cf9",
+   "title": "Block to Pay $764.4 Million in Cash App Case After Credits",
+   "date": "2026-12-17T22:03:19+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Block to Pay $764.4 Million in Cash App Case After Credits",
+     "url": "https://thedefiant.io/converge/regulation/block-to-pay-764-4-million-in-cash-app-case-after-credits",
+     "date": "2026-12-17T22:03:19+00:00",
+     "summary": "The Justice Department agreed to defer prosecution for three years under a deal that requires Block to strengthen Cash App\u2019s anti-money laundering controls and report on them annually."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T22:03:19+00:00",
+   "last_seen": "2026-12-17T22:03:19+00:00",
+   "summary": "The Justice Department agreed to defer prosecution for three years under a deal that requires Block to strengthen Cash App\u2019s anti-money laundering controls and report on them annually.",
+   "tags": []
+  },
+  {
+   "id": "7f7251e0ba",
+   "title": "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express",
+   "date": "2026-12-17T22:02:28+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express",
+     "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-17T22:02:28+00:00",
+     "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI\u2019s IPOs could suck investment from crypto over the next six months."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T22:02:28+00:00",
+   "last_seen": "2026-12-17T22:02:28+00:00",
+   "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI\u2019s IPOs could suck investment from crypto over the next six months.",
+   "tags": [
+    "ai",
+    "exchanges",
+    "security"
+   ]
+  },
+  {
+   "id": "a91030ebaa",
+   "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+   "date": "2026-12-17T21:47:02+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+     "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+     "date": "2026-12-17T21:47:02+00:00",
+     "summary": "Block didn\u2019t maintain an effective anti-money laundering program, the DOJ said."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T21:47:02+00:00",
+   "last_seen": "2026-12-17T21:47:02+00:00",
+   "summary": "Block didn\u2019t maintain an effective anti-money laundering program, the DOJ said.",
+   "tags": []
+  },
+  {
+   "id": "b059362d86",
+   "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+   "date": "2026-12-17T21:44:08+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+     "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-17T21:44:08+00:00",
+     "summary": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T21:44:08+00:00",
+   "last_seen": "2026-12-17T21:44:08+00:00",
+   "summary": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
+   "tags": [
+    "ethereum",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "e4a8fa0239",
+   "title": "Senate Panel Threatens to Compel Nvidia\u2019s Board Chair to Testify Over AI Chip Exports to China",
+   "date": "2026-12-17T21:35:52+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Senate Panel Threatens to Compel Nvidia\u2019s Board Chair to Testify Over AI Chip Exports to China",
+     "url": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+     "date": "2026-12-17T21:35:52+00:00",
+     "summary": "Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a month ago as lawmakers investigate how restricted American AI chips reach China."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T21:35:52+00:00",
+   "last_seen": "2026-12-17T21:35:52+00:00",
+   "summary": "Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a month ago as lawmakers investigate how restricted American AI chips reach China.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "a3144f3106",
+   "title": "SEC proposal gives Wall Street a $980,000 reason to favor one stablecoin over another",
+   "date": "2026-12-17T21:30:02+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "SEC proposal gives Wall Street a $980,000 reason to favor one stablecoin over another",
+     "url": "https://cryptoslate.com/sec-proposal-gives-wall-street-a-980000-reason-to-favor-one-stablecoin-over-another/",
+     "date": "2026-12-17T21:30:02+00:00",
+     "summary": "Equal broker-dealer positions would face different deductions, while holders of qualifying stablecoins would still lack pass-through insurance on reserve deposits. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T21:30:02+00:00",
+   "last_seen": "2026-12-17T21:30:02+00:00",
+   "summary": "Equal broker-dealer positions would face different deductions, while holders of qualifying stablecoins would still lack pass-through insurance on reserve deposits. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The...",
+   "tags": [
+    "regulation",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "1dd556d284",
+   "title": "FTC, DOJ Say \u2018Reverse Acquihires\u2019 Can Require Filings",
+   "date": "2026-12-17T21:24:52+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "FTC, DOJ Say \u2018Reverse Acquihires\u2019 Can Require Filings",
+     "url": "https://thedefiant.io/frontier/regulation/ftc-doj-say-reverse-acquihires-can-require-filings",
+     "date": "2026-12-17T21:24:52+00:00",
+     "summary": "A nonexclusive technology license can count as part of an asset acquisition when key employees move with it, the US antitrust agencies said."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T21:24:52+00:00",
+   "last_seen": "2026-12-17T21:24:52+00:00",
+   "summary": "A nonexclusive technology license can count as part of an asset acquisition when key employees move with it, the US antitrust agencies said.",
+   "tags": [
+    "funding"
+   ]
+  },
+  {
+   "id": "f16489fe0a",
+   "title": "Micron Trims First-Half Capex Plan to About $24 Billion",
+   "date": "2026-12-17T21:21:15+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Micron Trims First-Half Capex Plan to About $24 Billion",
+     "url": "https://thedefiant.io/frontier/technology/micron-trims-first-half-capex-plan-to-about-24-billion",
+     "date": "2026-12-17T21:21:15+00:00",
+     "summary": "The chipmaker still expects to spend more in the second half of fiscal 2027 as construction picks up. Its high-bandwidth memory is already sold out for calendar 2027."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-17T21:21:15+00:00",
+   "last_seen": "2026-12-17T21:21:15+00:00",
+   "summary": "The chipmaker still expects to spend more in the second half of fiscal 2027 as construction picks up. Its high-bandwidth memory is already sold out for calendar 2027.",
+   "tags": []
+  },
   {
    "id": "05df7dba87",
    "title": "Micron Adds $36 Billion to Its Stock Buyback Program",

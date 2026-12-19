@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-19T06:26:53.809747+00:00",
+ "updated": "2026-12-19T13:22:33.257725+00:00",
  "events": [
+  {
+   "id": "95474b5658",
+   "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+   "date": "2026-12-19T13:00:00+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+     "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+     "date": "2026-12-19T13:00:00+00:00",
+     "summary": "Experts call for a bigger capital cushion as falling asset prices renew concerns about USDT\u2019s backing. Tether pointed to its separate $20 billion portfolio as a potential source."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-19T13:00:00+00:00",
+   "last_seen": "2026-12-19T13:00:00+00:00",
+   "summary": "Experts call for a bigger capital cushion as falling asset prices renew concerns about USDT\u2019s backing. Tether pointed to its separate $20 billion portfolio as a potential source.",
+   "tags": [
+    "bitcoin",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "d4aacd7704",
+   "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+   "date": "2026-12-19T12:39:00+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+     "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+     "date": "2026-12-19T12:39:00+00:00",
+     "summary": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-19T12:39:00+00:00",
+   "last_seen": "2026-12-19T12:39:00+00:00",
+   "summary": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%.",
+   "tags": [
+    "bitcoin",
+    "ethereum",
+    "markets"
+   ]
+  },
+  {
+   "id": "f58221fb53",
+   "title": "Panoptic Halts V2 Options Markets After Funds Drained",
+   "date": "2026-12-19T08:55:43+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Panoptic Halts V2 Options Markets After Funds Drained",
+     "url": "https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained",
+     "date": "2026-12-19T08:55:43+00:00",
+     "summary": "Security firm SlowMist estimated losses at about $404,500. Ethereum records show a wallet linked to the incident deposited 231.1 ETH into Tornado Cash."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-19T08:55:43+00:00",
+   "last_seen": "2026-12-19T08:55:43+00:00",
+   "summary": "Security firm SlowMist estimated losses at about $404,500. Ethereum records show a wallet linked to the incident deposited 231.1 ETH into Tornado Cash.",
+   "tags": [
+    "ethereum",
+    "security"
+   ]
+  },
+  {
+   "id": "d9bf046c12",
+   "title": "Why Evernorth needed 20 million more XRP just to stand still",
+   "date": "2026-12-19T08:30:39+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Why Evernorth needed 20 million more XRP just to stand still",
+     "url": "https://cryptoslate.com/why-evernorth-needed-20-million-more-xrp-just-to-stand-still/",
+     "date": "2026-12-19T08:30:39+00:00",
+     "summary": "Anyone holding 100 shares of Evernorth when the company completed its public merger in October held an indirect claim on roughly 607 XRP inside its corporate treasury. Over the following seven weeks, Evernorth bought roughly 28 million more tokens, nudging the backing behind..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-19T08:30:39+00:00",
+   "last_seen": "2026-12-19T08:30:39+00:00",
+   "summary": "Anyone holding 100 shares of Evernorth when the company completed its public merger in October held an indirect claim on roughly 607 XRP inside its corporate treasury. Over the following seven weeks, Evernorth bought roughly 28 million more tokens, nudging the backing behind...",
+   "tags": [
+    "macro"
+   ]
+  },
   {
    "id": "d83b8178d0",
    "title": "Bitcoin\u2019s \u2018Waystone\u2019 quantum plan drops Tripwire, old BTC wallets move $92 million, and more",

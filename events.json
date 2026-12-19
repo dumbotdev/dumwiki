@@ -1,6 +1,216 @@
 {
- "updated": "2026-12-19T00:39:47.582821+00:00",
+ "updated": "2026-12-19T06:26:53.809747+00:00",
  "events": [
+  {
+   "id": "d83b8178d0",
+   "title": "Bitcoin\u2019s \u2018Waystone\u2019 quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+   "date": "2026-12-19T05:30:00+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Bitcoin\u2019s \u2018Waystone\u2019 quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+     "date": "2026-12-19T05:30:00+00:00",
+     "summary": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-19T05:30:00+00:00",
+   "last_seen": "2026-12-19T05:30:00+00:00",
+   "summary": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "525987f9c6",
+   "title": "Prime Intellect Releases INTELLECT-4 With Open Weights",
+   "date": "2026-12-19T05:16:54+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Prime Intellect Releases INTELLECT-4 With Open Weights",
+     "url": "https://thedefiant.io/frontier/ai/prime-intellect-releases-intellect-4-with-open-weights",
+     "date": "2026-12-19T05:16:54+00:00",
+     "summary": "The model was trained to delegate subtasks and write summaries that let agent software resume long jobs. Developers can self-host it with vLLM, but the launch recipe calls for multiple data-center GPUs."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-19T05:16:54+00:00",
+   "last_seen": "2026-12-19T05:16:54+00:00",
+   "summary": "The model was trained to delegate subtasks and write summaries that let agent software resume long jobs. Developers can self-host it with vLLM, but the launch recipe calls for multiple data-center GPUs.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "544ba864a5",
+   "title": "DeepMind Extends Security Proofs for an Arm Build of libsignal",
+   "date": "2026-12-19T04:20:36+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "DeepMind Extends Security Proofs for an Arm Build of libsignal",
+     "url": "https://thedefiant.io/frontier/ai/deepmind-extends-security-proofs-for-an-arm-build-of-libsignal",
+     "date": "2026-12-19T04:20:36+00:00",
+     "summary": "Gemini agents wrote machine-checked proofs for selected security properties of Signal\u2019s one-to-one messaging code, not the full app."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-19T04:20:36+00:00",
+   "last_seen": "2026-12-19T04:20:36+00:00",
+   "summary": "Gemini agents wrote machine-checked proofs for selected security properties of Signal\u2019s one-to-one messaging code, not the full app.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "2a0881f58e",
+   "title": "SEC staff\u2019s new crypto lending position puts Aave and Morpho\u2019s control over yields in focus",
+   "date": "2026-12-19T03:30:01+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "SEC staff\u2019s new crypto lending position puts Aave and Morpho\u2019s control over yields in focus",
+     "url": "https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/",
+     "date": "2026-12-19T03:30:01+00:00",
+     "summary": "Aave\u2019s proposed rate changes and Morpho Blue\u2019s fee switch show how pool administrators can reshape returns after users deposit. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-19T03:30:01+00:00",
+   "last_seen": "2026-12-19T03:30:01+00:00",
+   "summary": "Aave\u2019s proposed rate changes and Morpho Blue\u2019s fee switch show how pool administrators can reshape returns after users deposit. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "defi",
+    "regulation"
+   ]
+  },
+  {
+   "id": "a4ba0447e3",
+   "title": "Next Claude Opus to Block LLM Pretraining Research Requests",
+   "date": "2026-12-19T02:15:26+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Next Claude Opus to Block LLM Pretraining Research Requests",
+     "url": "https://thedefiant.io/frontier/ai/next-claude-opus-to-block-llm-pretraining-research-requests",
+     "date": "2026-12-19T02:15:26+00:00",
+     "summary": "Anthropic is also changing how it trains public Claude models to slow their gains in large language model research. Its internal research models won\u2019t have the same limits."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-19T02:15:26+00:00",
+   "last_seen": "2026-12-19T02:15:26+00:00",
+   "summary": "Anthropic is also changing how it trains public Claude models to slow their gains in large language model research. Its internal research models won\u2019t have the same limits.",
+   "tags": []
+  },
+  {
+   "id": "58fd6bfd12",
+   "title": "Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation",
+   "date": "2026-12-19T02:10:16+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation",
+     "url": "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/",
+     "date": "2026-12-19T02:10:16+00:00",
+     "summary": "A nearly matching amount reached a wallet tagged Bitfinex minutes later, and payment to judgment creditors remains unconfirmed. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-19T02:10:16+00:00",
+   "last_seen": "2026-12-19T02:10:16+00:00",
+   "summary": "A nearly matching amount reached a wallet tagged Bitfinex minutes later, and payment to judgment creditors remains unconfirmed. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "legal",
+    "markets",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "c52bbbade8",
+   "title": "Trade.xyz Raises Anthropic Perp Cap to $1.25 Billion",
+   "date": "2026-12-19T01:21:19+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Trade.xyz Raises Anthropic Perp Cap to $1.25 Billion",
+     "url": "https://thedefiant.io/news/markets/trade-xyz-raises-anthropic-perp-cap-to-1-25-billion",
+     "date": "2026-12-19T01:21:19+00:00",
+     "summary": "The stock-linked contract ranked fourth on Hyperliquid with roughly $804 million in open interest after the increase, behind only bitcoin, ether and HYPE."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-19T01:21:19+00:00",
+   "last_seen": "2026-12-19T01:21:19+00:00",
+   "summary": "The stock-linked contract ranked fourth on Hyperliquid with roughly $804 million in open interest after the increase, behind only bitcoin, ether and HYPE.",
+   "tags": [
+    "bitcoin",
+    "ethereum",
+    "funding"
+   ]
+  },
+  {
+   "id": "a17cb4ba85",
+   "title": "Russia could reverse months of USDT tax charges under new legislation",
+   "date": "2026-12-19T00:50:58+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Russia could reverse months of USDT tax charges under new legislation",
+     "url": "https://cryptoslate.com/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation/",
+     "date": "2026-12-19T00:50:58+00:00",
+     "summary": "Qualifying sales could be exempt back to Sept. 1 once the law is officially published, with any VAT adjustment depending on the transaction. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-19T00:50:58+00:00",
+   "last_seen": "2026-12-19T00:50:58+00:00",
+   "summary": "Qualifying sales could be exempt back to Sept. 1 once the law is officially published, with any VAT adjustment depending on the transaction. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "regulation",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "a8a95dd6d3",
+   "title": "NODE Calls V1 Punks 'PrePunks,' Not CryptoPunks",
+   "date": "2026-12-19T00:48:48+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "NODE Calls V1 Punks 'PrePunks,' Not CryptoPunks",
+     "url": "https://thedefiant.io/news/nfts-and-web3/node-calls-v1-punks-prepunks-not-cryptopunks",
+     "date": "2026-12-19T00:48:48+00:00",
+     "summary": "The CryptoPunks IP owner says its branding cannot be used to market the original tokens. Wrapped V1 Punks remain listed on OpenSea under the new name."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-19T00:48:48+00:00",
+   "last_seen": "2026-12-19T00:48:48+00:00",
+   "summary": "The CryptoPunks IP owner says its branding cannot be used to market the original tokens. Wrapped V1 Punks remain listed on OpenSea under the new name.",
+   "tags": []
+  },
+  {
+   "id": "cd0e4ed97f",
+   "title": "Alp\u00f6ge Says Claude Interrupted Riemann Proof Cleanup",
+   "date": "2026-12-19T00:40:13+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Alp\u00f6ge Says Claude Interrupted Riemann Proof Cleanup",
+     "url": "https://thedefiant.io/frontier/ai/alp-ge-says-claude-interrupted-riemann-proof-cleanup",
+     "date": "2026-12-19T00:40:13+00:00",
+     "summary": "The Anthropic mathematician apologized for rushing a separate batch of coded proof files to an MIT verifier. The way those files were shared helped prompt a petition urging colleagues to stop working with him."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-19T00:40:13+00:00",
+   "last_seen": "2026-12-19T00:40:13+00:00",
+   "summary": "The Anthropic mathematician apologized for rushing a separate batch of coded proof files to an MIT verifier. The way those files were shared helped prompt a petition urging colleagues to stop working with him.",
+   "tags": []
+  },
   {
    "id": "8b4f6fb74f",
    "title": "SEC Adopts Repeal of US Stock Order Protection Rule",
@@ -1155,12 +1365,19 @@
      "url": "https://thedefiant.io/news/defi/3jane-turns-to-weekly-auctions-for-usd3-redemptions",
      "date": "2026-12-18T17:34:23+00:00",
      "summary": "The first round is slated to allocate $5.56 million to $7.78 million on Dec. 25, pending audits. Holders who accept the deepest discounts get priority."
+    },
+    {
+     "source": "The Defiant",
+     "title": "3Jane Turns to Auctions as Re Works to Reopen Redemptions",
+     "url": "https://thedefiant.io/news/defi/3jane-turns-to-auctions-as-re-works-to-reopen-redemptions",
+     "date": "2026-12-19T05:19:14+00:00",
+     "summary": "USD3 holders will bid for cash by offering to redeem at a discount. Re says it will restore instant reUSD withdrawals as it frees up reinsurance capital."
     }
    ],
-   "score": 10,
+   "score": 11,
    "first_seen": "2026-12-18T17:34:23+00:00",
-   "last_seen": "2026-12-18T17:34:23+00:00",
-   "summary": "The first round is slated to allocate $5.56 million to $7.78 million on Dec. 25, pending audits. Holders who accept the deepest discounts get priority.",
+   "last_seen": "2026-12-19T05:19:14+00:00",
+   "summary": "USD3 holders will bid for cash by offering to redeem at a discount. Re says it will restore instant reUSD withdrawals as it frees up reinsurance capital.",
    "tags": []
   },
   {

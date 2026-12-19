@@ -1,6 +1,654 @@
 {
- "updated": "2026-12-18T20:36:56.199362+00:00",
+ "updated": "2026-12-19T00:39:47.582821+00:00",
  "events": [
+  {
+   "id": "8b4f6fb74f",
+   "title": "SEC Adopts Repeal of US Stock Order Protection Rule",
+   "date": "2026-12-18T23:46:53+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "SEC Adopts Repeal of US Stock Order Protection Rule",
+     "url": "https://thedefiant.io/converge/regulation/sec-adopts-repeal-of-us-stock-order-protection-rule",
+     "date": "2026-12-18T23:46:53+00:00",
+     "summary": "Brokers will have more leeway to route stock orders, but their best-execution duty remains. The changes take effect 180 days after Federal Register publication."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T23:46:53+00:00",
+   "last_seen": "2026-12-18T23:46:53+00:00",
+   "summary": "Brokers will have more leeway to route stock orders, but their best-execution duty remains. The changes take effect 180 days after Federal Register publication.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "67721fa43f",
+   "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+   "date": "2026-12-18T23:42:28+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+     "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+     "date": "2026-12-18T23:42:28+00:00",
+     "summary": "Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of \"nonpublic government information\" and commodities fraud."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T23:42:28+00:00",
+   "last_seen": "2026-12-18T23:42:28+00:00",
+   "summary": "Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of \"nonpublic government information\" and commodities fraud.",
+   "tags": [
+    "legal"
+   ]
+  },
+  {
+   "id": "97850fa2f6",
+   "title": "Bitcoin users may need custodians to prove their wallets have quantum protection",
+   "date": "2026-12-18T23:40:53+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Bitcoin users may need custodians to prove their wallets have quantum protection",
+     "url": "https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/",
+     "date": "2026-12-18T23:40:53+00:00",
+     "summary": "Waystone would make a hash-based backup optional, so the same address format could represent different defenses against quantum attacks. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T23:40:53+00:00",
+   "last_seen": "2026-12-18T23:40:53+00:00",
+   "summary": "Waystone would make a hash-based backup optional, so the same address format could represent different defenses against quantum attacks. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "36aede1a3d",
+   "title": "University of Toronto Tells Staff to Plan for Cyber Outages",
+   "date": "2026-12-18T23:19:39+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "University of Toronto Tells Staff to Plan for Cyber Outages",
+     "url": "https://thedefiant.io/frontier/ai/university-of-toronto-tells-staff-to-plan-for-cyber-outages",
+     "date": "2026-12-18T23:19:39+00:00",
+     "summary": "Instructors were asked to be ready to teach and grade exams without digital tools until at least February, Bloomberg reported."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T23:19:39+00:00",
+   "last_seen": "2026-12-18T23:19:39+00:00",
+   "summary": "Instructors were asked to be ready to teach and grade exams without digital tools until at least February, Bloomberg reported.",
+   "tags": []
+  },
+  {
+   "id": "90311bf574",
+   "title": "Soldier Guilty of Wire Fraud in Maduro Polymarket Case",
+   "date": "2026-12-18T23:01:21+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Soldier Guilty of Wire Fraud in Maduro Polymarket Case",
+     "url": "https://thedefiant.io/news/regulation/soldier-guilty-of-wire-fraud-in-maduro-polymarket-case",
+     "date": "2026-12-18T23:01:21+00:00",
+     "summary": "Jurors acquitted Gannon Ken Van Dyke on four counts, including three that relied on treating his bets as swaps under federal commodities law."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T23:01:21+00:00",
+   "last_seen": "2026-12-18T23:01:21+00:00",
+   "summary": "Jurors acquitted Gannon Ken Van Dyke on four counts, including three that relied on treating his bets as swaps under federal commodities law.",
+   "tags": [
+    "legal",
+    "regulation"
+   ]
+  },
+  {
+   "id": "7c54216f5d",
+   "title": "Backpack Touts Stock Transfers for Crypto Margin",
+   "date": "2026-12-18T22:48:40+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Backpack Touts Stock Transfers for Crypto Margin",
+     "url": "https://thedefiant.io/news/cefi/backpack-touts-stock-transfers-for-crypto-margin",
+     "date": "2026-12-18T22:48:40+00:00",
+     "summary": "The exchange says customers can move shares both ways without fees, but its brokerage guide documents only transfers in. Eligible holdings can back crypto trades and dollar loans."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T22:48:40+00:00",
+   "last_seen": "2026-12-18T22:48:40+00:00",
+   "summary": "The exchange says customers can move shares both ways without fees, but its brokerage guide documents only transfers in. Eligible holdings can back crypto trades and dollar loans.",
+   "tags": [
+    "exchanges"
+   ]
+  },
+  {
+   "id": "7cf00de6e2",
+   "title": "Block estimated suspected unemployment fraud accounted for 15.4% of its Bitcoin profits in one quarter",
+   "date": "2026-12-18T22:30:12+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Block estimated suspected unemployment fraud accounted for 15.4% of its Bitcoin profits in one quarter",
+     "url": "https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/",
+     "date": "2026-12-18T22:30:12+00:00",
+     "summary": "A Cash App employee estimated that suspect unemployment payments converted to Bitcoin for withdrawal accounted for 15.4% of Block\u2019s Q2 2020 Bitcoin profits. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T22:30:12+00:00",
+   "last_seen": "2026-12-18T22:30:12+00:00",
+   "summary": "A Cash App employee estimated that suspect unemployment payments converted to Bitcoin for withdrawal accounted for 15.4% of Block\u2019s Q2 2020 Bitcoin profits. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in...",
+   "tags": [
+    "bitcoin",
+    "legal"
+   ]
+  },
+  {
+   "id": "161433cfe7",
+   "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+   "date": "2026-12-18T22:09:09+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+     "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+     "date": "2026-12-18T22:09:09+00:00",
+     "summary": "The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T22:09:09+00:00",
+   "last_seen": "2026-12-18T22:09:09+00:00",
+   "summary": "The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "b3a02cdc14",
+   "title": "Binance restricts KuCoin transactions following EU sanctions",
+   "date": "2026-12-18T22:05:48+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Binance restricts KuCoin transactions following EU sanctions",
+     "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-18T22:05:48+00:00",
+     "summary": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T22:05:48+00:00",
+   "last_seen": "2026-12-18T22:05:48+00:00",
+   "summary": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
+   "tags": [
+    "exchanges"
+   ]
+  },
+  {
+   "id": "ca00f10d0c",
+   "title": "Anthropic Shares Jump 12.78% to Close at Record $155.07",
+   "date": "2026-12-18T21:53:44+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Anthropic Shares Jump 12.78% to Close at Record $155.07",
+     "url": "https://thedefiant.io/frontier/markets/anthropic-shares-jump-12-78-to-close-at-record-155-07",
+     "date": "2026-12-18T21:53:44+00:00",
+     "summary": "Shares of the Claude maker rose 12.78% Friday, three days after some pre-IPO holders became eligible to sell and ahead of its Nasdaq-100 debut."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T21:53:44+00:00",
+   "last_seen": "2026-12-18T21:53:44+00:00",
+   "summary": "Shares of the Claude maker rose 12.78% Friday, three days after some pre-IPO holders became eligible to sell and ahead of its Nasdaq-100 debut.",
+   "tags": []
+  },
+  {
+   "id": "d4bcac424f",
+   "title": "GALA Falls Up to 23% on OKX After 3.5 Billion Tokens Are Minted",
+   "date": "2026-12-18T21:50:25+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "GALA Falls Up to 23% on OKX After 3.5 Billion Tokens Are Minted",
+     "url": "https://thedefiant.io/news/hacks/gala-falls-up-to-23-on-okx-after-3-5-billion-tokens-are-minted",
+     "date": "2026-12-18T21:50:25+00:00",
+     "summary": "Kraken says GALA deposits on Ethereum may be delayed or temporarily unavailable. Its notice did not link the issue to the bridge activity."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T21:50:25+00:00",
+   "last_seen": "2026-12-18T21:50:25+00:00",
+   "summary": "Kraken says GALA deposits on Ethereum may be delayed or temporarily unavailable. Its notice did not link the issue to the bridge activity.",
+   "tags": [
+    "ethereum",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "28101f68fe",
+   "title": "OpenAI Brings ChatGPT\u2019s Skydive Desktop Agent to Windows",
+   "date": "2026-12-18T21:47:08+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "OpenAI Brings ChatGPT\u2019s Skydive Desktop Agent to Windows",
+     "url": "https://thedefiant.io/frontier/ai/openai-brings-chatgpt-s-skydive-desktop-agent-to-windows",
+     "date": "2026-12-18T21:47:08+00:00",
+     "summary": "The rollout is gradual, and a holiday trial offers eligible ChatGPT Plus and Business Standard users up to an hour a week."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T21:47:08+00:00",
+   "last_seen": "2026-12-18T21:47:08+00:00",
+   "summary": "The rollout is gradual, and a holiday trial offers eligible ChatGPT Plus and Business Standard users up to an hour a week.",
+   "tags": [
+    "ai",
+    "legal"
+   ]
+  },
+  {
+   "id": "070c5e36e7",
+   "title": "EDX Markets to Add SoFiUSD for Trading and Collateral",
+   "date": "2026-12-18T21:44:43+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "EDX Markets to Add SoFiUSD for Trading and Collateral",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/edx-markets-to-add-sofiusd-for-trading-and-collateral",
+     "date": "2026-12-18T21:44:43+00:00",
+     "summary": "The deal would give EDX a round-the-clock bank settlement channel and make it a launch partner for SoFi\u2019s interest-bearing deposits for institutions."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T21:44:43+00:00",
+   "last_seen": "2026-12-18T21:44:43+00:00",
+   "summary": "The deal would give EDX a round-the-clock bank settlement channel and make it a launch partner for SoFi\u2019s interest-bearing deposits for institutions.",
+   "tags": [
+    "legal"
+   ]
+  },
+  {
+   "id": "1a05043a4e",
+   "title": "Galaxy Says Wallet Moves Inflated Bitcoin Loss Data",
+   "date": "2026-12-18T21:44:02+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Galaxy Says Wallet Moves Inflated Bitcoin Loss Data",
+     "url": "https://thedefiant.io/news/markets/galaxy-says-wallet-moves-inflated-bitcoin-loss-data",
+     "date": "2026-12-18T21:44:02+00:00",
+     "summary": "Galaxy traced 1.24 million BTC to apparent transfers between wallets controlled by the same owners. Filtering those moves cut its Dec. 16 loss estimate from $7.69 billion to $1.93 billion."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T21:44:02+00:00",
+   "last_seen": "2026-12-18T21:44:02+00:00",
+   "summary": "Galaxy traced 1.24 million BTC to apparent transfers between wallets controlled by the same owners. Filtering those moves cut its Dec. 16 loss estimate from $7.69 billion to $1.93 billion.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "790cf778c4",
+   "title": "Spiko Fund Approved for USDe Can Cap Ethena\u2019s Withdrawals",
+   "date": "2026-12-18T21:40:28+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Spiko Fund Approved for USDe Can Cap Ethena\u2019s Withdrawals",
+     "url": "https://thedefiant.io/news/defi/spiko-fund-approved-for-usde-can-cap-ethena-s-withdrawals",
+     "date": "2026-12-18T21:40:28+00:00",
+     "summary": "Ethena can put up to $1 billion into Spiko\u2019s tokenized fund in 2027. In Sentora\u2019s stress scenario, Ethena could need 21 business days to exit that position if the fund caps withdrawals."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T21:40:28+00:00",
+   "last_seen": "2026-12-18T21:40:28+00:00",
+   "summary": "Ethena can put up to $1 billion into Spiko\u2019s tokenized fund in 2027. In Sentora\u2019s stress scenario, Ethena could need 21 business days to exit that position if the fund caps withdrawals.",
+   "tags": []
+  },
+  {
+   "id": "5bc1625c96",
+   "title": "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
+   "date": "2026-12-18T21:36:02+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
+     "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+     "date": "2026-12-18T21:36:02+00:00",
+     "summary": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T21:36:02+00:00",
+   "last_seen": "2026-12-18T21:36:02+00:00",
+   "summary": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets.",
+   "tags": [
+    "security"
+   ]
+  },
+  {
+   "id": "e9acf61e2d",
+   "title": "Boston Dynamics Aims to Double Atlas\u2019 Factory Speed",
+   "date": "2026-12-18T21:33:14+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Boston Dynamics Aims to Double Atlas\u2019 Factory Speed",
+     "url": "https://thedefiant.io/frontier/technology/boston-dynamics-aims-to-double-atlas-factory-speed",
+     "date": "2026-12-18T21:33:14+00:00",
+     "summary": "Boston Dynamics said Atlas completed 98% of sequencing jobs in the Hyundai pilot, counting jobs it finished with help. People stepped in about once every 20 minutes."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T21:33:14+00:00",
+   "last_seen": "2026-12-18T21:33:14+00:00",
+   "summary": "Boston Dynamics said Atlas completed 98% of sequencing jobs in the Hyundai pilot, counting jobs it finished with help. People stepped in about once every 20 minutes.",
+   "tags": []
+  },
+  {
+   "id": "c77eb60c93",
+   "title": "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019",
+   "date": "2026-12-18T21:31:21+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019",
+     "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-18T21:31:21+00:00",
+     "summary": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T21:31:21+00:00",
+   "last_seen": "2026-12-18T21:31:21+00:00",
+   "summary": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "7a9a858a46",
+   "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+   "date": "2026-12-18T21:16:29+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+     "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+     "date": "2026-12-18T21:16:29+00:00",
+     "summary": "Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T21:16:29+00:00",
+   "last_seen": "2026-12-18T21:16:29+00:00",
+   "summary": "Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals.",
+   "tags": [
+    "exchanges",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "0c533d9149",
+   "title": "Aave\u2019s 6,000 ETH windfall from December\u2019s crash could help erase debt from an April exploit",
+   "date": "2026-12-18T21:10:16+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Aave\u2019s 6,000 ETH windfall from December\u2019s crash could help erase debt from an April exploit",
+     "url": "https://cryptoslate.com/aaves-6000-eth-windfall-from-decembers-crash-could-help-erase-debt-from-an-april-exploit/",
+     "date": "2026-12-18T21:10:16+00:00",
+     "summary": "TokenLogic proposes drawing up to 39,639 ETH from the DAO\u2019s holdings to help cover the shortfall on Aave\u2019s main Ethereum market. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T21:10:16+00:00",
+   "last_seen": "2026-12-18T21:10:16+00:00",
+   "summary": "TokenLogic proposes drawing up to 39,639 ETH from the DAO\u2019s holdings to help cover the shortfall on Aave\u2019s main Ethereum market. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "ethereum",
+    "markets",
+    "security"
+   ]
+  },
+  {
+   "id": "6875fc7663",
+   "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+   "date": "2026-12-18T21:09:22+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+     "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-18T21:09:22+00:00",
+     "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T21:09:22+00:00",
+   "last_seen": "2026-12-18T21:09:22+00:00",
+   "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
+   "tags": [
+    "ai",
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "1ea0f35cc6",
+   "title": "Neel Nanda Quits Google DeepMind, Urges AI Slowdown",
+   "date": "2026-12-18T21:09:08+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Neel Nanda Quits Google DeepMind, Urges AI Slowdown",
+     "url": "https://thedefiant.io/frontier/ai/neel-nanda-quits-google-deepmind-urges-ai-slowdown",
+     "date": "2026-12-18T21:09:08+00:00",
+     "summary": "The former interpretability lead says a key tool for spotting dangerous model behavior could stop being reliable in six to 12 months."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T21:09:08+00:00",
+   "last_seen": "2026-12-18T21:09:08+00:00",
+   "summary": "The former interpretability lead says a key tool for spotting dangerous model behavior could stop being reliable in six to 12 months.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "f4c1abdeee",
+   "title": "Pluralis Runs DeepSeek V4 Pro Across Seven Countries",
+   "date": "2026-12-18T21:01:26+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Pluralis Runs DeepSeek V4 Pro Across Seven Countries",
+     "url": "https://thedefiant.io/frontier/ai/pluralis-runs-deepseek-v4-pro-across-seven-countries",
+     "date": "2026-12-18T21:01:26+00:00",
+     "summary": "Using 11 rented GPUs linked over the public internet, Pluralis reported a median decoding rate of 17.8 tokens per second after the first token arrived, serving one request at a time."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T21:01:26+00:00",
+   "last_seen": "2026-12-18T21:01:26+00:00",
+   "summary": "Using 11 rented GPUs linked over the public internet, Pluralis reported a median decoding rate of 17.8 tokens per second after the first token arrived, serving one request at a time.",
+   "tags": []
+  },
+  {
+   "id": "33ba495de8",
+   "title": "Marty Bent: The Real Endgame Behind the AI and Quantum Panic",
+   "date": "2026-12-18T21:00:02+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Marty Bent: The Real Endgame Behind the AI and Quantum Panic",
+     "url": "https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic",
+     "date": "2026-12-18T21:00:02+00:00",
+     "summary": "&#9654; Bitcoin Magazine Marty Bent: The Real Endgame Behind the AI and Quantum Panic TFTC founder Marty Bent argues frontier AI labs and the government have a strong incentive to fearmonger about AI and quantum threats. This post Marty Bent: The Real Endgame Behind the AI and..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T21:00:02+00:00",
+   "last_seen": "2026-12-18T21:00:02+00:00",
+   "summary": "&#9654; Bitcoin Magazine Marty Bent: The Real Endgame Behind the AI and Quantum Panic TFTC founder Marty Bent argues frontier AI labs and the government have a strong incentive to fearmonger about AI and quantum threats. This post Marty Bent: The Real Endgame Behind the AI and...",
+   "tags": [
+    "ai",
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "fb8215797e",
+   "title": "Trezor Says Safe 7 Chip Flaw Alone Can\u2019t Expose Funds",
+   "date": "2026-12-18T20:56:57+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Trezor Says Safe 7 Chip Flaw Alone Can\u2019t Expose Funds",
+     "url": "https://thedefiant.io/news/security/trezor-says-safe-7-chip-flaw-alone-can-t-expose-funds",
+     "date": "2026-12-18T20:56:57+00:00",
+     "summary": "Ledger\u2019s researchers disclosed the lab attack in June. It targets one of three chips that protect the hardware wallet\u2019s PIN."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T20:56:57+00:00",
+   "last_seen": "2026-12-18T20:56:57+00:00",
+   "summary": "Ledger\u2019s researchers disclosed the lab attack in June. It targets one of three chips that protect the hardware wallet\u2019s PIN.",
+   "tags": [
+    "security"
+   ]
+  },
+  {
+   "id": "4c39361279",
+   "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+   "date": "2026-12-18T20:49:01+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+     "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-18T20:49:01+00:00",
+     "summary": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T20:49:01+00:00",
+   "last_seen": "2026-12-18T20:49:01+00:00",
+   "summary": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
+   "tags": [
+    "regulation",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "9a283e5734",
+   "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
+   "date": "2026-12-18T20:48:09+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
+     "url": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+     "date": "2026-12-18T20:48:09+00:00",
+     "summary": "The partnership comes as tribal nations remain divided over prediction markets and how they should be regulated."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T20:48:09+00:00",
+   "last_seen": "2026-12-18T20:48:09+00:00",
+   "summary": "The partnership comes as tribal nations remain divided over prediction markets and how they should be regulated.",
+   "tags": []
+  },
+  {
+   "id": "2502c4f756",
+   "title": "NVIDIA Unveils SuperSONIC Humanoid AI, Code Still to Come",
+   "date": "2026-12-18T20:47:25+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "NVIDIA Unveils SuperSONIC Humanoid AI, Code Still to Come",
+     "url": "https://thedefiant.io/frontier/ai/nvidia-unveils-supersonic-humanoid-ai-code-still-to-come",
+     "date": "2026-12-18T20:47:25+00:00",
+     "summary": "NVIDIA says one camera-based policy handled stairs and object pickup in unfamiliar buildings without retraining. The project page links to a technical report but offers no model download."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T20:47:25+00:00",
+   "last_seen": "2026-12-18T20:47:25+00:00",
+   "summary": "NVIDIA says one camera-based policy handled stairs and object pickup in unfamiliar buildings without retraining. The project page links to a technical report but offers no model download.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "d3c146ae3f",
+   "title": "Microsoft Previews Three Meta Muse AI Models on Azure",
+   "date": "2026-12-18T20:42:47+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Microsoft Previews Three Meta Muse AI Models on Azure",
+     "url": "https://thedefiant.io/frontier/ai/microsoft-previews-three-meta-muse-ai-models-on-azure",
+     "date": "2026-12-18T20:42:47+00:00",
+     "summary": "Foundry users can test the models with existing Azure controls. The published token rates are for Meta\u2019s own API, not Foundry."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T20:42:47+00:00",
+   "last_seen": "2026-12-18T20:42:47+00:00",
+   "summary": "Foundry users can test the models with existing Azure controls. The published token rates are for Meta\u2019s own API, not Foundry.",
+   "tags": [
+    "ai",
+    "macro"
+   ]
+  },
+  {
+   "id": "2535b3c570",
+   "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+   "date": "2026-12-18T20:42:03+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+     "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-18T20:42:03+00:00",
+     "summary": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T20:42:03+00:00",
+   "last_seen": "2026-12-18T20:42:03+00:00",
+   "summary": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "6dd423eba9",
+   "title": "LayerZero Plans Fee Switch Vote on Zero Without Quorum",
+   "date": "2026-12-18T20:39:07+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "LayerZero Plans Fee Switch Vote on Zero Without Quorum",
+     "url": "https://thedefiant.io/news/defi/layerzero-plans-fee-switch-vote-on-zero-without-quorum",
+     "date": "2026-12-18T20:39:07+00:00",
+     "summary": "Governance is set to move after a March 31 upgrade. All four previous votes fell short of the required turnout."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-18T20:39:07+00:00",
+   "last_seen": "2026-12-18T20:39:07+00:00",
+   "summary": "Governance is set to move after a March 31 upgrade. All four previous votes fell short of the required turnout.",
+   "tags": []
+  },
   {
    "id": "0ba4ca9a4d",
    "title": "IRS Eases Withholding on Foreign Investors\u2019 Staking Rewards",

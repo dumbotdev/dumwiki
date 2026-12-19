@@ -1,6 +1,89 @@
 {
- "updated": "2026-12-19T18:33:35.423532+00:00",
+ "updated": "2026-12-19T22:17:16.734736+00:00",
  "events": [
+  {
+   "id": "8eab131816",
+   "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+   "date": "2026-12-19T21:47:34+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+     "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+     "date": "2026-12-19T21:47:34+00:00",
+     "summary": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-19T21:47:34+00:00",
+   "last_seen": "2026-12-19T21:47:34+00:00",
+   "summary": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
+   "tags": [
+    "defi"
+   ]
+  },
+  {
+   "id": "4445141efd",
+   "title": "Canton Network Activates Post-Quantum Signing on Mainnet",
+   "date": "2026-12-19T20:43:42+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Canton Network Activates Post-Quantum Signing on Mainnet",
+     "url": "https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet",
+     "date": "2026-12-19T20:43:42+00:00",
+     "summary": "Validators had to update their software, but switching signing keys is optional. Canton plans to add post-quantum encryption in 2027."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-19T20:43:42+00:00",
+   "last_seen": "2026-12-19T20:43:42+00:00",
+   "summary": "Validators had to update their software, but switching signing keys is optional. Canton plans to add post-quantum encryption in 2027.",
+   "tags": []
+  },
+  {
+   "id": "e09bbb2a06",
+   "title": "How Solana lost market share even as its tokenized stock trading grew 28-fold",
+   "date": "2026-12-19T20:30:04+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "How Solana lost market share even as its tokenized stock trading grew 28-fold",
+     "url": "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/",
+     "date": "2026-12-19T20:30:04+00:00",
+     "summary": "Solana led by holding addresses, while after-close Tesla and Nvidia quotes showed how the swap route varied by token and trade direction. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-19T20:30:04+00:00",
+   "last_seen": "2026-12-19T20:30:04+00:00",
+   "summary": "Solana led by holding addresses, while after-close Tesla and Nvidia quotes showed how the swap route varied by token and trade direction. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "solana"
+   ]
+  },
+  {
+   "id": "ca4cb34ad6",
+   "title": "Japan could allow Bitcoin ETFs and still leave them out of NISA\u2019s growth allowance",
+   "date": "2026-12-19T19:30:12+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Japan could allow Bitcoin ETFs and still leave them out of NISA\u2019s growth allowance",
+     "url": "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/",
+     "date": "2026-12-19T19:30:12+00:00",
+     "summary": "The coalition\u2019s Dec. 18 proposal would exclude covered crypto funds from NISA if Japan amends its investment-trust rules. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-19T19:30:12+00:00",
+   "last_seen": "2026-12-19T19:30:12+00:00",
+   "summary": "The coalition\u2019s Dec. 18 proposal would exclude covered crypto funds from NISA if Japan amends its investment-trust rules. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin",
+    "etfs"
+   ]
+  },
   {
    "id": "75137318c6",
    "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
@@ -40,6 +123,27 @@
    "first_seen": "2026-12-19T18:30:43+00:00",
    "last_seen": "2026-12-19T18:30:43+00:00",
    "summary": "CME\u2019s standard December futures and monthly options settle on Christmas Eve, 16 hours before Deribit\u2019s inverse Bitcoin options expire. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "b480f09d3d",
+   "title": "America\u2019s Energy Bottleneck is Forcing a Race for the Arctic",
+   "date": "2026-12-19T18:30:04+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "America\u2019s Energy Bottleneck is Forcing a Race for the Arctic",
+     "url": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
+     "date": "2026-12-19T18:30:04+00:00",
+     "summary": "&#9654; Bitcoin Magazine America\u2019s Energy Bottleneck is Forcing a Race for the Arctic Bitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand north to Norway and Finland. This post America\u2019s Energy Bottleneck is Forcing a Race for the..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-19T18:30:04+00:00",
+   "last_seen": "2026-12-19T18:30:04+00:00",
+   "summary": "&#9654; Bitcoin Magazine America\u2019s Energy Bottleneck is Forcing a Race for the Arctic Bitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand north to Norway and Finland. This post America\u2019s Energy Bottleneck is Forcing a Race for the...",
    "tags": [
     "bitcoin"
    ]

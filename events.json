@@ -1,6 +1,174 @@
 {
- "updated": "2026-12-20T20:09:45.255811+00:00",
+ "updated": "2026-12-20T23:40:50.677069+00:00",
  "events": [
+  {
+   "id": "e68e862401",
+   "title": "What Galaxy\u2019s 1,211 BTC Estimate Says About Ledger",
+   "date": "2026-12-20T23:17:15+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "What Galaxy\u2019s 1,211 BTC Estimate Says About Ledger",
+     "url": "https://thedefiant.io/news/security/what-galaxy-s-1-211-btc-estimate-says-about-ledger",
+     "date": "2026-12-20T23:17:15+00:00",
+     "summary": "Galaxy\u2019s screen did not identify which wallets signed. Ledger says affected Taproot users should update their Bitcoin app before moving funds."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T23:17:15+00:00",
+   "last_seen": "2026-12-20T23:17:15+00:00",
+   "summary": "Galaxy\u2019s screen did not identify which wallets signed. Ledger says affected Taproot users should update their Bitcoin app before moving funds.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "0cf017c72d",
+   "title": "Zelle\u2019s Solana Demo Previewed Cross-Border Payments",
+   "date": "2026-12-20T22:53:49+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Zelle\u2019s Solana Demo Previewed Cross-Border Payments",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/zelle-s-solana-demo-previewed-cross-border-payments",
+     "date": "2026-12-20T22:53:49+00:00",
+     "summary": "The payments network chose Solana for its cross-border stablecoin and showed how it could keep payment amounts private. It has not announced a launch date for the Solana-based service."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T22:53:49+00:00",
+   "last_seen": "2026-12-20T22:53:49+00:00",
+   "summary": "The payments network chose Solana for its cross-border stablecoin and showed how it could keep payment amounts private. It has not announced a launch date for the Solana-based service.",
+   "tags": [
+    "solana",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "8debdd711d",
+   "title": "XRP Ledger Fix for Pool-Token Trades Clears Vote Threshold",
+   "date": "2026-12-20T22:42:17+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "XRP Ledger Fix for Pool-Token Trades Clears Vote Threshold",
+     "url": "https://thedefiant.io/news/security/xrp-ledger-fix-for-pool-token-trades-clears-vote-threshold",
+     "date": "2026-12-20T22:42:17+00:00",
+     "summary": "The upgrade could take effect as early as Dec. 31 if validator support holds. A separate fix to prevent payments from increasing balances in tokens recipients aren\u2019t authorized to hold was moved to a later amendment."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T22:42:17+00:00",
+   "last_seen": "2026-12-20T22:42:17+00:00",
+   "summary": "The upgrade could take effect as early as Dec. 31 if validator support holds. A separate fix to prevent payments from increasing balances in tokens recipients aren\u2019t authorized to hold was moved to a later amendment.",
+   "tags": []
+  },
+  {
+   "id": "1416f7583e",
+   "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+   "date": "2026-12-20T22:21:27+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+     "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+     "date": "2026-12-20T22:21:27+00:00",
+     "summary": "The two new commissioners for each agency \u2014 including one Democrat each \u2014 will soon be weighing in on policies for crypto, prediction markets and other sectors."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T22:21:27+00:00",
+   "last_seen": "2026-12-20T22:21:27+00:00",
+   "summary": "The two new commissioners for each agency \u2014 including one Democrat each \u2014 will soon be weighing in on policies for crypto, prediction markets and other sectors.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "892cb0649d",
+   "title": "ONDO drops 14% as late founder\u2019s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
+   "date": "2026-12-20T21:48:21+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "ONDO drops 14% as late founder\u2019s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+     "date": "2026-12-20T21:48:21+00:00",
+     "summary": "The price of Ondo's token has fallen nearly 14% over the past 24 hours as the market reacts to the Delaware court's ruling."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T21:48:21+00:00",
+   "last_seen": "2026-12-20T21:48:21+00:00",
+   "summary": "The price of Ondo's token has fallen nearly 14% over the past 24 hours as the market reacts to the Delaware court's ruling.",
+   "tags": [
+    "legal",
+    "markets"
+   ]
+  },
+  {
+   "id": "29dda774ad",
+   "title": "Blockaid Flags DexFi Vault Exploit Across Three Chains",
+   "date": "2026-12-20T21:16:50+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Blockaid Flags DexFi Vault Exploit Across Three Chains",
+     "url": "https://thedefiant.io/news/hacks/blockaid-flags-dexfi-vault-exploit-across-three-chains",
+     "date": "2026-12-20T21:16:50+00:00",
+     "summary": "A Base transaction confirms liquidity was withdrawn to an address flagged by Blockaid, which estimated about $1.2 million or more had been taken across the three networks."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T21:16:50+00:00",
+   "last_seen": "2026-12-20T21:16:50+00:00",
+   "summary": "A Base transaction confirms liquidity was withdrawn to an address flagged by Blockaid, which estimated about $1.2 million or more had been taken across the three networks.",
+   "tags": [
+    "defi",
+    "security"
+   ]
+  },
+  {
+   "id": "c7759e8d58",
+   "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+   "date": "2026-12-20T21:13:10+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+     "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+     "date": "2026-12-20T21:13:10+00:00",
+     "summary": "The exploit joins a recent string of attacks on bridges that have seen attackers mint enormous quantities of unbacked tokens and sell them for real crypto."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T21:13:10+00:00",
+   "last_seen": "2026-12-20T21:13:10+00:00",
+   "summary": "The exploit joins a recent string of attacks on bridges that have seen attackers mint enormous quantities of unbacked tokens and sell them for real crypto.",
+   "tags": [
+    "memecoins",
+    "security"
+   ]
+  },
+  {
+   "id": "9acbc43d70",
+   "title": "Franklin Templeton\u2019s BENJI can move on Christmas Day. Can investors cash out?",
+   "date": "2026-12-20T20:18:46+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Franklin Templeton\u2019s BENJI can move on Christmas Day. Can investors cash out?",
+     "url": "https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/",
+     "date": "2026-12-20T20:18:46+00:00",
+     "summary": "tZERO\u2019s deal would expand access for eligible partner clients, while cash redemptions follow fund hours and intermediary cutoffs. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T20:18:46+00:00",
+   "last_seen": "2026-12-20T20:18:46+00:00",
+   "summary": "tZERO\u2019s deal would expand access for eligible partner clients, while cash redemptions follow fund hours and intermediary cutoffs. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": []
+  },
   {
    "id": "6fb19932b5",
    "title": "OpenAI researchers scored 51% on the Codex decisions they rated most important",

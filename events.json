@@ -1,6 +1,304 @@
 {
- "updated": "2026-12-20T08:21:55.085529+00:00",
+ "updated": "2026-12-20T15:18:25.836084+00:00",
  "events": [
+  {
+   "id": "d93ac07e20",
+   "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "date": "2026-12-20T15:01:04+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+     "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+     "date": "2026-12-20T15:01:04+00:00",
+     "summary": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation\u2014but faster freezes locked up a record share of October's Binance haul."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T15:01:04+00:00",
+   "last_seen": "2026-12-20T15:01:04+00:00",
+   "summary": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation\u2014but faster freezes locked up a record share of October's Binance haul.",
+   "tags": [
+    "exchanges",
+    "security"
+   ]
+  },
+  {
+   "id": "fb348b5bdd",
+   "title": "Bitcoin slips below $47,000 as weekend spot buying fades",
+   "date": "2026-12-20T15:00:50+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Bitcoin slips below $47,000 as weekend spot buying fades",
+     "url": "https://cryptoslate.com/bitcoin-slips-below-47000-as-weekend-spot-buying-fades/",
+     "date": "2026-12-20T15:00:50+00:00",
+     "summary": "Selling elsewhere nearly offset Binance\u2019s spot buying ahead of Monday\u2019s U.S. stock market open. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T15:00:50+00:00",
+   "last_seen": "2026-12-20T15:00:50+00:00",
+   "summary": "Selling elsewhere nearly offset Binance\u2019s spot buying ahead of Monday\u2019s U.S. stock market open. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "22a0ad4dae",
+   "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+   "date": "2026-12-20T14:53:50+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+     "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+     "date": "2026-12-20T14:53:50+00:00",
+     "summary": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T14:53:50+00:00",
+   "last_seen": "2026-12-20T14:53:50+00:00",
+   "summary": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "058e65ed1a",
+   "title": "Senate Passes Bill to Tighten AI Chip Exports to China",
+   "date": "2026-12-20T14:50:36+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Senate Passes Bill to Tighten AI Chip Exports to China",
+     "url": "https://thedefiant.io/frontier/regulation/senate-passes-bill-to-tighten-ai-chip-exports-to-china",
+     "date": "2026-12-20T14:50:36+00:00",
+     "summary": "The package pairs tighter chip licensing with measures to detect diverted shipments. It still needs House approval."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T14:50:36+00:00",
+   "last_seen": "2026-12-20T14:50:36+00:00",
+   "summary": "The package pairs tighter chip licensing with measures to detect diverted shipments. It still needs House approval.",
+   "tags": [
+    "ai",
+    "regulation"
+   ]
+  },
+  {
+   "id": "83b28cbb07",
+   "title": "How the fight against financial crime is helping criminals",
+   "date": "2026-12-20T14:00:00+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "How the fight against financial crime is helping criminals",
+     "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-20T14:00:00+00:00",
+     "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they\u2019re addressing that risk."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T14:00:00+00:00",
+   "last_seen": "2026-12-20T14:00:00+00:00",
+   "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they\u2019re addressing that risk.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "f6a85fdf1e",
+   "title": "Metaplanet Delays Capital Vote After Missing Quorum",
+   "date": "2026-12-20T13:23:20+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Metaplanet Delays Capital Vote After Missing Quorum",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-delays-capital-vote-after-missing-quorum",
+     "date": "2026-12-20T13:23:20+00:00",
+     "summary": "Advance votes carry over to Dec. 30, when shareholders reconvene to consider a plan to expand capacity for class-share dividends and buybacks."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T13:23:20+00:00",
+   "last_seen": "2026-12-20T13:23:20+00:00",
+   "summary": "Advance votes carry over to Dec. 30, when shareholders reconvene to consider a plan to expand capacity for class-share dividends and buybacks.",
+   "tags": []
+  },
+  {
+   "id": "fa528dec27",
+   "title": "Metaplanet fell 371,104 voting rights short of quorum. Which votes still count?",
+   "date": "2026-12-20T13:12:06+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Metaplanet fell 371,104 voting rights short of quorum. Which votes still count?",
+     "url": "https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/",
+     "date": "2026-12-20T13:12:06+00:00",
+     "summary": "A missed quorum delayed a vote that could expand capacity for class-share dividends and buybacks at the Bitcoin treasury company. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T13:12:06+00:00",
+   "last_seen": "2026-12-20T13:12:06+00:00",
+   "summary": "A missed quorum delayed a vote that could expand capacity for class-share dividends and buybacks at the Bitcoin treasury company. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin",
+    "macro"
+   ]
+  },
+  {
+   "id": "edc5e96a35",
+   "title": "Binance said it covered balances after the hack. Its last withdrawal freeze ended 14 days later",
+   "date": "2026-12-20T12:12:31+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Binance said it covered balances after the hack. Its last withdrawal freeze ended 14 days later",
+     "url": "https://cryptoslate.com/binance-said-it-covered-balances-after-the-hack-its-last-withdrawal-freeze-ended-14-days-later/",
+     "date": "2026-12-20T12:12:31+00:00",
+     "summary": "Binance says it committed company funds to back affected balances after the Oct. 29 breach, and it reopened withdrawals in phases. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T12:12:31+00:00",
+   "last_seen": "2026-12-20T12:12:31+00:00",
+   "summary": "Binance says it committed company funds to back affected balances after the Oct. 29 breach, and it reopened withdrawals in phases. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "exchanges",
+    "security"
+   ]
+  },
+  {
+   "id": "09c79551ef",
+   "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+   "date": "2026-12-20T11:53:00+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+     "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-20T11:53:00+00:00",
+     "summary": "Microsoft \u200bwill advance its transition \u200bto hybrid cryptography to end-2027 from 2029."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T11:53:00+00:00",
+   "last_seen": "2026-12-20T11:53:00+00:00",
+   "summary": "Microsoft \u200bwill advance its transition \u200bto hybrid cryptography to end-2027 from 2029.",
+   "tags": []
+  },
+  {
+   "id": "6261c68afa",
+   "title": "BlackRock\u2019s Bitcoin ETF drew $19 million. The other 11 had $6 million in net outflows",
+   "date": "2026-12-20T11:12:09+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "BlackRock\u2019s Bitcoin ETF drew $19 million. The other 11 had $6 million in net outflows",
+     "url": "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
+     "date": "2026-12-20T11:12:09+00:00",
+     "summary": "The group recorded a $12.6 million net inflow Friday, with BlackRock leading the four funds that posted net inflows. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T11:12:09+00:00",
+   "last_seen": "2026-12-20T11:12:09+00:00",
+   "summary": "The group recorded a $12.6 million net inflow Friday, with BlackRock leading the four funds that posted net inflows. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin",
+    "etfs"
+   ]
+  },
+  {
+   "id": "11c4391512",
+   "title": "Tornado Cash Net Outflows Hit $118 Million After Warning",
+   "date": "2026-12-20T09:29:35+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Tornado Cash Net Outflows Hit $118 Million After Warning",
+     "url": "https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning",
+     "date": "2026-12-20T09:29:35+00:00",
+     "summary": "About $369 million remained in Ethereum pools that cannot be patched, even after an Ethereum Foundation researcher urged users to withdraw sooner."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T09:29:35+00:00",
+   "last_seen": "2026-12-20T09:29:35+00:00",
+   "summary": "About $369 million remained in Ethereum pools that cannot be patched, even after an Ethereum Foundation researcher urged users to withdraw sooner.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "e53781808f",
+   "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+   "date": "2026-12-20T09:05:00+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+     "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-20T09:05:00+00:00",
+     "summary": "Developers have scheduled two upgrades for the Heg\u00f3t\u00e1 fork next year"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T09:05:00+00:00",
+   "last_seen": "2026-12-20T09:05:00+00:00",
+   "summary": "Developers have scheduled two upgrades for the Heg\u00f3t\u00e1 fork next year",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "6f466a7702",
+   "title": "EU Escalates MiCA Cases Against Poland and Romania",
+   "date": "2026-12-20T08:42:59+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "EU Escalates MiCA Cases Against Poland and Romania",
+     "url": "https://thedefiant.io/news/regulation/eu-escalates-mica-cases-against-poland-and-romania",
+     "date": "2026-12-20T08:42:59+00:00",
+     "summary": "The European Commission gave both countries two months to address gaps in banking rules and crypto penalties before it can take the cases to court."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T08:42:59+00:00",
+   "last_seen": "2026-12-20T08:42:59+00:00",
+   "summary": "The European Commission gave both countries two months to address gaps in banking rules and crypto penalties before it can take the cases to court.",
+   "tags": [
+    "legal",
+    "regulation"
+   ]
+  },
+  {
+   "id": "6c13a94878",
+   "title": "Coinbase could withhold 24% of your Bitcoin sale even if you sell at a loss",
+   "date": "2026-12-20T08:30:31+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Coinbase could withhold 24% of your Bitcoin sale even if you sell at a loss",
+     "url": "https://cryptoslate.com/coinbase-could-block-your-first-bitcoin-sale-of-2027/",
+     "date": "2026-12-20T08:30:31+00:00",
+     "summary": "Selling Bitcoin on Coinbase could become much more complicated for some Americans next year, even those who&#039;ve used the exchange for years. Starting Jan. 1, 2027, new federal tax rules will require crypto brokers to collect money from certain customers when they sell their..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T08:30:31+00:00",
+   "last_seen": "2026-12-20T08:30:31+00:00",
+   "summary": "Selling Bitcoin on Coinbase could become much more complicated for some Americans next year, even those who&#039;ve used the exchange for years. Starting Jan. 1, 2027, new federal tax rules will require crypto brokers to collect money from certain customers when they sell their...",
+   "tags": [
+    "bitcoin",
+    "exchanges"
+   ]
+  },
   {
    "id": "e7a6d0d768",
    "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",

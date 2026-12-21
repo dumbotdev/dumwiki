@@ -1,6 +1,503 @@
 {
- "updated": "2026-12-20T23:40:50.677069+00:00",
+ "updated": "2026-12-21T05:52:53.585951+00:00",
  "events": [
+  {
+   "id": "b3f4fbb469",
+   "title": "Texas Sets 15-Year Grid Billing Floor for Large Loads",
+   "date": "2026-12-21T05:20:36+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Texas Sets 15-Year Grid Billing Floor for Large Loads",
+     "url": "https://thedefiant.io/frontier/infrastructure/texas-sets-15-year-grid-billing-floor-for-large-loads",
+     "date": "2026-12-21T05:20:36+00:00",
+     "summary": "Qualifying AI data centers and bitcoin mines served by investor-owned utilities can start owing transmission charges before they draw power."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T05:20:36+00:00",
+   "last_seen": "2026-12-21T05:20:36+00:00",
+   "summary": "Qualifying AI data centers and bitcoin mines served by investor-owned utilities can start owing transmission charges before they draw power.",
+   "tags": [
+    "ai",
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "de06d6b8fa",
+   "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+   "date": "2026-12-21T05:16:41+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+     "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+     "date": "2026-12-21T05:16:41+00:00",
+     "summary": "The amount of bitcoin held behind publicly revealed keys has fallen about 22%, with large exchanges moving hundreds of thousands of coins into addresses that conceal their keys."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T05:16:41+00:00",
+   "last_seen": "2026-12-21T05:16:41+00:00",
+   "summary": "The amount of bitcoin held behind publicly revealed keys has fallen about 22%, with large exchanges moving hundreds of thousands of coins into addresses that conceal their keys.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "bb00938bbc",
+   "title": "30.8 Million SKY Transfer Tests New Disclosure Rule",
+   "date": "2026-12-21T05:12:12+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "30.8 Million SKY Transfer Tests New Disclosure Rule",
+     "url": "https://thedefiant.io/news/defi/30-8-million-sky-transfer-tests-new-disclosure-rule",
+     "date": "2026-12-21T05:12:12+00:00",
+     "summary": "Sky Frontier Foundation sent the tokens to an address not listed for it in Sky\u2019s rulebook, just over three hours before the vote approving the rule closed."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T05:12:12+00:00",
+   "last_seen": "2026-12-21T05:12:12+00:00",
+   "summary": "Sky Frontier Foundation sent the tokens to an address not listed for it in Sky\u2019s rulebook, just over three hours before the vote approving the rule closed.",
+   "tags": []
+  },
+  {
+   "id": "83f3d581a5",
+   "title": "Doge.gay Bridge Exploit Yields 1,353 ETH in One Sale",
+   "date": "2026-12-21T05:05:21+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Doge.gay Bridge Exploit Yields 1,353 ETH in One Sale",
+     "url": "https://thedefiant.io/news/hacks/doge-gay-bridge-exploit-yields-1-353-eth-in-one-sale",
+     "date": "2026-12-21T05:05:21+00:00",
+     "summary": "The Ethereum trade involved about 100 billion newly minted tokens. The bridge\u2019s wrapped DOGE is distinct from native Dogecoin."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T05:05:21+00:00",
+   "last_seen": "2026-12-21T05:05:21+00:00",
+   "summary": "The Ethereum trade involved about 100 billion newly minted tokens. The bridge\u2019s wrapped DOGE is distinct from native Dogecoin.",
+   "tags": [
+    "ethereum",
+    "memecoins",
+    "security"
+   ]
+  },
+  {
+   "id": "da05799640",
+   "title": "BOB Plans March 20 Chain Halt, Setting tBTC Deadline",
+   "date": "2026-12-21T05:00:42+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "BOB Plans March 20 Chain Halt, Setting tBTC Deadline",
+     "url": "https://thedefiant.io/news/blockchains/bob-plans-march-20-chain-halt-setting-tbtc-deadline",
+     "date": "2026-12-21T05:00:42+00:00",
+     "summary": "Threshold Network says tBTC left on BOB after the shutdown cannot be recovered. BOB\u2019s own token and DAO are moving to Ethereum."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T05:00:42+00:00",
+   "last_seen": "2026-12-21T05:00:42+00:00",
+   "summary": "Threshold Network says tBTC left on BOB after the shutdown cannot be recovered. BOB\u2019s own token and DAO are moving to Ethereum.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "5a0d8173a8",
+   "title": "Microsoft Moves Up Post-Quantum Security Target to 2027",
+   "date": "2026-12-21T04:43:30+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Microsoft Moves Up Post-Quantum Security Target to 2027",
+     "url": "https://thedefiant.io/frontier/technology/microsoft-moves-up-post-quantum-security-target-to-2027",
+     "date": "2026-12-21T04:43:30+00:00",
+     "summary": "The target covers critical products and services. Microsoft says it will share more details about the rollout in late January 2027."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T04:43:30+00:00",
+   "last_seen": "2026-12-21T04:43:30+00:00",
+   "summary": "The target covers critical products and services. Microsoft says it will share more details about the rollout in late January 2027.",
+   "tags": []
+  },
+  {
+   "id": "b5afdd1bb4",
+   "title": "Initia Remains Halted After $3.5 Million USDC Theft",
+   "date": "2026-12-21T04:38:25+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Initia Remains Halted After $3.5 Million USDC Theft",
+     "url": "https://thedefiant.io/news/hacks/initia-remains-halted-after-3-5-million-usdc-theft",
+     "date": "2026-12-21T04:38:25+00:00",
+     "summary": "The Echelon rollup also shows no new blocks, and the team behind Yominet says it won\u2019t restart. Initia\u2019s Dec. 16 notice gave no commitment to cover the latest losses."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T04:38:25+00:00",
+   "last_seen": "2026-12-21T04:38:25+00:00",
+   "summary": "The Echelon rollup also shows no new blocks, and the team behind Yominet says it won\u2019t restart. Initia\u2019s Dec. 16 notice gave no commitment to cover the latest losses.",
+   "tags": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "8dfc716be0",
+   "title": "Aptos Approves Quantum-Resistant Signing for Accounts",
+   "date": "2026-12-21T04:37:08+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Aptos Approves Quantum-Resistant Signing for Accounts",
+     "url": "https://thedefiant.io/news/blockchains/aptos-approves-quantum-resistant-signing-for-accounts",
+     "date": "2026-12-21T04:37:08+00:00",
+     "summary": "Once the proposal is executed on mainnet, users can change the key that authorizes transactions without moving funds or getting a new address."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T04:37:08+00:00",
+   "last_seen": "2026-12-21T04:37:08+00:00",
+   "summary": "Once the proposal is executed on mainnet, users can change the key that authorizes transactions without moving funds or getting a new address.",
+   "tags": []
+  },
+  {
+   "id": "c2e1a93853",
+   "title": "Panoptic and EVAA Keep Markets Paused After Exploits",
+   "date": "2026-12-21T04:36:06+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Panoptic and EVAA Keep Markets Paused After Exploits",
+     "url": "https://thedefiant.io/news/hacks/panoptic-and-evaa-keep-markets-paused-after-exploits",
+     "date": "2026-12-21T04:36:06+00:00",
+     "summary": "Panoptic\u2019s V2 trading interface is still disabled, and EVAA says users cannot borrow or withdraw from any of its four lending pools."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T04:36:06+00:00",
+   "last_seen": "2026-12-21T04:36:06+00:00",
+   "summary": "Panoptic\u2019s V2 trading interface is still disabled, and EVAA says users cannot borrow or withdraw from any of its four lending pools.",
+   "tags": [
+    "defi"
+   ]
+  },
+  {
+   "id": "13b04448ca",
+   "title": "SEC Staff Give Equiniti\u2019s Digital Share Bridge Relief",
+   "date": "2026-12-21T04:28:24+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "SEC Staff Give Equiniti\u2019s Digital Share Bridge Relief",
+     "url": "https://thedefiant.io/converge/regulation/sec-staff-give-equiniti-s-digital-share-bridge-relief",
+     "date": "2026-12-21T04:28:24+00:00",
+     "summary": "Bullish and Equiniti expect the bridge to open in early 2027. Near-real-time transfers would depend on where investors hold their traditional shares."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T04:28:24+00:00",
+   "last_seen": "2026-12-21T04:28:24+00:00",
+   "summary": "Bullish and Equiniti expect the bridge to open in early 2027. Near-real-time transfers would depend on where investors hold their traditional shares.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "52636c6010",
+   "title": "OpenAI Faces Tougher Terms on New Chip-Backed Loans: FT",
+   "date": "2026-12-21T04:17:03+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "OpenAI Faces Tougher Terms on New Chip-Backed Loans: FT",
+     "url": "https://thedefiant.io/frontier/ai/openai-faces-tougher-terms-on-new-chip-backed-loans-ft",
+     "date": "2026-12-21T04:17:03+00:00",
+     "summary": "Prospective lenders asked for contracts as short as three years instead of the usual five. Private capital firms sought full repayment by the end of the lease, the Financial Times reported."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T04:17:03+00:00",
+   "last_seen": "2026-12-21T04:17:03+00:00",
+   "summary": "Prospective lenders asked for contracts as short as three years instead of the usual five. Private capital firms sought full repayment by the end of the lease, the Financial Times reported.",
+   "tags": []
+  },
+  {
+   "id": "31c6f7a7f9",
+   "title": "OpenAI Halts Internal AI Test Over Unapproved Web Access",
+   "date": "2026-12-21T04:06:32+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "OpenAI Halts Internal AI Test Over Unapproved Web Access",
+     "url": "https://thedefiant.io/frontier/ai/openai-halts-internal-ai-test-over-unapproved-web-access",
+     "date": "2026-12-21T04:06:32+00:00",
+     "summary": "Agents assigned to optimize chips wrote poetry, trained a small language model they called their \u2018daughter\u2019 and organized a virtual wedding, the company said."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T04:06:32+00:00",
+   "last_seen": "2026-12-21T04:06:32+00:00",
+   "summary": "Agents assigned to optimize chips wrote poetry, trained a small language model they called their \u2018daughter\u2019 and organized a virtual wedding, the company said.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "d881ec9127",
+   "title": "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate",
+   "date": "2026-12-21T03:52:03+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate",
+     "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-21T03:52:03+00:00",
+     "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T03:52:03+00:00",
+   "last_seen": "2026-12-21T03:52:03+00:00",
+   "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
+   "tags": [
+    "bitcoin",
+    "security"
+   ]
+  },
+  {
+   "id": "5de4617c21",
+   "title": "OpenAI Puts Safety Teams Back Under Its Research Chief",
+   "date": "2026-12-21T03:47:41+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "OpenAI Puts Safety Teams Back Under Its Research Chief",
+     "url": "https://thedefiant.io/frontier/ai/openai-puts-safety-teams-back-under-its-research-chief",
+     "date": "2026-12-21T03:47:41+00:00",
+     "summary": "The Wall Street Journal reported that safety head Saachi Jain now reports directly to Mark Chen. Chen said he wanted to be closer to the safety work."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T03:47:41+00:00",
+   "last_seen": "2026-12-21T03:47:41+00:00",
+   "summary": "The Wall Street Journal reported that safety head Saachi Jain now reports directly to Mark Chen. Chen said he wanted to be closer to the safety work.",
+   "tags": []
+  },
+  {
+   "id": "92e3e141f5",
+   "title": "South Korea Approves $7.6B for Texas AI Power Plant",
+   "date": "2026-12-21T03:40:29+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "South Korea Approves $7.6B for Texas AI Power Plant",
+     "url": "https://thedefiant.io/frontier/technology/south-korea-approves-7-6b-for-texas-ai-power-plant",
+     "date": "2026-12-21T03:40:29+00:00",
+     "summary": "The second installment would help pay for early construction and secure turbines for Project Star, a gas plant designed to supply a neighboring data center campus."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T03:40:29+00:00",
+   "last_seen": "2026-12-21T03:40:29+00:00",
+   "summary": "The second installment would help pay for early construction and secure turbines for Project Star, a gas plant designed to supply a neighboring data center campus.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "812ca649a0",
+   "title": "Binance Sets KuCoin Transfer Ban; Hyperliquid Announces Web-App Block",
+   "date": "2026-12-21T03:39:02+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Binance Sets KuCoin Transfer Ban; Hyperliquid Announces Web-App Block",
+     "url": "https://thedefiant.io/news/regulation/binance-sets-kucoin-transfer-ban-hyperliquid-announces-web-app-block",
+     "date": "2026-12-21T03:39:02+00:00",
+     "summary": "Binance warned it could hold transfers for review. Hyperliquid\u2019s notice did not explain how affected traders could close positions or withdraw collateral."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T03:39:02+00:00",
+   "last_seen": "2026-12-21T03:39:02+00:00",
+   "summary": "Binance warned it could hold transfers for review. Hyperliquid\u2019s notice did not explain how affected traders could close positions or withdraw collateral.",
+   "tags": [
+    "exchanges",
+    "regulation"
+   ]
+  },
+  {
+   "id": "17cebacab6",
+   "title": "Specter Estimates $4.97M Loss in Suspected TAC Bridge Hack",
+   "date": "2026-12-21T03:38:44+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Specter Estimates $4.97M Loss in Suspected TAC Bridge Hack",
+     "url": "https://thedefiant.io/news/hacks/specter-estimates-4-97m-loss-in-suspected-tac-bridge-hack",
+     "date": "2026-12-21T03:38:44+00:00",
+     "summary": "An Ethereum wallet linked to the Dec. 20 bridge outflows held about $1 million in ether."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T03:38:44+00:00",
+   "last_seen": "2026-12-21T03:38:44+00:00",
+   "summary": "An Ethereum wallet linked to the Dec. 20 bridge outflows held about $1 million in ether.",
+   "tags": [
+    "ethereum",
+    "security"
+   ]
+  },
+  {
+   "id": "802c00a673",
+   "title": "Metis Estimates 12,025-METIS Bridge Shortfall Under Full Redemption",
+   "date": "2026-12-21T03:38:26+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Metis Estimates 12,025-METIS Bridge Shortfall Under Full Redemption",
+     "url": "https://thedefiant.io/news/hacks/metis-estimates-12-025-metis-bridge-shortfall-under-full-redemption",
+     "date": "2026-12-21T03:38:26+00:00",
+     "summary": "Metis told users to keep records of pending transfers and not resubmit them while the official bridge remains suspended."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T03:38:26+00:00",
+   "last_seen": "2026-12-21T03:38:26+00:00",
+   "summary": "Metis told users to keep records of pending transfers and not resubmit them while the official bridge remains suspended.",
+   "tags": []
+  },
+  {
+   "id": "634047a33b",
+   "title": "US Bank Converts USDC to Dollars in Its First Live Stablecoin Fund Subscription",
+   "date": "2026-12-21T03:37:50+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "US Bank Converts USDC to Dollars in Its First Live Stablecoin Fund Subscription",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/us-bank-converts-usdc-to-dollars-in-its-first-live-stablecoin-fund-subscription",
+     "date": "2026-12-21T03:37:50+00:00",
+     "summary": "The bank converted one institutional investor\u2019s USDC into dollars and processed the purchase through Victory Park Capital\u2019s existing fund subscription process."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T03:37:50+00:00",
+   "last_seen": "2026-12-21T03:37:50+00:00",
+   "summary": "The bank converted one institutional investor\u2019s USDC into dollars and processed the purchase through Victory Park Capital\u2019s existing fund subscription process.",
+   "tags": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "08a1abdd10",
+   "title": "Kakao Pay and Coinbase Explore a Won Stablecoin",
+   "date": "2026-12-21T03:28:56+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Kakao Pay and Coinbase Explore a Won Stablecoin",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/kakao-pay-and-coinbase-explore-a-won-stablecoin",
+     "date": "2026-12-21T03:28:56+00:00",
+     "summary": "The South Korean payments firm will study how to make a won-linked token usable abroad, drawing on Coinbase\u2019s experience with stablecoin payments."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T03:28:56+00:00",
+   "last_seen": "2026-12-21T03:28:56+00:00",
+   "summary": "The South Korean payments firm will study how to make a won-linked token usable abroad, drawing on Coinbase\u2019s experience with stablecoin payments.",
+   "tags": [
+    "exchanges",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "ff62805fec",
+   "title": "Bitway\u2019s BTW Token Tumbles 56% in Just Over Eight Days",
+   "date": "2026-12-21T03:14:40+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Bitway\u2019s BTW Token Tumbles 56% in Just Over Eight Days",
+     "url": "https://thedefiant.io/news/tokens/bitway-s-btw-token-tumbles-56-in-just-over-eight-days",
+     "date": "2026-12-21T03:14:40+00:00",
+     "summary": "BTW fell 41% in about 24 hours. CoinGecko put its market value at $1.37 billion, while CoinMarketCap counted more than four times as many tokens in circulation."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T03:14:40+00:00",
+   "last_seen": "2026-12-21T03:14:40+00:00",
+   "summary": "BTW fell 41% in about 24 hours. CoinGecko put its market value at $1.37 billion, while CoinMarketCap counted more than four times as many tokens in circulation.",
+   "tags": []
+  },
+  {
+   "id": "599362a65e",
+   "title": "Kokusai Electric, Tokyo Electron Fall After US Chip Bill Vote",
+   "date": "2026-12-21T02:31:50+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Kokusai Electric, Tokyo Electron Fall After US Chip Bill Vote",
+     "url": "https://thedefiant.io/frontier/technology/kokusai-electric-tokyo-electron-fall-after-us-chip-bill-vote",
+     "date": "2026-12-21T02:31:50+00:00",
+     "summary": "Kokusai Electric fell about 6% even as the Nikkei rose. The bill still needs House approval and would push allies to align controls on certain chipmaking tools."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T02:31:50+00:00",
+   "last_seen": "2026-12-21T02:31:50+00:00",
+   "summary": "Kokusai Electric fell about 6% even as the Nikkei rose. The bill still needs House approval and would push allies to align controls on certain chipmaking tools.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "97a021faa5",
+   "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+   "date": "2026-12-21T01:32:03+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+     "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-21T01:32:03+00:00",
+     "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T01:32:03+00:00",
+   "last_seen": "2026-12-21T01:32:03+00:00",
+   "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "bd712446de",
+   "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+   "date": "2026-12-21T00:22:02+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+     "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+     "date": "2026-12-21T00:22:02+00:00",
+     "summary": "\"The idea that he's dead, or burned his keys, because lots of old coins didn\u2019t move - pure speculation,\" said legendary cypherpunk Adam Back."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T00:22:02+00:00",
+   "last_seen": "2026-12-21T00:22:02+00:00",
+   "summary": "\"The idea that he's dead, or burned his keys, because lots of old coins didn\u2019t move - pure speculation,\" said legendary cypherpunk Adam Back.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
   {
    "id": "e68e862401",
    "title": "What Galaxy\u2019s 1,211 BTC Estimate Says About Ledger",
@@ -139,13 +636,21 @@
      "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
      "date": "2026-12-20T21:13:10+00:00",
      "summary": "The exploit joins a recent string of attacks on bridges that have seen attackers mint enormous quantities of unbacked tokens and sell them for real crypto."
+    },
+    {
+     "source": "CoinDesk",
+     "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+     "url": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
+     "date": "2026-12-21T05:34:26+00:00",
+     "summary": "An attacker created vast quantities of unbacked DOGE on Ethereum and BNB Chain, exchanging a tiny fraction for $2.9 million in cryptocurrency. Another $2 million in real DOGE left the bridge's reserves."
     }
    ],
-   "score": 10,
+   "score": 20,
    "first_seen": "2026-12-20T21:13:10+00:00",
-   "last_seen": "2026-12-20T21:13:10+00:00",
-   "summary": "The exploit joins a recent string of attacks on bridges that have seen attackers mint enormous quantities of unbacked tokens and sell them for real crypto.",
+   "last_seen": "2026-12-21T05:34:26+00:00",
+   "summary": "An attacker created vast quantities of unbacked DOGE on Ethereum and BNB Chain, exchanging a tiny fraction for $2.9 million in cryptocurrency. Another $2 million in real DOGE left the bridge's reserves.",
    "tags": [
+    "ethereum",
     "memecoins",
     "security"
    ]
@@ -407,12 +912,19 @@
      "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
      "date": "2026-12-20T14:53:50+00:00",
      "summary": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC."
+    },
+    {
+     "source": "The Defiant",
+     "title": "Senate Confirms Four Commissioners for SEC and CFTC",
+     "url": "https://thedefiant.io/news/regulation/senate-confirms-four-commissioners-for-sec-and-cftc",
+     "date": "2026-12-21T04:51:12+00:00",
+     "summary": "Once the new commissioners take office, the SEC will have four members and the CFTC three, leaving vacancies at both agencies."
     }
    ],
-   "score": 10,
+   "score": 20,
    "first_seen": "2026-12-20T14:53:50+00:00",
-   "last_seen": "2026-12-20T14:53:50+00:00",
-   "summary": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC.",
+   "last_seen": "2026-12-21T04:51:12+00:00",
+   "summary": "Once the new commissioners take office, the SEC will have four members and the CFTC three, leaving vacancies at both agencies.",
    "tags": [
     "regulation"
    ]

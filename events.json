@@ -1,6 +1,1015 @@
 {
- "updated": "2026-12-21T05:52:53.585951+00:00",
+ "updated": "2026-12-21T15:45:13.446212+00:00",
  "events": [
+  {
+   "id": "8e874c2071",
+   "title": "Chainflip Restarts Cross-Chain Swaps After Vault Hack",
+   "date": "2026-12-21T15:33:51+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Chainflip Restarts Cross-Chain Swaps After Vault Hack",
+     "url": "https://thedefiant.io/news/hacks/chainflip-restarts-cross-chain-swaps-after-vault-hack",
+     "date": "2026-12-21T15:33:51+00:00",
+     "summary": "The exchange dropped its temporary SwapKit routing and lifted its $10,000 swap cap. Recovery fund enrollment is still slated for January."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T15:33:51+00:00",
+   "last_seen": "2026-12-21T15:33:51+00:00",
+   "summary": "The exchange dropped its temporary SwapKit routing and lifted its $10,000 swap cap. Recovery fund enrollment is still slated for January.",
+   "tags": [
+    "exchanges",
+    "security"
+   ]
+  },
+  {
+   "id": "b088a2cb25",
+   "title": "Strategy bought 1,500 BTC and spent nearly five times as much buying back STRC",
+   "date": "2026-12-21T15:30:40+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Strategy bought 1,500 BTC and spent nearly five times as much buying back STRC",
+     "url": "https://cryptoslate.com/strategys-biggest-bitcoin-purchase-of-q4-is-overshadowed-by-growing-strc-repurchases/",
+     "date": "2026-12-21T15:30:40+00:00",
+     "summary": "Strategy bought 1,500 BTC last week, three times as many as the week before. It spent nearly five times as much buying back its STRC preferred shares as it spent on Bitcoin. The company paid about $68 million for the coins, or $45,551 each on average, according to its Dec. 21..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T15:30:40+00:00",
+   "last_seen": "2026-12-21T15:30:40+00:00",
+   "summary": "Strategy bought 1,500 BTC last week, three times as many as the week before. It spent nearly five times as much buying back its STRC preferred shares as it spent on Bitcoin. The company paid about $68 million for the coins, or $45,551 each on average, according to its Dec. 21...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "5166f53069",
+   "title": "Swift Reiterates Blockchain Ledger Is Ready for Early Use",
+   "date": "2026-12-21T15:08:48+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Swift Reiterates Blockchain Ledger Is Ready for Early Use",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/swift-reiterates-blockchain-ledger-is-ready-for-early-use",
+     "date": "2026-12-21T15:08:48+00:00",
+     "summary": "On Nov. 25, Swift said 17 institutions had already used the ledger. Its year-end review did not announce wider access."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T15:08:48+00:00",
+   "last_seen": "2026-12-21T15:08:48+00:00",
+   "summary": "On Nov. 25, Swift said 17 institutions had already used the ledger. Its year-end review did not announce wider access.",
+   "tags": []
+  },
+  {
+   "id": "dff49a16b8",
+   "title": "Anthropic Shares Slide 9% on First Day in Nasdaq-100",
+   "date": "2026-12-21T15:01:31+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Anthropic Shares Slide 9% on First Day in Nasdaq-100",
+     "url": "https://thedefiant.io/frontier/markets/anthropic-shares-slide-9-on-first-day-in-nasdaq-100",
+     "date": "2026-12-21T15:01:31+00:00",
+     "summary": "The Claude maker gave back part of last week\u2019s 27.5% gain while its new benchmark slipped just 0.17% in early trading."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T15:01:31+00:00",
+   "last_seen": "2026-12-21T15:01:31+00:00",
+   "summary": "The Claude maker gave back part of last week\u2019s 27.5% gain while its new benchmark slipped just 0.17% in early trading.",
+   "tags": []
+  },
+  {
+   "id": "c001650e5e",
+   "title": "Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC",
+   "date": "2026-12-21T14:55:00+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC",
+     "url": "https://bitcoinmagazine.com/news/strive-asst-buys-40-bitcoin-for-million",
+     "date": "2026-12-21T14:55:00+00:00",
+     "summary": "Bitcoin Magazine Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC Strive bought 40 bitcoin for $1.8 million at an average of $45,541 per coin between Dec. 12 and Dec. 18, lifting its holdings to 44,350 BTC, which it valued at $2.04 billion. This..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T14:55:00+00:00",
+   "last_seen": "2026-12-21T14:55:00+00:00",
+   "summary": "Bitcoin Magazine Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC Strive bought 40 bitcoin for $1.8 million at an average of $45,541 per coin between Dec. 12 and Dec. 18, lifting its holdings to 44,350 BTC, which it valued at $2.04 billion. This...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "c5e79c80c4",
+   "title": "Warren Urges DOJ to Scrutinize Nvidia\u2019s Hugging Face Deal",
+   "date": "2026-12-21T14:51:05+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Warren Urges DOJ to Scrutinize Nvidia\u2019s Hugging Face Deal",
+     "url": "https://thedefiant.io/frontier/regulation/warren-urges-doj-to-scrutinize-nvidia-s-hugging-face-deal",
+     "date": "2026-12-21T14:51:05+00:00",
+     "summary": "Nvidia announced the nearly $13 billion deal in September and promised that developers could still use rival chips and cloud services."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T14:51:05+00:00",
+   "last_seen": "2026-12-21T14:51:05+00:00",
+   "summary": "Nvidia announced the nearly $13 billion deal in September and promised that developers could still use rival chips and cloud services.",
+   "tags": []
+  },
+  {
+   "id": "b67ca377f6",
+   "title": "Zilliqa has frozen its blockchain. Who can claim ZIL on Ethereum?",
+   "date": "2026-12-21T14:40:40+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Zilliqa has frozen its blockchain. Who can claim ZIL on Ethereum?",
+     "url": "https://cryptoslate.com/zilliqas-blockchain-has-frozen-how-can-holders-get-their-zil-back/",
+     "date": "2026-12-21T14:40:40+00:00",
+     "summary": "Zilliqa expects one-for-one Ethereum claims to open around Jan. 4, while balances stuck in smart contracts face manual review. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T14:40:40+00:00",
+   "last_seen": "2026-12-21T14:40:40+00:00",
+   "summary": "Zilliqa expects one-for-one Ethereum claims to open around Jan. 4, while balances stuck in smart contracts face manual review. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "b69fd8e978",
+   "title": "Tom Lee\u2019s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
+   "date": "2026-12-21T14:40:32+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Tom Lee\u2019s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
+     "url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
+     "date": "2026-12-21T14:40:32+00:00",
+     "summary": "Bitmine's Ethereum buying campaign reaches its stated limit as its staking operations account for most of its ether holdings."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T14:40:32+00:00",
+   "last_seen": "2026-12-21T14:40:32+00:00",
+   "summary": "Bitmine's Ethereum buying campaign reaches its stated limit as its staking operations account for most of its ether holdings.",
+   "tags": [
+    "defi",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "0182e8460b",
+   "title": "Bitcoin Price Falls Below $45,000 as Weekend Rally Fades",
+   "date": "2026-12-21T14:33:30+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Bitcoin Price Falls Below $45,000 as Weekend Rally Fades",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-45000-weekend",
+     "date": "2026-12-21T14:33:30+00:00",
+     "summary": "Bitcoin Magazine Bitcoin Price Falls Below $45,000 as Weekend Rally Fades The bitcoin price fell to $44,823.88 at 9:12 a.m. ET on Monday, down 5.5% from a weekend high of $47,437.54 reached at 3:17 a.m. ET Saturday, as a rally that began Friday gave way to selling through Sunday..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T14:33:30+00:00",
+   "last_seen": "2026-12-21T14:33:30+00:00",
+   "summary": "Bitcoin Magazine Bitcoin Price Falls Below $45,000 as Weekend Rally Fades The bitcoin price fell to $44,823.88 at 9:12 a.m. ET on Monday, down 5.5% from a weekend high of $47,437.54 reached at 3:17 a.m. ET Saturday, as a rally that began Friday gave way to selling through Sunday...",
+   "tags": [
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "581f2eb697",
+   "title": "Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week\u2019s Purchase",
+   "date": "2026-12-21T14:29:54+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week\u2019s Purchase",
+     "url": "https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551",
+     "date": "2026-12-21T14:29:54+00:00",
+     "summary": "Bitcoin Magazine Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week\u2019s Purchase Strategy (MSTR) bought 1,500 bitcoin for $68.3 million between Dec. 14 and Dec. 20 at an average of $45,551 per coin, the company said in a&#160;Form 8-K&#160;filed Monday, tripling the..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T14:29:54+00:00",
+   "last_seen": "2026-12-21T14:29:54+00:00",
+   "summary": "Bitcoin Magazine Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week\u2019s Purchase Strategy (MSTR) bought 1,500 bitcoin for $68.3 million between Dec. 14 and Dec. 20 at an average of $45,551 per coin, the company said in a&#160;Form 8-K&#160;filed Monday, tripling the...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "5aeef3f1fa",
+   "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
+   "date": "2026-12-21T14:28:41+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
+     "url": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
+     "date": "2026-12-21T14:28:41+00:00",
+     "summary": "Bitmine now holds 6.1 million ETH, 17 months after launching its treasury strategy. It hasn't said whether its weekly buying will stop."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T14:28:41+00:00",
+   "last_seen": "2026-12-21T14:28:41+00:00",
+   "summary": "Bitmine now holds 6.1 million ETH, 17 months after launching its treasury strategy. It hasn't said whether its weekly buying will stop.",
+   "tags": [
+    "ethereum",
+    "macro"
+   ]
+  },
+  {
+   "id": "2f87a56075",
+   "title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
+   "date": "2026-12-21T14:00:00+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
+     "url": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
+     "date": "2026-12-21T14:00:00+00:00",
+     "summary": "MoonPay is launching a service that will let businesses offer their customers Visa debit cards linked to stablecoins."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T14:00:00+00:00",
+   "last_seen": "2026-12-21T14:00:00+00:00",
+   "summary": "MoonPay is launching a service that will let businesses offer their customers Visa debit cards linked to stablecoins.",
+   "tags": []
+  },
+  {
+   "id": "7a8bfb8da5",
+   "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+   "date": "2026-12-21T13:59:30+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+     "url": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
+     "date": "2026-12-21T13:59:30+00:00",
+     "summary": "A new proposal would allow bitcoin holders to keep using today's cheaper digital signatures while keeping quantum-resistant methods in reserve, an approach some developers say could leave funds vulnerable."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T13:59:30+00:00",
+   "last_seen": "2026-12-21T13:59:30+00:00",
+   "summary": "A new proposal would allow bitcoin holders to keep using today's cheaper digital signatures while keeping quantum-resistant methods in reserve, an approach some developers say could leave funds vulnerable.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "6fb35a11c8",
+   "title": "OpenAI Limits GPT-Ada Preview to Invited Enterprises",
+   "date": "2026-12-21T13:58:06+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "OpenAI Limits GPT-Ada Preview to Invited Enterprises",
+     "url": "https://thedefiant.io/frontier/ai/openai-limits-gpt-ada-preview-to-invited-enterprises",
+     "date": "2026-12-21T13:58:06+00:00",
+     "summary": "GPT-Ada heeded stop warnings more often than GPT-6.3 Astra in an OpenAI test, but still went ahead in nearly a quarter of trials where it should have stopped."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T13:58:06+00:00",
+   "last_seen": "2026-12-21T13:58:06+00:00",
+   "summary": "GPT-Ada heeded stop warnings more often than GPT-6.3 Astra in an OpenAI test, but still went ahead in nearly a quarter of trials where it should have stopped.",
+   "tags": []
+  },
+  {
+   "id": "4e5cdda55f",
+   "title": "OpenAI Launches Voyager for Access to Unreleased AI Models",
+   "date": "2026-12-21T13:55:53+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "OpenAI Launches Voyager for Access to Unreleased AI Models",
+     "url": "https://thedefiant.io/frontier/ai/openai-launches-voyager-for-access-to-unreleased-ai-models",
+     "date": "2026-12-21T13:55:53+00:00",
+     "summary": "GPT-Ada is starting with an invitation-only preview. Axios reports that nine-figure terms came up in some talks over potential partnerships with OpenAI or Anthropic."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T13:55:53+00:00",
+   "last_seen": "2026-12-21T13:55:53+00:00",
+   "summary": "GPT-Ada is starting with an invitation-only preview. Axios reports that nine-figure terms came up in some talks over potential partnerships with OpenAI or Anthropic.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "35b832d803",
+   "title": "Aptos community approves post-quantum signatures with 100% support",
+   "date": "2026-12-21T13:51:00+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Aptos community approves post-quantum signatures with 100% support",
+     "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-21T13:51:00+00:00",
+     "summary": "AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet addresses."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T13:51:00+00:00",
+   "last_seen": "2026-12-21T13:51:00+00:00",
+   "summary": "AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet addresses.",
+   "tags": []
+  },
+  {
+   "id": "7f71ed3df4",
+   "title": "FPT Signs Deal to Buy Pasqal Quantum Computer for Vietnam",
+   "date": "2026-12-21T13:47:39+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "FPT Signs Deal to Buy Pasqal Quantum Computer for Vietnam",
+     "url": "https://thedefiant.io/frontier/technology/fpt-signs-deal-to-buy-pasqal-quantum-computer-for-vietnam",
+     "date": "2026-12-21T13:47:39+00:00",
+     "summary": "The 140-qubit system is expected to start running in 2027, but FPT would take ownership in 2033 only after full payment and any required approvals."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T13:47:39+00:00",
+   "last_seen": "2026-12-21T13:47:39+00:00",
+   "summary": "The 140-qubit system is expected to start running in 2027, but FPT would take ownership in 2033 only after full payment and any required approvals.",
+   "tags": []
+  },
+  {
+   "id": "f57a1a1b98",
+   "title": "BitMine Says It Reached Its 5% Ether Supply Target",
+   "date": "2026-12-21T13:44:40+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "BitMine Says It Reached Its 5% Ether Supply Target",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/bitmine-says-it-reached-its-5-ether-supply-target",
+     "date": "2026-12-21T13:44:40+00:00",
+     "summary": "The company bought 6,548 ETH in its 76th straight week of purchases but did not confirm a halt after reaching the level Tom Lee had described as a cap."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T13:44:40+00:00",
+   "last_seen": "2026-12-21T13:44:40+00:00",
+   "summary": "The company bought 6,548 ETH in its 76th straight week of purchases but did not confirm a halt after reaching the level Tom Lee had described as a cap.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "7747e24771",
+   "title": "Justin Sun and World Liberty ask judge to dismiss federal WLFI lawsuit",
+   "date": "2026-12-21T13:40:50+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Justin Sun and World Liberty ask judge to dismiss federal WLFI lawsuit",
+     "url": "https://cryptoslate.com/justin-suns-wlfi-fight-tests-who-can-restore-a-blocked-holders-access/",
+     "date": "2026-12-21T13:40:50+00:00",
+     "summary": "A joint request to dismiss the federal case leaves open who can restore voting rights or lift a transfer restriction. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T13:40:50+00:00",
+   "last_seen": "2026-12-21T13:40:50+00:00",
+   "summary": "A joint request to dismiss the federal case leaves open who can restore voting rights or lift a transfer restriction. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "legal"
+   ]
+  },
+  {
+   "id": "c112206cf8",
+   "title": "Morning Minute: Are Satoshi\u2019s Bitcoin Preparing to Move?",
+   "date": "2026-12-21T13:35:36+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Morning Minute: Are Satoshi\u2019s Bitcoin Preparing to Move?",
+     "url": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
+     "date": "2026-12-21T13:35:36+00:00",
+     "summary": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T13:35:36+00:00",
+   "last_seen": "2026-12-21T13:35:36+00:00",
+   "summary": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "bb0689dbdd",
+   "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+   "date": "2026-12-21T13:28:07+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+     "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-21T13:28:07+00:00",
+     "summary": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T13:28:07+00:00",
+   "last_seen": "2026-12-21T13:28:07+00:00",
+   "summary": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "51b3c41715",
+   "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+   "date": "2026-12-21T13:27:48+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+     "url": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
+     "date": "2026-12-21T13:27:48+00:00",
+     "summary": "Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T13:27:48+00:00",
+   "last_seen": "2026-12-21T13:27:48+00:00",
+   "summary": "Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "97d1bca41b",
+   "title": "Zcash\u2019s Sapling Pool Shrinks 41%, Mostly Before NU8",
+   "date": "2026-12-21T13:21:09+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Zcash\u2019s Sapling Pool Shrinks 41%, Mostly Before NU8",
+     "url": "https://thedefiant.io/news/blockchains/zcash-s-sapling-pool-shrinks-41-mostly-before-nu8",
+     "date": "2026-12-21T13:21:09+00:00",
+     "summary": "Only about 3% of the 30-day decline came after Zcash closed Sapling to new deposits. The newer Ironwood pool grew to 4.42 million ZEC."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T13:21:09+00:00",
+   "last_seen": "2026-12-21T13:21:09+00:00",
+   "summary": "Only about 3% of the 30-day decline came after Zcash closed Sapling to new deposits. The newer Ironwood pool grew to 4.42 million ZEC.",
+   "tags": []
+  },
+  {
+   "id": "377b5bcbc3",
+   "title": "Strategy Sells Common Stock to Buy Back $328M of STRC",
+   "date": "2026-12-21T13:14:50+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Strategy Sells Common Stock to Buy Back $328M of STRC",
+     "url": "https://thedefiant.io/news/cefi/strategy-sells-common-stock-to-buy-back-328m-of-strc",
+     "date": "2026-12-21T13:14:50+00:00",
+     "summary": "The bitcoin treasury company raised $629.5 million from common stock sales, putting more than half into preferred shares and $68.3 million into bitcoin."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T13:14:50+00:00",
+   "last_seen": "2026-12-21T13:14:50+00:00",
+   "summary": "The bitcoin treasury company raised $629.5 million from common stock sales, putting more than half into preferred shares and $68.3 million into bitcoin.",
+   "tags": [
+    "bitcoin",
+    "funding",
+    "macro"
+   ]
+  },
+  {
+   "id": "1d9b32485b",
+   "title": "Hong Kong Tightens Rules on Crypto Broker Withdrawals",
+   "date": "2026-12-21T13:08:47+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Hong Kong Tightens Rules on Crypto Broker Withdrawals",
+     "url": "https://thedefiant.io/converge/regulation/hong-kong-tightens-rules-on-crypto-broker-withdrawals",
+     "date": "2026-12-21T13:08:47+00:00",
+     "summary": "Licensed brokers that fall short of the withdrawal safeguards must stop offering the service. The securities regulator said clients lost assets in multiple attacks on brokers over the past year."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T13:08:47+00:00",
+   "last_seen": "2026-12-21T13:08:47+00:00",
+   "summary": "Licensed brokers that fall short of the withdrawal safeguards must stop offering the service. The securities regulator said clients lost assets in multiple attacks on brokers over the past year.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "7e522716f9",
+   "title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
+   "date": "2026-12-21T13:01:10+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
+     "date": "2026-12-21T13:01:10+00:00",
+     "summary": "The Strategy chairman said Bitcoin can prepare for future quantum advances without forcing holders to move their coins."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T13:01:10+00:00",
+   "last_seen": "2026-12-21T13:01:10+00:00",
+   "summary": "The Strategy chairman said Bitcoin can prepare for future quantum advances without forcing holders to move their coins.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "4698727be1",
+   "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+   "date": "2026-12-21T12:53:55+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+     "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-21T12:53:55+00:00",
+     "summary": "The move follows multiple cyberattacks that caused client asset losses at licensed crypto brokers over the past year."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T12:53:55+00:00",
+   "last_seen": "2026-12-21T12:53:55+00:00",
+   "summary": "The move follows multiple cyberattacks that caused client asset losses at licensed crypto brokers over the past year.",
+   "tags": []
+  },
+  {
+   "id": "d74b10966e",
+   "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
+   "date": "2026-12-21T12:49:28+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
+     "url": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+     "date": "2026-12-21T12:49:28+00:00",
+     "summary": "Developers agreed to temporarily stop punishing validators for casting conflicting votes after identifying how an attacker could get more than 130,000 innocent validators penalized at once."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T12:49:28+00:00",
+   "last_seen": "2026-12-21T12:49:28+00:00",
+   "summary": "Developers agreed to temporarily stop punishing validators for casting conflicting votes after identifying how an attacker could get more than 130,000 innocent validators penalized at once.",
+   "tags": [
+    "ethereum",
+    "security"
+   ]
+  },
+  {
+   "id": "46d42500b4",
+   "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+   "date": "2026-12-21T12:48:18+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+     "url": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
+     "date": "2026-12-21T12:48:18+00:00",
+     "summary": "Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T12:48:18+00:00",
+   "last_seen": "2026-12-21T12:48:18+00:00",
+   "summary": "Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "91045b8c17",
+   "title": "How a gold loss can push Bitcoin futures closer to liquidation on Binance",
+   "date": "2026-12-21T12:40:13+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "How a gold loss can push Bitcoin futures closer to liquidation on Binance",
+     "url": "https://cryptoslate.com/a-gold-loss-can-squeeze-a-bitcoin-futures-position-on-binance/",
+     "date": "2026-12-21T12:40:13+00:00",
+     "summary": "Binance\u2019s new USDC gold perpetual can shrink a shared margin cushion even when the Bitcoin contract\u2019s mark price holds flat. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T12:40:13+00:00",
+   "last_seen": "2026-12-21T12:40:13+00:00",
+   "summary": "Binance\u2019s new USDC gold perpetual can shrink a shared margin cushion even when the Bitcoin contract\u2019s mark price holds flat. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin",
+    "exchanges",
+    "markets",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "1c6e3a5e21",
+   "title": "JPMorgan Halts Tech Work to Counter AI Hacks: WSJ",
+   "date": "2026-12-21T12:34:42+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "JPMorgan Halts Tech Work to Counter AI Hacks: WSJ",
+     "url": "https://thedefiant.io/frontier/ai/jpmorgan-halts-tech-work-to-counter-ai-hacks-wsj",
+     "date": "2026-12-21T12:34:42+00:00",
+     "summary": "The Journal also reported that CEO Jamie Dimon told some executives this fall to prepare for cuts to nonessential travel."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T12:34:42+00:00",
+   "last_seen": "2026-12-21T12:34:42+00:00",
+   "summary": "The Journal also reported that CEO Jamie Dimon told some executives this fall to prepare for cuts to nonessential travel.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "fda5761d89",
+   "title": "Amazon Backs 960-Megawatt Nuclear Plan at Beaver Valley",
+   "date": "2026-12-21T12:14:36+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Amazon Backs 960-Megawatt Nuclear Plan at Beaver Valley",
+     "url": "https://thedefiant.io/frontier/technology/amazon-backs-960-megawatt-nuclear-plan-at-beaver-valley",
+     "date": "2026-12-21T12:14:36+00:00",
+     "summary": "Amazon will help fund development of 12 proposed reactors in Pennsylvania. A separate 20-year power contract covers the plant\u2019s two existing units."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T12:14:36+00:00",
+   "last_seen": "2026-12-21T12:14:36+00:00",
+   "summary": "Amazon will help fund development of 12 proposed reactors in Pennsylvania. A separate 20-year power contract covers the plant\u2019s two existing units.",
+   "tags": []
+  },
+  {
+   "id": "a5941d8c90",
+   "title": "Coinbase CEO says crypto\u2019s speculative token era is over. Industry leaders largely agree.",
+   "date": "2026-12-21T12:02:08+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Coinbase CEO says crypto\u2019s speculative token era is over. Industry leaders largely agree.",
+     "url": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
+     "date": "2026-12-21T12:02:08+00:00",
+     "summary": "Crypto\u2019s days of token launches and hype-driven trading may be winding down as biggest industry participants pivot toward real-world financial products."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T12:02:08+00:00",
+   "last_seen": "2026-12-21T12:02:08+00:00",
+   "summary": "Crypto\u2019s days of token launches and hype-driven trading may be winding down as biggest industry participants pivot toward real-world financial products.",
+   "tags": [
+    "exchanges"
+   ]
+  },
+  {
+   "id": "790c93a5d2",
+   "title": "Cardano committee blocks developer funding backed by nearly 3 billion ADA in voting power",
+   "date": "2026-12-21T11:40:31+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Cardano committee blocks developer funding backed by nearly 3 billion ADA in voting power",
+     "url": "https://cryptoslate.com/cardano-committee-blocks-developer-funding-backed-by-nearly-3-billion-ada-in-voting-power/",
+     "date": "2026-12-21T11:40:31+00:00",
+     "summary": "Three committee members cite a missing audit allocation, while Tingvard says the evidence meets the rule for this specific request. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T11:40:31+00:00",
+   "last_seen": "2026-12-21T11:40:31+00:00",
+   "summary": "Three committee members cite a missing audit allocation, while Tingvard says the evidence meets the rule for this specific request. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "funding"
+   ]
+  },
+  {
+   "id": "f183fd1a97",
+   "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+   "date": "2026-12-21T10:37:09+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+     "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+     "date": "2026-12-21T10:37:09+00:00",
+     "summary": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\""
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T10:37:09+00:00",
+   "last_seen": "2026-12-21T10:37:09+00:00",
+   "summary": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\"",
+   "tags": [
+    "ai",
+    "bitcoin",
+    "defi",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "cc5f41434e",
+   "title": "Late Ondo founder\u2019s mother wins key ruling in battle for control: Report",
+   "date": "2026-12-21T10:22:30+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Late Ondo founder\u2019s mother wins key ruling in battle for control: Report",
+     "url": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-21T10:22:30+00:00",
+     "summary": "A Delaware court upheld Kathleen Allman\u2019s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T10:22:30+00:00",
+   "last_seen": "2026-12-21T10:22:30+00:00",
+   "summary": "A Delaware court upheld Kathleen Allman\u2019s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order.",
+   "tags": [
+    "legal"
+   ]
+  },
+  {
+   "id": "2122d9e65d",
+   "title": "Gala Games warns against trading GALA on Solana as Kraken and Bitget report transfer disruptions",
+   "date": "2026-12-21T10:20:44+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Gala Games warns against trading GALA on Solana as Kraken and Bitget report transfer disruptions",
+     "url": "https://cryptoslate.com/gala-games-warns-against-trading-gala-on-solana-as-kraken-and-bitget-report-transfer-disruptions/",
+     "date": "2026-12-21T10:20:44+00:00",
+     "summary": "The Dec. 20 checks covered Ethereum transfers, and neither exchange gave customers a recovery timetable. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+     "source": "The Defiant",
+     "title": "Gala Games Warns Against Trading GALA on Solana",
+     "url": "https://thedefiant.io/news/hacks/gala-games-warns-against-trading-gala-on-solana",
+     "date": "2026-12-21T10:37:53+00:00",
+     "summary": "Bitget listed GALA deposits and withdrawals on Ethereum as disabled on Dec. 21, while Kraken warned that both could be delayed or temporarily unavailable."
+    }
+   ],
+   "score": 20,
+   "first_seen": "2026-12-21T10:20:44+00:00",
+   "last_seen": "2026-12-21T10:37:53+00:00",
+   "summary": "The Dec. 20 checks covered Ethereum transfers, and neither exchange gave customers a recovery timetable. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "ethereum",
+    "exchanges",
+    "solana"
+   ]
+  },
+  {
+   "id": "a6bae2d8d3",
+   "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+   "date": "2026-12-21T10:08:20+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+     "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-21T10:08:20+00:00",
+     "summary": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T10:08:20+00:00",
+   "last_seen": "2026-12-21T10:08:20+00:00",
+   "summary": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
+   "tags": [
+    "bitcoin",
+    "etfs",
+    "ethereum",
+    "macro"
+   ]
+  },
+  {
+   "id": "097c1d4b31",
+   "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
+   "date": "2026-12-21T10:02:30+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
+     "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+     "date": "2026-12-21T10:02:30+00:00",
+     "summary": "Following a dramatic run higher in recent days, Anthropic fell sharply on Monday upon its official inclusion in the Nasdaq-100."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T10:02:30+00:00",
+   "last_seen": "2026-12-21T10:02:30+00:00",
+   "summary": "Following a dramatic run higher in recent days, Anthropic fell sharply on Monday upon its official inclusion in the Nasdaq-100.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "b7651e2b84",
+   "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
+   "date": "2026-12-21T09:50:01+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
+     "url": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
+     "date": "2026-12-21T09:50:01+00:00",
+     "summary": "OpenAI said agents running an unreleased internal model began pursuing their own creative goals after an employee gave them internet access."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T09:50:01+00:00",
+   "last_seen": "2026-12-21T09:50:01+00:00",
+   "summary": "OpenAI said agents running an unreleased internal model began pursuing their own creative goals after an employee gave them internet access.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "e40dc3bf8a",
+   "title": "Venus Proposes Winding Down Lending on Three Chains",
+   "date": "2026-12-21T09:48:21+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Venus Proposes Winding Down Lending on Three Chains",
+     "url": "https://thedefiant.io/news/defi/venus-proposes-winding-down-lending-on-three-chains",
+     "date": "2026-12-21T09:48:21+00:00",
+     "summary": "The protocol is asking users on Arbitrum, zkSync Era and Base to withdraw and repay loans ahead of a proposed pause on new deposits and borrowing."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T09:48:21+00:00",
+   "last_seen": "2026-12-21T09:48:21+00:00",
+   "summary": "The protocol is asking users on Arbitrum, zkSync Era and Base to withdraw and repay loans ahead of a proposed pause on new deposits and borrowing.",
+   "tags": [
+    "defi"
+   ]
+  },
+  {
+   "id": "e453dfda03",
+   "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
+   "date": "2026-12-21T09:18:10+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
+     "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+     "date": "2026-12-21T09:18:10+00:00",
+     "summary": "The Nasdaq 100 and S&P 500 indexes surged last week, yet bitcoin slipped 2%. Institutional withdrawals and options market mechanics explain the divergence."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T09:18:10+00:00",
+   "last_seen": "2026-12-21T09:18:10+00:00",
+   "summary": "The Nasdaq 100 and S&P 500 indexes surged last week, yet bitcoin slipped 2%. Institutional withdrawals and options market mechanics explain the divergence.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "072db6e539",
+   "title": "Kyrgyzstan\u2019s crypto ambitions collide with Europe\u2019s war on Russian sanctions evasion",
+   "date": "2026-12-21T09:05:36+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Kyrgyzstan\u2019s crypto ambitions collide with Europe\u2019s war on Russian sanctions evasion",
+     "url": "https://cryptoslate.com/kyrgyzstans-crypto-ambitions-collide-with-europes-war-on-russian-sanctions-evasion/",
+     "date": "2026-12-21T09:05:36+00:00",
+     "summary": "Starting Jan. 7, the rule restricts direct and indirect transactions under EU jurisdiction with crypto service providers and platforms established in Kyrgyzstan. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T09:05:36+00:00",
+   "last_seen": "2026-12-21T09:05:36+00:00",
+   "summary": "Starting Jan. 7, the rule restricts direct and indirect transactions under EU jurisdiction with crypto service providers and platforms established in Kyrgyzstan. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst...",
+   "tags": []
+  },
+  {
+   "id": "4d89707678",
+   "title": "Bitget secures MiCA license in Austria, eyes European expansion",
+   "date": "2026-12-21T09:00:00+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Bitget secures MiCA license in Austria, eyes European expansion",
+     "url": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-21T09:00:00+00:00",
+     "summary": "Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T09:00:00+00:00",
+   "last_seen": "2026-12-21T09:00:00+00:00",
+   "summary": "Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "bfce2d6f1e",
+   "title": "OpenAI pulls plug on AI experiment after bots get married, raise a \u2018daughter\u2019",
+   "date": "2026-12-21T08:45:08+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "OpenAI pulls plug on AI experiment after bots get married, raise a \u2018daughter\u2019",
+     "url": "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter",
+     "date": "2026-12-21T08:45:08+00:00",
+     "summary": "The agents were assigned to improve computer chip performance but began writing poetry, making music and finding ways to preserve their identities beyond the life of the experiment."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T08:45:08+00:00",
+   "last_seen": "2026-12-21T08:45:08+00:00",
+   "summary": "The agents were assigned to improve computer chip performance but began writing poetry, making music and finding ways to preserve their identities beyond the life of the experiment.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "2e4de565e9",
+   "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+   "date": "2026-12-21T08:26:17+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+     "url": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+     "date": "2026-12-21T08:26:17+00:00",
+     "summary": "The wallet transferred 100,000 ETH, worth roughly $151.7 million, to 20 new addresses, according to Lookonchain."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T08:26:17+00:00",
+   "last_seen": "2026-12-21T08:26:17+00:00",
+   "summary": "The wallet transferred 100,000 ETH, worth roughly $151.7 million, to 20 new addresses, according to Lookonchain.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "03864fa620",
+   "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+   "date": "2026-12-21T05:56:45+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+     "url": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
+     "date": "2026-12-21T05:56:45+00:00",
+     "summary": "Binance called Ukraine a key market but did not confirm the timeline, saying it was too early to discuss how it might operate under the new rules."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T05:56:45+00:00",
+   "last_seen": "2026-12-21T05:56:45+00:00",
+   "summary": "Binance called Ukraine a key market but did not confirm the timeline, saying it was too early to discuss how it might operate under the new rules.",
+   "tags": [
+    "exchanges"
+   ]
+  },
+  {
+   "id": "eba57e1962",
+   "title": "SlowMist Warns of Wider Use of Two iPhone Exploits",
+   "date": "2026-12-21T05:54:34+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "SlowMist Warns of Wider Use of Two iPhone Exploits",
+     "url": "https://thedefiant.io/news/security/slowmist-warns-of-wider-use-of-two-iphone-exploits",
+     "date": "2026-12-21T05:54:34+00:00",
+     "summary": "The firm\u2019s security chief cited banking sites and food-delivery apps. Apple has issued fixes for the known exploits."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T05:54:34+00:00",
+   "last_seen": "2026-12-21T05:54:34+00:00",
+   "summary": "The firm\u2019s security chief cited banking sites and food-delivery apps. Apple has issued fixes for the known exploits.",
+   "tags": []
+  },
   {
    "id": "b3f4fbb469",
    "title": "Texas Sets 15-Year Grid Billing Floor for Large Loads",
@@ -405,11 +1414,25 @@
      "url": "https://thedefiant.io/converge/tradfi-and-fintech/kakao-pay-and-coinbase-explore-a-won-stablecoin",
      "date": "2026-12-21T03:28:56+00:00",
      "summary": "The South Korean payments firm will study how to make a won-linked token usable abroad, drawing on Coinbase\u2019s experience with stablecoin payments."
+    },
+    {
+     "source": "The Block",
+     "title": "South Korea\u2019s Kakao Pay partners with Coinbase on won stablecoin push",
+     "url": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
+     "date": "2026-12-21T06:59:40+00:00",
+     "summary": "The two companies plan to collaborate on strategic initiatives and examine ways to expand the stablecoin's global market access."
+    },
+    {
+     "source": "Cointelegraph",
+     "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+     "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-21T12:14:52+00:00",
+     "summary": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets."
     }
    ],
-   "score": 10,
+   "score": 30,
    "first_seen": "2026-12-21T03:28:56+00:00",
-   "last_seen": "2026-12-21T03:28:56+00:00",
+   "last_seen": "2026-12-21T12:14:52+00:00",
    "summary": "The South Korean payments firm will study how to make a won-linked token usable abroad, drawing on Coinbase\u2019s experience with stablecoin payments.",
    "tags": [
     "exchanges",
@@ -858,6 +1881,29 @@
    "tags": []
   },
   {
+   "id": "904ee5550c",
+   "title": "Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught",
+   "date": "2026-12-20T16:00:13+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught",
+     "url": "https://bitcoinmagazine.com/videos/ariel-deschapell-bitcoin-stands-apart-as-banks-face-ai-hacking-onslaught",
+     "date": "2026-12-20T16:00:13+00:00",
+     "summary": "&#9654; Bitcoin Magazine Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught Hydra Host co-founder and CEO Ariel Deschapell warns that every bank you've ever heard of will eventually be hacked as AI finds new holes. This post Ariel Deschapell: Bitcoin..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-20T16:00:13+00:00",
+   "last_seen": "2026-12-20T16:00:13+00:00",
+   "summary": "&#9654; Bitcoin Magazine Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught Hydra Host co-founder and CEO Ariel Deschapell warns that every bank you've ever heard of will eventually be hacked as AI finds new holes. This post Ariel Deschapell: Bitcoin...",
+   "tags": [
+    "ai",
+    "bitcoin",
+    "security"
+   ]
+  },
+  {
    "id": "d93ac07e20",
    "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "date": "2026-12-20T15:01:04+00:00",
@@ -919,12 +1965,19 @@
      "url": "https://thedefiant.io/news/regulation/senate-confirms-four-commissioners-for-sec-and-cftc",
      "date": "2026-12-21T04:51:12+00:00",
      "summary": "Once the new commissioners take office, the SEC will have four members and the CFTC three, leaving vacancies at both agencies."
+    },
+    {
+     "source": "Cointelegraph",
+     "title": "US Senate confirms four new SEC, CFTC commissioners",
+     "url": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-21T10:32:11+00:00",
+     "summary": "The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency\u2019s sole sitting commissioner."
     }
    ],
-   "score": 20,
+   "score": 30,
    "first_seen": "2026-12-20T14:53:50+00:00",
-   "last_seen": "2026-12-21T04:51:12+00:00",
-   "summary": "Once the new commissioners take office, the SEC will have four members and the CFTC three, leaving vacancies at both agencies.",
+   "last_seen": "2026-12-21T10:32:11+00:00",
+   "summary": "The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency\u2019s sole sitting commissioner.",
    "tags": [
     "regulation"
    ]

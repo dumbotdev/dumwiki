@@ -1,6 +1,653 @@
 {
- "updated": "2026-12-22T03:57:54.788105+00:00",
+ "updated": "2026-12-22T11:46:00.162522+00:00",
  "events": [
+  {
+   "id": "9fbb8f1b71",
+   "title": "Ivanti Takes IT Help Desk Cloud Offline After Attack",
+   "date": "2026-12-22T11:43:22+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Ivanti Takes IT Help Desk Cloud Offline After Attack",
+     "url": "https://thedefiant.io/frontier/ai/ivanti-takes-it-help-desk-cloud-offline-after-attack",
+     "date": "2026-12-22T11:43:22+00:00",
+     "summary": "Microsoft says attackers used compromised application credentials to search customer mailboxes and assesses that AI tools helped automate the activity."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T11:43:22+00:00",
+   "last_seen": "2026-12-22T11:43:22+00:00",
+   "summary": "Microsoft says attackers used compromised application credentials to search customer mailboxes and assesses that AI tools helped automate the activity.",
+   "tags": [
+    "ai",
+    "security"
+   ]
+  },
+  {
+   "id": "f8c84d9833",
+   "title": "Israel Signs $780 Million Deal for Nebius AI Compute",
+   "date": "2026-12-22T11:32:50+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Israel Signs $780 Million Deal for Nebius AI Compute",
+     "url": "https://thedefiant.io/frontier/ai/israel-signs-780-million-deal-for-nebius-ai-compute",
+     "date": "2026-12-22T11:32:50+00:00",
+     "summary": "The six-year agreement is meant to give researchers, public agencies and companies access to Nvidia chips without relying solely on Israeli data centers."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T11:32:50+00:00",
+   "last_seen": "2026-12-22T11:32:50+00:00",
+   "summary": "The six-year agreement is meant to give researchers, public agencies and companies access to Nvidia chips without relying solely on Israeli data centers.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "f3e4ec40a6",
+   "title": "Aave Labs Proposes Legacy Status for Older Releases",
+   "date": "2026-12-22T11:18:59+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Aave Labs Proposes Legacy Status for Older Releases",
+     "url": "https://thedefiant.io/news/defi/aave-labs-proposes-legacy-status-for-older-releases",
+     "date": "2026-12-22T11:18:59+00:00",
+     "summary": "The proposal would formally designate V1, V2 and V3 releases before V3.8 as legacy, outside routine DAO maintenance, and authorize service providers to enforce the DAO\u2019s license rights."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T11:18:59+00:00",
+   "last_seen": "2026-12-22T11:18:59+00:00",
+   "summary": "The proposal would formally designate V1, V2 and V3 releases before V3.8 as legacy, outside routine DAO maintenance, and authorize service providers to enforce the DAO\u2019s license rights.",
+   "tags": []
+  },
+  {
+   "id": "6ad94416b1",
+   "title": "Coinbase could bring stablecoins to 43 million users without convincing them to own crypto",
+   "date": "2026-12-22T11:00:27+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Coinbase could bring stablecoins to 43 million users without convincing them to own crypto",
+     "url": "https://cryptoslate.com/coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-to-own-crypto/",
+     "date": "2026-12-22T11:00:27+00:00",
+     "summary": "Eligible Kakao Pay Securities customers earn interest on won cash, while South Korea proposes barring stablecoin issuers from paying it. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T11:00:27+00:00",
+   "last_seen": "2026-12-22T11:00:27+00:00",
+   "summary": "Eligible Kakao Pay Securities customers earn interest on won cash, while South Korea proposes barring stablecoin issuers from paying it. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "exchanges",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "8bed3e1505",
+   "title": "Eclipse announces wind-down 2 years after mainnet launch",
+   "date": "2026-12-22T10:53:12+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Eclipse announces wind-down 2 years after mainnet launch",
+     "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-22T10:53:12+00:00",
+     "summary": "Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network\u2019s March 31 shutdown."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T10:53:12+00:00",
+   "last_seen": "2026-12-22T10:53:12+00:00",
+   "summary": "Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network\u2019s March 31 shutdown.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "fb99e4d54a",
+   "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+   "date": "2026-12-22T10:14:15+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+     "url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-22T10:14:15+00:00",
+     "summary": "Bitcoin declined after the US passed a bill limiting China\u2019s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T10:14:15+00:00",
+   "last_seen": "2026-12-22T10:14:15+00:00",
+   "summary": "Bitcoin declined after the US passed a bill limiting China\u2019s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
+   "tags": [
+    "ai",
+    "bitcoin",
+    "regulation"
+   ]
+  },
+  {
+   "id": "28b9a6bc24",
+   "title": "Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce",
+   "date": "2026-12-22T09:50:59+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce",
+     "url": "https://cryptoslate.com/bitcoin-etfs-are-losing-billions-in-a-reversal-even-the-dot-com-crash-failed-to-produce/",
+     "date": "2026-12-22T09:50:59+00:00",
+     "summary": "Bitcoin ETFs have given back 13% of their first two years\u2019 inflows. Gold, silver and the Nasdaq-100 kept attracting money at the same stage, even through some extraordinary losses. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T09:50:59+00:00",
+   "last_seen": "2026-12-22T09:50:59+00:00",
+   "summary": "Bitcoin ETFs have given back 13% of their first two years\u2019 inflows. Gold, silver and the Nasdaq-100 kept attracting money at the same stage, even through some extraordinary losses. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch...",
+   "tags": [
+    "bitcoin",
+    "etfs",
+    "markets"
+   ]
+  },
+  {
+   "id": "4a348bda72",
+   "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+   "date": "2026-12-22T09:32:09+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+     "url": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
+     "date": "2026-12-22T09:32:09+00:00",
+     "summary": "In an exclusive interview, Binance's Catherine Chen said frothy early cycles built real technological foundations and argues tokens tied to genuine usage will endure alongside bitcoin and stablecoins."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T09:32:09+00:00",
+   "last_seen": "2026-12-22T09:32:09+00:00",
+   "summary": "In an exclusive interview, Binance's Catherine Chen said frothy early cycles built real technological foundations and argues tokens tied to genuine usage will endure alongside bitcoin and stablecoins.",
+   "tags": [
+    "bitcoin",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "8624d3910c",
+   "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+   "date": "2026-12-22T09:27:56+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+     "url": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-22T09:27:56+00:00",
+     "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T09:27:56+00:00",
+   "last_seen": "2026-12-22T09:27:56+00:00",
+   "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
+   "tags": [
+    "bitcoin",
+    "etfs",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "77870a8d40",
+   "title": "China Summons Memory Chipmakers Over US Curbs: FT",
+   "date": "2026-12-22T08:52:04+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "China Summons Memory Chipmakers Over US Curbs: FT",
+     "url": "https://thedefiant.io/frontier/regulation/china-summons-memory-chipmakers-over-us-curbs-ft",
+     "date": "2026-12-22T08:52:04+00:00",
+     "summary": "The FT says Beijing\u2019s state planner asked CXMT and YMTC what equipment and spare parts they had on hand. The US bill has cleared both chambers of Congress."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T08:52:04+00:00",
+   "last_seen": "2026-12-22T08:52:04+00:00",
+   "summary": "The FT says Beijing\u2019s state planner asked CXMT and YMTC what equipment and spare parts they had on hand. The US bill has cleared both chambers of Congress.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "a9375566bf",
+   "title": "Initia Falls 35% Ahead of Binance Margin Delisting",
+   "date": "2026-12-22T08:45:05+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Initia Falls 35% Ahead of Binance Margin Delisting",
+     "url": "https://thedefiant.io/news/markets/initia-falls-35-ahead-of-binance-margin-delisting",
+     "date": "2026-12-22T08:45:05+00:00",
+     "summary": "The selloff began before Binance\u2019s notice and gave back most of INIT\u2019s rally during a blockchain halt. The exchange\u2019s move does not remove spot trading."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T08:45:05+00:00",
+   "last_seen": "2026-12-22T08:45:05+00:00",
+   "summary": "The selloff began before Binance\u2019s notice and gave back most of INIT\u2019s rally during a blockchain halt. The exchange\u2019s move does not remove spot trading.",
+   "tags": [
+    "exchanges",
+    "markets"
+   ]
+  },
+  {
+   "id": "6956e00aba",
+   "title": "Kleros already has courts for AI agents and now wants them to become judges",
+   "date": "2026-12-22T08:30:33+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Kleros already has courts for AI agents and now wants them to become judges",
+     "url": "https://cryptoslate.com/kleros-already-has-courts-for-ai-agents-and-now-wants-them-to-become-judges/",
+     "date": "2026-12-22T08:30:33+00:00",
+     "summary": "The DAO and app integrators will have 40% of the vote at full membership as the cooperative shifts work toward AI disputes. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T08:30:33+00:00",
+   "last_seen": "2026-12-22T08:30:33+00:00",
+   "summary": "The DAO and app integrators will have 40% of the vote at full membership as the cooperative shifts work toward AI disputes. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "b12186f76f",
+   "title": "SAP Enters Exclusive Talks to Buy AI Startup Pigment",
+   "date": "2026-12-22T08:17:11+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "SAP Enters Exclusive Talks to Buy AI Startup Pigment",
+     "url": "https://thedefiant.io/frontier/ai/sap-enters-exclusive-talks-to-buy-ai-startup-pigment",
+     "date": "2026-12-22T08:17:11+00:00",
+     "summary": "SAP plans to link Pigment\u2019s forecasting tools to its Joule AI assistant. CNBC reported a $3 billion price, citing an unnamed source."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T08:17:11+00:00",
+   "last_seen": "2026-12-22T08:17:11+00:00",
+   "summary": "SAP plans to link Pigment\u2019s forecasting tools to its Joule AI assistant. CNBC reported a $3 billion price, citing an unnamed source.",
+   "tags": [
+    "ai",
+    "markets"
+   ]
+  },
+  {
+   "id": "6bbc7d3b84",
+   "title": "OpenRouter Uses Decoy Credentials to Catch Prompt Leaks",
+   "date": "2026-12-22T08:12:17+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "OpenRouter Uses Decoy Credentials to Catch Prompt Leaks",
+     "url": "https://thedefiant.io/frontier/ai/openrouter-uses-decoy-credentials-to-catch-prompt-leaks",
+     "date": "2026-12-22T08:12:17+00:00",
+     "summary": "The AI router says its tests cover 1,436 endpoints across 88 providers and that it will remove providers caught keeping and later using prompts."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T08:12:17+00:00",
+   "last_seen": "2026-12-22T08:12:17+00:00",
+   "summary": "The AI router says its tests cover 1,436 endpoints across 88 providers and that it will remove providers caught keeping and later using prompts.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "98f8866440",
+   "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+   "date": "2026-12-22T08:10:47+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+     "url": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
+     "date": "2026-12-22T08:10:47+00:00",
+     "summary": "The U.S. Department of Justice's Scam Center Strike Force has seized 48 web domains linked to a multi-year cryptocurrency Ponzi scheme operating as PO Wealth Sharing and Vantapeak."
+    },
+    {
+     "source": "Decrypt",
+     "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
+     "url": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
+     "date": "2026-12-22T10:05:07+00:00",
+     "summary": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits."
+    }
+   ],
+   "score": 20,
+   "first_seen": "2026-12-22T08:10:47+00:00",
+   "last_seen": "2026-12-22T10:05:07+00:00",
+   "summary": "The U.S. Department of Justice's Scam Center Strike Force has seized 48 web domains linked to a multi-year cryptocurrency Ponzi scheme operating as PO Wealth Sharing and Vantapeak.",
+   "tags": [
+    "legal"
+   ]
+  },
+  {
+   "id": "2df6758ce4",
+   "title": "South Korea Plans Rules for Cross-Border Stablecoins",
+   "date": "2026-12-22T07:59:39+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "South Korea Plans Rules for Cross-Border Stablecoins",
+     "url": "https://thedefiant.io/converge/regulation/south-korea-plans-rules-for-cross-border-stablecoins",
+     "date": "2026-12-22T07:59:39+00:00",
+     "summary": "The finance ministry is targeting the second half of 2027 to amend the foreign exchange law. The agenda does not change existing payment rules."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T07:59:39+00:00",
+   "last_seen": "2026-12-22T07:59:39+00:00",
+   "summary": "The finance ministry is targeting the second half of 2027 to amend the foreign exchange law. The agenda does not change existing payment rules.",
+   "tags": [
+    "exchanges",
+    "regulation"
+   ]
+  },
+  {
+   "id": "5a88c5831d",
+   "title": "Ondo founder\u2019s mother plans to hire new CEO after court victory",
+   "date": "2026-12-22T07:55:40+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Ondo founder\u2019s mother plans to hire new CEO after court victory",
+     "url": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-22T07:55:40+00:00",
+     "summary": "Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T07:55:40+00:00",
+   "last_seen": "2026-12-22T07:55:40+00:00",
+   "summary": "Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control.",
+   "tags": [
+    "legal"
+   ]
+  },
+  {
+   "id": "6bcb8dd86b",
+   "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
+   "date": "2026-12-22T07:55:26+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
+     "url": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
+     "date": "2026-12-22T07:55:26+00:00",
+     "summary": "Bitmax, whose shares surged 420% in the first half of 2025, plans to convert its entire bitcoin holding into USDT to limit further losses alongside a deal that would change control of the company."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T07:55:26+00:00",
+   "last_seen": "2026-12-22T07:55:26+00:00",
+   "summary": "Bitmax, whose shares surged 420% in the first half of 2025, plans to convert its entire bitcoin holding into USDT to limit further losses alongside a deal that would change control of the company.",
+   "tags": [
+    "bitcoin",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "1cf739c37d",
+   "title": "Curve Pauses New Loans in Some LlamaLend Markets",
+   "date": "2026-12-22T07:52:22+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Curve Pauses New Loans in Some LlamaLend Markets",
+     "url": "https://thedefiant.io/news/security/curve-pauses-new-loans-in-some-llamalend-markets",
+     "date": "2026-12-22T07:52:22+00:00",
+     "summary": "Curve said no lender or borrower funds were at risk and pointed to two governance votes as the path to reopening borrowing."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T07:52:22+00:00",
+   "last_seen": "2026-12-22T07:52:22+00:00",
+   "summary": "Curve said no lender or borrower funds were at risk and pointed to two governance votes as the path to reopening borrowing.",
+   "tags": []
+  },
+  {
+   "id": "d184968ee1",
+   "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
+   "date": "2026-12-22T07:43:19+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
+     "url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
+     "date": "2026-12-22T07:43:19+00:00",
+     "summary": "Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T07:43:19+00:00",
+   "last_seen": "2026-12-22T07:43:19+00:00",
+   "summary": "Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements.",
+   "tags": [
+    "funding",
+    "legal"
+   ]
+  },
+  {
+   "id": "6760d4dc5e",
+   "title": "Circle brings native USDC to Canton with a payment detail that could leave deposits uncredited",
+   "date": "2026-12-22T07:10:33+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Circle brings native USDC to Canton with a payment detail that could leave deposits uncredited",
+     "url": "https://cryptoslate.com/circle-brings-native-usdc-to-canton-with-a-payment-detail-that-could-leave-deposits-uncredited/",
+     "date": "2026-12-22T07:10:33+00:00",
+     "summary": "Eligible Mint customers can move Circle-issued USDC directly, with separate rules for crediting deposits and approving withdrawals. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T07:10:33+00:00",
+   "last_seen": "2026-12-22T07:10:33+00:00",
+   "summary": "Eligible Mint customers can move Circle-issued USDC directly, with separate rules for crediting deposits and approving withdrawals. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "8b8548b9dd",
+   "title": "Web3Auth Opens Recovery Form for Affected Keplr Users",
+   "date": "2026-12-22T06:56:24+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Web3Auth Opens Recovery Form for Affected Keplr Users",
+     "url": "https://thedefiant.io/news/hacks/web3auth-opens-recovery-form-for-affected-keplr-users",
+     "date": "2026-12-22T06:56:24+00:00",
+     "summary": "Affected users must provide a wallet address they control. Web3Auth expects returns to start in early January, but submitting an address does not guarantee a payout."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T06:56:24+00:00",
+   "last_seen": "2026-12-22T06:56:24+00:00",
+   "summary": "Affected users must provide a wallet address they control. Web3Auth expects returns to start in early January, but submitting an address does not guarantee a payout.",
+   "tags": []
+  },
+  {
+   "id": "0c6cdc8b24",
+   "title": "Speculation isn't dying, it's relocating, crypto execs tell Coinbase CEO Armstrong",
+   "date": "2026-12-22T06:27:57+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Speculation isn't dying, it's relocating, crypto execs tell Coinbase CEO Armstrong",
+     "url": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
+     "date": "2026-12-22T06:27:57+00:00",
+     "summary": "Industry leaders argue speculation is a market fixture simply moving into more mature and sophisticated corners of the crypto market."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T06:27:57+00:00",
+   "last_seen": "2026-12-22T06:27:57+00:00",
+   "summary": "Industry leaders argue speculation is a market fixture simply moving into more mature and sophisticated corners of the crypto market.",
+   "tags": [
+    "exchanges"
+   ]
+  },
+  {
+   "id": "0accc6bc25",
+   "title": "Eclipse Sets February ETH Bridge Cutoffs Before Shutdown",
+   "date": "2026-12-22T06:20:39+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Eclipse Sets February ETH Bridge Cutoffs Before Shutdown",
+     "url": "https://thedefiant.io/news/blockchains/eclipse-sets-february-eth-bridge-cutoffs-before-shutdown",
+     "date": "2026-12-22T06:20:39+00:00",
+     "summary": "The network will stop processing transactions on March 31, but users must start official bridge withdrawals by Feb. 15 and claim them on the bridge website by Feb. 28."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T06:20:39+00:00",
+   "last_seen": "2026-12-22T06:20:39+00:00",
+   "summary": "The network will stop processing transactions on March 31, but users must start official bridge withdrawals by Feb. 15 and claim them on the bridge website by Feb. 28.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "c7d56fbe2a",
+   "title": "Why withdrawing from Morpho could require buying someone else\u2019s debt",
+   "date": "2026-12-22T05:50:55+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Why withdrawing from Morpho could require buying someone else\u2019s debt",
+     "url": "https://cryptoslate.com/why-withdrawing-from-morpho-could-require-buying-someone-elses-debt/",
+     "date": "2026-12-22T05:50:55+00:00",
+     "summary": "Dec. 21 readings from two Steakhouse vaults show the gap between app liquidity and direct withdrawals before either held Midnight credit. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T05:50:55+00:00",
+   "last_seen": "2026-12-22T05:50:55+00:00",
+   "summary": "Dec. 21 readings from two Steakhouse vaults show the gap between app liquidity and direct withdrawals before either held Midnight credit. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "defi"
+   ]
+  },
+  {
+   "id": "693a7477d6",
+   "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+   "date": "2026-12-22T05:28:05+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+     "url": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
+     "date": "2026-12-22T05:28:05+00:00",
+     "summary": "The investor bought 102,000 ETH in Ethereum's 2014 crowdsale and has now distributed nearly the entire holding across twenty fresh addresses, with no indication of a sale yet."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T05:28:05+00:00",
+   "last_seen": "2026-12-22T05:28:05+00:00",
+   "summary": "The investor bought 102,000 ETH in Ethereum's 2014 crowdsale and has now distributed nearly the entire holding across twenty fresh addresses, with no indication of a sale yet.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "39f387632b",
+   "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+   "date": "2026-12-22T05:21:53+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+     "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+     "date": "2026-12-22T05:21:53+00:00",
+     "summary": "Bitcoin barely moved over 24 hours while a gauge of Asian semiconductor shares fell 3% after U.S. lawmakers passed tougher limits on China's access to AI chips. ZEC was the outlier among major tokens with a 7% drop."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T05:21:53+00:00",
+   "last_seen": "2026-12-22T05:21:53+00:00",
+   "summary": "Bitcoin barely moved over 24 hours while a gauge of Asian semiconductor shares fell 3% after U.S. lawmakers passed tougher limits on China's access to AI chips. ZEC was the outlier among major tokens with a 7% drop.",
+   "tags": [
+    "ai",
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "43eb6b5c6d",
+   "title": "Strategy\u2019s Saylor warns against rushing Bitcoin\u2019s quantum upgrade, Ethereum OG moves $152 million, and more",
+   "date": "2026-12-22T04:45:00+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Strategy\u2019s Saylor warns against rushing Bitcoin\u2019s quantum upgrade, Ethereum OG moves $152 million, and more",
+     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+     "date": "2026-12-22T04:45:00+00:00",
+     "summary": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T04:45:00+00:00",
+   "last_seen": "2026-12-22T04:45:00+00:00",
+   "summary": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more.",
+   "tags": [
+    "bitcoin",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "ad0235e8a0",
+   "title": "Notional to Shut Down, With App Access Ending March 1",
+   "date": "2026-12-22T04:43:44+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Notional to Shut Down, With App Access Ending March 1",
+     "url": "https://thedefiant.io/news/defi/notional-to-shut-down-with-app-access-ending-march-1",
+     "date": "2026-12-22T04:43:44+00:00",
+     "summary": "NOTE stakers will still be able to redeem directly through Etherscan after the app closes. Users with leftover V1 balances can already claim them that way."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T04:43:44+00:00",
+   "last_seen": "2026-12-22T04:43:44+00:00",
+   "summary": "NOTE stakers will still be able to redeem directly through Etherscan after the app closes. Users with leftover V1 balances can already claim them that way.",
+   "tags": []
+  },
+  {
+   "id": "7419a43593",
+   "title": "SoFi\u2019s stablecoin takes on Circle\u2019s USDC for institutional crypto settlement at EDX",
+   "date": "2026-12-22T04:40:09+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "SoFi\u2019s stablecoin takes on Circle\u2019s USDC for institutional crypto settlement at EDX",
+     "url": "https://cryptoslate.com/sofis-stablecoin-takes-on-circles-usdc-for-institutional-crypto-settlement-at-edx/",
+     "date": "2026-12-22T04:40:09+00:00",
+     "summary": "The exchange plans to accept SoFiUSD for trading, collateral and daily settlement, with institutional access to SoFi Earn still undated. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T04:40:09+00:00",
+   "last_seen": "2026-12-22T04:40:09+00:00",
+   "summary": "The exchange plans to accept SoFiUSD for trading, collateral and daily settlement, with institutional access to SoFi Earn still undated. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "exchanges",
+    "legal",
+    "stablecoins"
+   ]
+  },
   {
    "id": "eedc524c3e",
    "title": "OKX CEO Disputes Report of 10 Exchange Security Flaws",

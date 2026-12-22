@@ -1,6 +1,283 @@
 {
- "updated": "2026-12-21T23:05:54.922663+00:00",
+ "updated": "2026-12-22T03:57:54.788105+00:00",
  "events": [
+  {
+   "id": "eedc524c3e",
+   "title": "OKX CEO Disputes Report of 10 Exchange Security Flaws",
+   "date": "2026-12-22T03:48:38+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "OKX CEO Disputes Report of 10 Exchange Security Flaws",
+     "url": "https://thedefiant.io/news/security/okx-ceo-disputes-report-of-10-exchange-security-flaws",
+     "date": "2026-12-22T03:48:38+00:00",
+     "summary": "The exchange says it blocked earlier attempts involving third-party marketing software and that those attempts did not affect customer assets or personal data."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T03:48:38+00:00",
+   "last_seen": "2026-12-22T03:48:38+00:00",
+   "summary": "The exchange says it blocked earlier attempts involving third-party marketing software and that those attempts did not affect customer assets or personal data.",
+   "tags": [
+    "exchanges"
+   ]
+  },
+  {
+   "id": "c3aa1bcecb",
+   "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+   "date": "2026-12-22T03:36:21+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+     "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-22T03:36:21+00:00",
+     "summary": "A Delaware judge rejected Galaxy\u2019s argument that BitGo\u2019s financial statements failed to comply with SEC accounting guidance."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T03:36:21+00:00",
+   "last_seen": "2026-12-22T03:36:21+00:00",
+   "summary": "A Delaware judge rejected Galaxy\u2019s argument that BitGo\u2019s financial statements failed to comply with SEC accounting guidance.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "6979d404d8",
+   "title": "Bitmax Shares Hit Limit as It Plans Full Bitcoin Exit",
+   "date": "2026-12-22T03:01:49+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Bitmax Shares Hit Limit as It Plans Full Bitcoin Exit",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/bitmax-shares-hit-limit-as-it-plans-full-bitcoin-exit",
+     "date": "2026-12-22T03:01:49+00:00",
+     "summary": "The South Korean company aims to exchange all 551.5 bitcoin for Tether by the end of December, reversing its strategy of holding bitcoin for the long term."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T03:01:49+00:00",
+   "last_seen": "2026-12-22T03:01:49+00:00",
+   "summary": "The South Korean company aims to exchange all 551.5 bitcoin for Tether by the end of December, reversing its strategy of holding bitcoin for the long term.",
+   "tags": [
+    "bitcoin",
+    "exchanges",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "c6c5136bbb",
+   "title": "Kimi K3.2 Flash Matches Pro\u2019s Score on AI Benchmark",
+   "date": "2026-12-22T02:53:54+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Kimi K3.2 Flash Matches Pro\u2019s Score on AI Benchmark",
+     "url": "https://thedefiant.io/frontier/ai/kimi-k3-2-flash-matches-pro-s-score-on-ai-benchmark",
+     "date": "2026-12-22T02:53:54+00:00",
+     "summary": "Flash generated 3.4 times as many output tokens per benchmark task. At Moonshot\u2019s planned API rates, its output would still cost less than Pro\u2019s, but the full cost per task is unknown."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T02:53:54+00:00",
+   "last_seen": "2026-12-22T02:53:54+00:00",
+   "summary": "Flash generated 3.4 times as many output tokens per benchmark task. At Moonshot\u2019s planned API rates, its output would still cost less than Pro\u2019s, but the full cost per task is unknown.",
+   "tags": [
+    "ai",
+    "macro"
+   ]
+  },
+  {
+   "id": "db9c5a31a0",
+   "title": "Bitcoin holders move 1.6 million BTC away from addresses with exposed public keys",
+   "date": "2026-12-22T02:30:14+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Bitcoin holders move 1.6 million BTC away from addresses with exposed public keys",
+     "url": "https://cryptoslate.com/bitcoin-holders-move-1-6-million-btc-away-from-addresses-with-exposed-public-keys/",
+     "date": "2026-12-22T02:30:14+00:00",
+     "summary": "Glassnode says the shift extended beyond exchanges, while Coinbase separately reported that 92% of stored Bitcoin meets its wallet security criteria. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T02:30:14+00:00",
+   "last_seen": "2026-12-22T02:30:14+00:00",
+   "summary": "Glassnode says the shift extended beyond exchanges, while Coinbase separately reported that 92% of stored Bitcoin meets its wallet security criteria. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your...",
+   "tags": [
+    "bitcoin",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "e203845359",
+   "title": "Two crypto bridge attacks cost nearly $10 million in two days",
+   "date": "2026-12-22T01:10:10+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Two crypto bridge attacks cost nearly $10 million in two days",
+     "url": "https://cryptoslate.com/two-crypto-bridge-attacks-cost-nearly-10-million-in-two-days/",
+     "date": "2026-12-22T01:10:10+00:00",
+     "summary": "The doge.gay breach raised doubts about wrapped DOGE redemptions, and a separate exploit forced TAC to pause its bridge. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T01:10:10+00:00",
+   "last_seen": "2026-12-22T01:10:10+00:00",
+   "summary": "The doge.gay breach raised doubts about wrapped DOGE redemptions, and a separate exploit forced TAC to pause its bridge. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "funding",
+    "memecoins",
+    "security"
+   ]
+  },
+  {
+   "id": "76c4c949f5",
+   "title": "Kansas Declares Disaster After Unemployment System Hack",
+   "date": "2026-12-22T01:08:31+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Kansas Declares Disaster After Unemployment System Hack",
+     "url": "https://thedefiant.io/frontier/ai/kansas-declares-disaster-after-unemployment-system-hack",
+     "date": "2026-12-22T01:08:31+00:00",
+     "summary": "Gov. Laura Kelly called the attack \u2018AI-driven.\u2019 A separate executive order lets the state backdate unemployment claims that residents could not file during the outage."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T01:08:31+00:00",
+   "last_seen": "2026-12-22T01:08:31+00:00",
+   "summary": "Gov. Laura Kelly called the attack \u2018AI-driven.\u2019 A separate executive order lets the state backdate unemployment claims that residents could not file during the outage.",
+   "tags": [
+    "security"
+   ]
+  },
+  {
+   "id": "b0c34808ae",
+   "title": "US Weighs Curbs on Chinese Access to Domestic AI Compute",
+   "date": "2026-12-22T00:52:05+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "US Weighs Curbs on Chinese Access to Domestic AI Compute",
+     "url": "https://thedefiant.io/frontier/regulation/us-weighs-curbs-on-chinese-access-to-domestic-ai-compute",
+     "date": "2026-12-22T00:52:05+00:00",
+     "summary": "A Commerce Department draft targeting remote access to US data centers is under White House review. November\u2019s rule already covers certain advanced-chip transactions worldwide."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T00:52:05+00:00",
+   "last_seen": "2026-12-22T00:52:05+00:00",
+   "summary": "A Commerce Department draft targeting remote access to US data centers is under White House review. November\u2019s rule already covers certain advanced-chip transactions worldwide.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "285b3d1421",
+   "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+   "date": "2026-12-22T00:25:54+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+     "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-22T00:25:54+00:00",
+     "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T00:25:54+00:00",
+   "last_seen": "2026-12-22T00:25:54+00:00",
+   "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
+   "tags": [
+    "bitcoin",
+    "security"
+   ]
+  },
+  {
+   "id": "aec52c7a5a",
+   "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+   "date": "2026-12-21T23:56:36+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+     "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-21T23:56:36+00:00",
+     "summary": "Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T23:56:36+00:00",
+   "last_seen": "2026-12-21T23:56:36+00:00",
+   "summary": "Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported.",
+   "tags": []
+  },
+  {
+   "id": "3e00b9ebdc",
+   "title": "How $200 million in tokenized subprime auto loans came to back AA-rated bonds",
+   "date": "2026-12-21T23:50:14+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "How $200 million in tokenized subprime auto loans came to back AA-rated bonds",
+     "url": "https://cryptoslate.com/how-200-million-in-tokenized-subprime-auto-loans-came-to-back-aa-rated-bonds/",
+     "date": "2026-12-21T23:50:14+00:00",
+     "summary": "Agora used Figure\u2019s on-chain lending market for short-term funding, while the auto trust issued notes backed by about $200 million of loans. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T23:50:14+00:00",
+   "last_seen": "2026-12-21T23:50:14+00:00",
+   "summary": "Agora used Figure\u2019s on-chain lending market for short-term funding, while the auto trust issued notes backed by about $200 million of loans. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "defi",
+    "funding"
+   ]
+  },
+  {
+   "id": "e3074d9eb3",
+   "title": "BitGo Wins $100 Million Ruling in Galaxy Merger Fight",
+   "date": "2026-12-21T23:30:02+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "BitGo Wins $100 Million Ruling in Galaxy Merger Fight",
+     "url": "https://thedefiant.io/converge/cefi/bitgo-wins-100-million-ruling-in-galaxy-merger-fight",
+     "date": "2026-12-21T23:30:02+00:00",
+     "summary": "A Delaware judge found Galaxy Digital had no right to walk away when it did and awarded BitGo the value of the breakup fee the firms had negotiated, plus interest."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T23:30:02+00:00",
+   "last_seen": "2026-12-21T23:30:02+00:00",
+   "summary": "A Delaware judge found Galaxy Digital had no right to walk away when it did and awarded BitGo the value of the breakup fee the firms had negotiated, plus interest.",
+   "tags": []
+  },
+  {
+   "id": "42db55bfc7",
+   "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+   "date": "2026-12-21T23:08:15+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+     "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-21T23:08:15+00:00",
+     "summary": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-21T23:08:15+00:00",
+   "last_seen": "2026-12-21T23:08:15+00:00",
+   "summary": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.",
+   "tags": [
+    "ai"
+   ]
+  },
   {
    "id": "7f73ad2bff",
    "title": "Solana validators need 108,000 SOL in stake just to cover their voting fees",
@@ -60,6 +337,34 @@
    "summary": "Two Muse agents can compare schedules without handing over full calendars. Meta says the feature will also come to WhatsApp.",
    "tags": [
     "ai"
+   ]
+  },
+  {
+   "id": "1bb61ac628",
+   "title": "Former Bitcoin Core Dev Responds to Google\u2019s Cryptography Warning",
+   "date": "2026-12-21T22:00:12+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Former Bitcoin Core Dev Responds to Google\u2019s Cryptography Warning",
+     "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning",
+     "date": "2026-12-21T22:00:12+00:00",
+     "summary": "&#9654; Bitcoin Magazine Former Bitcoin Core Dev Responds to Google\u2019s Cryptography Warning Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting 256-bit elliptic curves in Chrome. This post Former Bitcoin Core Dev..."
+    },
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Former Bitcoin Core Dev Responds to Google\u2019s Cryptography Warning",
+     "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2",
+     "date": "2026-12-21T23:46:24+00:00",
+     "summary": "&#9654; Bitcoin Magazine Former Bitcoin Core Dev Responds to Google\u2019s Cryptography Warning Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting 256-bit elliptic curves in Chrome. This post Former Bitcoin Core Dev..."
+    }
+   ],
+   "score": 11,
+   "first_seen": "2026-12-21T22:00:12+00:00",
+   "last_seen": "2026-12-21T23:46:24+00:00",
+   "summary": "&#9654; Bitcoin Magazine Former Bitcoin Core Dev Responds to Google\u2019s Cryptography Warning Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting 256-bit elliptic curves in Chrome. This post Former Bitcoin Core Dev...",
+   "tags": [
+    "bitcoin"
    ]
   },
   {
@@ -1786,12 +2091,19 @@
      "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
      "date": "2026-12-21T10:37:09+00:00",
      "summary": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\""
+    },
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Coinbase CEO Brian Armstrong Says Bitcoin Is What \u2018Actually Works,\u2019 Calls Most Crypto Tokens \u2018Noise\u2019",
+     "url": "https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin",
+     "date": "2026-12-22T00:45:45+00:00",
+     "summary": "Bitcoin Magazine Coinbase CEO Brian Armstrong Says Bitcoin Is What \u2018Actually Works,\u2019 Calls Most Crypto Tokens \u2018Noise\u2019 Coinbase CEO Brian Armstrong wrote on X on Sunday that most crypto tokens were noise and speculation, naming Bitcoin first among what he said works, and drew..."
     }
    ],
-   "score": 10,
+   "score": 20,
    "first_seen": "2026-12-21T10:37:09+00:00",
-   "last_seen": "2026-12-21T10:37:09+00:00",
-   "summary": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\"",
+   "last_seen": "2026-12-22T00:45:45+00:00",
+   "summary": "Bitcoin Magazine Coinbase CEO Brian Armstrong Says Bitcoin Is What \u2018Actually Works,\u2019 Calls Most Crypto Tokens \u2018Noise\u2019 Coinbase CEO Brian Armstrong wrote on X on Sunday that most crypto tokens were noise and speculation, naming Bitcoin first among what he said works, and drew...",
    "tags": [
     "ai",
     "bitcoin",

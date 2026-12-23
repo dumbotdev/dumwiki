@@ -1,6 +1,359 @@
 {
- "updated": "2026-12-23T00:33:47.023353+00:00",
+ "updated": "2026-12-23T07:21:51.690992+00:00",
  "events": [
+  {
+   "id": "b45b6d0677",
+   "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+   "date": "2026-12-23T06:43:02+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+     "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+     "date": "2026-12-23T06:43:02+00:00",
+     "summary": "The review says wallets could sidestep the proposed protection and warns that one poorly designed rule change could make blocks take ten times longer to check."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T06:43:02+00:00",
+   "last_seen": "2026-12-23T06:43:02+00:00",
+   "summary": "The review says wallets could sidestep the proposed protection and warns that one poorly designed rule change could make blocks take ten times longer to check.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "c4016b65c1",
+   "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+   "date": "2026-12-23T06:02:31+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+     "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+     "date": "2026-12-23T06:02:31+00:00",
+     "summary": "Developers agreed to adopt a proposal that would concentrate the power to finalize transactions among up to 6,144 large validators as Ethereum prepares for quantum-resistant cryptography."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T06:02:31+00:00",
+   "last_seen": "2026-12-23T06:02:31+00:00",
+   "summary": "Developers agreed to adopt a proposal that would concentrate the power to finalize transactions among up to 6,144 large validators as Ethereum prepares for quantum-resistant cryptography.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "474aaaf6a9",
+   "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+   "date": "2026-12-23T06:00:00+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
+     "date": "2026-12-23T06:00:00+00:00",
+     "summary": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T06:00:00+00:00",
+   "last_seen": "2026-12-23T06:00:00+00:00",
+   "summary": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
+   "tags": [
+    "bitcoin",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "daeb757ecb",
+   "title": "US Commerce Left Dozens Off Trade Blacklist, WSJ Says",
+   "date": "2026-12-23T05:29:51+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "US Commerce Left Dozens Off Trade Blacklist, WSJ Says",
+     "url": "https://thedefiant.io/frontier/regulation/us-commerce-left-dozens-off-trade-blacklist-wsj-says",
+     "date": "2026-12-23T05:29:51+00:00",
+     "summary": "A federal panel recommended 20 to 30 names in 2025. A later Commerce rule added Megaspeed\u2019s Indonesian unit and two Aolani Cloud entities."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T05:29:51+00:00",
+   "last_seen": "2026-12-23T05:29:51+00:00",
+   "summary": "A federal panel recommended 20 to 30 names in 2025. A later Commerce rule added Megaspeed\u2019s Indonesian unit and two Aolani Cloud entities.",
+   "tags": []
+  },
+  {
+   "id": "4eeb3f2152",
+   "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+   "date": "2026-12-23T05:21:39+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+     "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+     "date": "2026-12-23T05:21:39+00:00",
+     "summary": "Most major tokens are seeing traders shy away from fresh leverage on this bounce, while Zcash is pulling in new bets that could make its swings much rougher."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T05:21:39+00:00",
+   "last_seen": "2026-12-23T05:21:39+00:00",
+   "summary": "Most major tokens are seeing traders shy away from fresh leverage on this bounce, while Zcash is pulling in new bets that could make its swings much rougher.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "58d717edff",
+   "title": "Hong Kong crypto users could face a 24-hour wait to withdraw funds to new wallets",
+   "date": "2026-12-23T04:40:45+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Hong Kong crypto users could face a 24-hour wait to withdraw funds to new wallets",
+     "url": "https://cryptoslate.com/hong-kong-crypto-users-could-face-a-24-hour-wait-to-withdraw-funds-to-new-wallets/",
+     "date": "2026-12-23T04:40:45+00:00",
+     "summary": "Hong Kong\u2019s SFC asks firms to consider a cooling-off period of at least 24 hours and lists an additional address check as another option. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T04:40:45+00:00",
+   "last_seen": "2026-12-23T04:40:45+00:00",
+   "summary": "Hong Kong\u2019s SFC asks firms to consider a cooling-off period of at least 24 hours and lists an additional address check as another option. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": []
+  },
+  {
+   "id": "5d48884813",
+   "title": "Governments take services offline as AI hackers threaten Christmas",
+   "date": "2026-12-23T04:07:23+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Governments take services offline as AI hackers threaten Christmas",
+     "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-23T04:07:23+00:00",
+     "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T04:07:23+00:00",
+   "last_seen": "2026-12-23T04:07:23+00:00",
+   "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
+   "tags": [
+    "ai",
+    "security"
+   ]
+  },
+  {
+   "id": "568eb486fb",
+   "title": "Alibaba\u2019s HappyOyster Adds Live Text Control and 720p",
+   "date": "2026-12-23T03:08:23+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Alibaba\u2019s HappyOyster Adds Live Text Control and 720p",
+     "url": "https://thedefiant.io/frontier/ai/alibaba-s-happyoyster-adds-live-text-control-and-720p",
+     "date": "2026-12-23T03:08:23+00:00",
+     "summary": "The upgrade extends sessions from two minutes to 10. Alibaba documents API access in Singapore, Beijing and Virginia."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T03:08:23+00:00",
+   "last_seen": "2026-12-23T03:08:23+00:00",
+   "summary": "The upgrade extends sessions from two minutes to 10. Alibaba documents API access in Singapore, Beijing and Virginia.",
+   "tags": []
+  },
+  {
+   "id": "0beba6caf3",
+   "title": "Sacks Says Nvidia Drone Chips Fell Under Iran Embargo",
+   "date": "2026-12-23T02:49:14+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Sacks Says Nvidia Drone Chips Fell Under Iran Embargo",
+     "url": "https://thedefiant.io/frontier/regulation/sacks-says-nvidia-drone-chips-fell-under-iran-embargo",
+     "date": "2026-12-23T02:49:14+00:00",
+     "summary": "The New York Times reported that Iran acquired Jetson Orin and Thor chips but did not specify which models US intelligence recovered."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T02:49:14+00:00",
+   "last_seen": "2026-12-23T02:49:14+00:00",
+   "summary": "The New York Times reported that Iran acquired Jetson Orin and Thor chips but did not specify which models US intelligence recovered.",
+   "tags": []
+  },
+  {
+   "id": "a76fc76cd2",
+   "title": "Ecuador moves to open its multibillion-dollar remittance market to stablecoins",
+   "date": "2026-12-23T02:30:51+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Ecuador moves to open its multibillion-dollar remittance market to stablecoins",
+     "url": "https://cryptoslate.com/ecuador-moves-to-open-its-multibillion-dollar-remittance-market-to-stablecoins/",
+     "date": "2026-12-23T02:30:51+00:00",
+     "summary": "The Assembly approved a bill that would let eligible stablecoins help move remittances, with final settlement in U.S. dollars inside Ecuador. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T02:30:51+00:00",
+   "last_seen": "2026-12-23T02:30:51+00:00",
+   "summary": "The Assembly approved a bill that would let eligible stablecoins help move remittances, with final settlement in U.S. dollars inside Ecuador. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "legal",
+    "regulation"
+   ]
+  },
+  {
+   "id": "b643672378",
+   "title": "Trump Warns Chip Export Bill Could Hurt US Chipmakers",
+   "date": "2026-12-23T02:28:55+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Trump Warns Chip Export Bill Could Hurt US Chipmakers",
+     "url": "https://thedefiant.io/frontier/regulation/trump-warns-chip-export-bill-could-hurt-us-chipmakers",
+     "date": "2026-12-23T02:28:55+00:00",
+     "summary": "The House passed the bill 331\u20130. Asked whether he would sign it, Trump told reporters, \u201cWe\u2019ll see,\u201d The Wall Street Journal reported."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T02:28:55+00:00",
+   "last_seen": "2026-12-23T02:28:55+00:00",
+   "summary": "The House passed the bill 331\u20130. Asked whether he would sign it, Trump told reporters, \u201cWe\u2019ll see,\u201d The Wall Street Journal reported.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "300a526135",
+   "title": "OCC Weighs Changes to Stablecoin Expense Backstop",
+   "date": "2026-12-23T02:27:48+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "OCC Weighs Changes to Stablecoin Expense Backstop",
+     "url": "https://thedefiant.io/converge/regulation/occ-weighs-changes-to-stablecoin-expense-backstop",
+     "date": "2026-12-23T02:27:48+00:00",
+     "summary": "Stablecoin issuers can ask for a different backstop in their license applications, but the Jan. 18 approval requirement still stands."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T02:27:48+00:00",
+   "last_seen": "2026-12-23T02:27:48+00:00",
+   "summary": "Stablecoin issuers can ask for a different backstop in their license applications, but the Jan. 18 approval requirement still stands.",
+   "tags": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "e7d516dd2b",
+   "title": "Chip Stocks Slide 4.6% the Day After House Passes Export Bill",
+   "date": "2026-12-23T01:37:04+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Chip Stocks Slide 4.6% the Day After House Passes Export Bill",
+     "url": "https://thedefiant.io/frontier/markets/chip-stocks-slide-4-6-the-day-after-house-passes-export-bill",
+     "date": "2026-12-23T01:37:04+00:00",
+     "summary": "Cadence fell nearly 14% and several chip-equipment makers lost more than 5%. The bill would reach beyond chip sales to the tools factories use to make them."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T01:37:04+00:00",
+   "last_seen": "2026-12-23T01:37:04+00:00",
+   "summary": "Cadence fell nearly 14% and several chip-equipment makers lost more than 5%. The bill would reach beyond chip sales to the tools factories use to make them.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "4b238c3561",
+   "title": "Geth Ships Mainnet Support for Ethereum\u2019s Glamsterdam",
+   "date": "2026-12-23T01:32:52+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Geth Ships Mainnet Support for Ethereum\u2019s Glamsterdam",
+     "url": "https://thedefiant.io/news/blockchains/geth-ships-mainnet-support-for-ethereum-s-glamsterdam",
+     "date": "2026-12-23T01:32:52+00:00",
+     "summary": "Version 1.17.12 covers the execution side of the Jan. 26 upgrade. Node operators still need compatible consensus software, and stakers must update their validator clients too."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T01:32:52+00:00",
+   "last_seen": "2026-12-23T01:32:52+00:00",
+   "summary": "Version 1.17.12 covers the execution side of the Jan. 26 upgrade. Node operators still need compatible consensus software, and stakers must update their validator clients too.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "10a706ac93",
+   "title": "BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million",
+   "date": "2026-12-23T01:10:05+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million",
+     "url": "https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/",
+     "date": "2026-12-23T01:10:05+00:00",
+     "summary": "US spot Ethereum exchange-traded funds (ETFs) recorded their longest inflow streak since September as investors resumed withdrawing capital from Bitcoin funds. According to Farside Investors, Ethereum ETFs attracted $26.6 million on Dec. 21, marking a third consecutive session..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T01:10:05+00:00",
+   "last_seen": "2026-12-23T01:10:05+00:00",
+   "summary": "US spot Ethereum exchange-traded funds (ETFs) recorded their longest inflow streak since September as investors resumed withdrawing capital from Bitcoin funds. According to Farside Investors, Ethereum ETFs attracted $26.6 million on Dec. 21, marking a third consecutive session...",
+   "tags": [
+    "bitcoin",
+    "etfs",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "4c9cfb922f",
+   "title": "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019",
+   "date": "2026-12-23T00:55:18+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019",
+     "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-23T00:55:18+00:00",
+     "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T00:55:18+00:00",
+   "last_seen": "2026-12-23T00:55:18+00:00",
+   "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
+   "tags": []
+  },
+  {
+   "id": "ff9dda3ecb",
+   "title": "Zcash Jumps 41%, Outpacing Bitcoin as AI Notes Surface",
+   "date": "2026-12-23T00:55:04+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Zcash Jumps 41%, Outpacing Bitcoin as AI Notes Surface",
+     "url": "https://thedefiant.io/news/markets/zcash-jumps-41-outpacing-bitcoin-as-ai-notes-surface",
+     "date": "2026-12-23T00:55:04+00:00",
+     "summary": "ZEC climbed from about $590 to $833 on Tuesday before paring its gains. The Claude-credited research explored ways to protect private payments but did not change the network."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T00:55:04+00:00",
+   "last_seen": "2026-12-23T00:55:04+00:00",
+   "summary": "ZEC climbed from about $590 to $833 on Tuesday before paring its gains. The Claude-credited research explored ways to protect private payments but did not change the network.",
+   "tags": [
+    "ai",
+    "bitcoin"
+   ]
+  },
   {
    "id": "ce292a9a8b",
    "title": "PJM\u2019s Projected Capacity Gap More Than Doubles to 16.3 GW",

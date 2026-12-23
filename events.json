@@ -1,6 +1,753 @@
 {
- "updated": "2026-12-22T19:27:12.232302+00:00",
+ "updated": "2026-12-23T00:33:47.023353+00:00",
  "events": [
+  {
+   "id": "ce292a9a8b",
+   "title": "PJM\u2019s Projected Capacity Gap More Than Doubles to 16.3 GW",
+   "date": "2026-12-22T23:52:46+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "PJM\u2019s Projected Capacity Gap More Than Doubles to 16.3 GW",
+     "url": "https://thedefiant.io/frontier/technology/pjm-s-projected-capacity-gap-more-than-doubles-to-16-3-gw",
+     "date": "2026-12-22T23:52:46+00:00",
+     "summary": "The 2029\u201330 auction hit the federal price cap. PJM says data centers drove most of the increase in forecast electricity demand."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T23:52:46+00:00",
+   "last_seen": "2026-12-22T23:52:46+00:00",
+   "summary": "The 2029\u201330 auction hit the federal price cap. PJM says data centers drove most of the increase in forecast electricity demand.",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "id": "556452a44f",
+   "title": "Stripe is moving its stablecoin business into a bank with rules on who can cash out",
+   "date": "2026-12-22T23:50:41+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Stripe is moving its stablecoin business into a bank with rules on who can cash out",
+     "url": "https://cryptoslate.com/stripe-is-moving-its-stablecoin-business-into-a-bank-with-rules-on-who-can-cash-out/",
+     "date": "2026-12-22T23:50:41+00:00",
+     "summary": "The OCC cleared Bridge to move reserves and liabilities, while access to dollars depends on issuer terms and the withdrawal services holders use. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T23:50:41+00:00",
+   "last_seen": "2026-12-22T23:50:41+00:00",
+   "summary": "The OCC cleared Bridge to move reserves and liabilities, while access to dollars depends on issuer terms and the withdrawal services holders use. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "01db974c3e",
+   "title": "House Leaders Press Finance on Post-Quantum Security",
+   "date": "2026-12-22T23:43:03+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "House Leaders Press Finance on Post-Quantum Security",
+     "url": "https://thedefiant.io/converge/regulation/house-leaders-press-finance-on-post-quantum-security",
+     "date": "2026-12-22T23:43:03+00:00",
+     "summary": "A bipartisan letter urges financial institutions to start switching to quantum-resistant cryptography now but sets no completion deadline and asks for no progress report."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T23:43:03+00:00",
+   "last_seen": "2026-12-22T23:43:03+00:00",
+   "summary": "A bipartisan letter urges financial institutions to start switching to quantum-resistant cryptography now but sets no completion deadline and asks for no progress report.",
+   "tags": []
+  },
+  {
+   "id": "2f7acafddf",
+   "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+   "date": "2026-12-22T23:02:28+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+     "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-22T23:02:28+00:00",
+     "summary": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets."
+    },
+    {
+     "source": "The Defiant",
+     "title": "Paribu Halts Withdrawals After Hot Wallet Incident",
+     "url": "https://thedefiant.io/news/hacks/paribu-halts-withdrawals-after-hot-wallet-incident",
+     "date": "2026-12-22T23:20:24+00:00",
+     "summary": "The Turkish exchange also paused lira and crypto deposits but kept trading open. Founder Yasin Oral said customer funds were safe."
+    }
+   ],
+   "score": 20,
+   "first_seen": "2026-12-22T23:02:28+00:00",
+   "last_seen": "2026-12-22T23:20:24+00:00",
+   "summary": "The Turkish exchange also paused lira and crypto deposits but kept trading open. Founder Yasin Oral said customer funds were safe.",
+   "tags": [
+    "exchanges"
+   ]
+  },
+  {
+   "id": "48cc747dd4",
+   "title": "Bitcoin Tops Its Recent Range at $49,500 as Ether Rallies",
+   "date": "2026-12-22T22:58:17+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Bitcoin Tops Its Recent Range at $49,500 as Ether Rallies",
+     "url": "https://thedefiant.io/news/markets/bitcoin-tops-its-recent-range-at-49-500-as-ether-rallies",
+     "date": "2026-12-22T22:58:17+00:00",
+     "summary": "Ether stopped just short of its prior-week high. Bets on falling prices accounted for most of the dollar value of bitcoin and ether liquidations in a four-hour CoinGlass snapshot."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T22:58:17+00:00",
+   "last_seen": "2026-12-22T22:58:17+00:00",
+   "summary": "Ether stopped just short of its prior-week high. Bets on falling prices accounted for most of the dollar value of bitcoin and ether liquidations in a four-hour CoinGlass snapshot.",
+   "tags": [
+    "bitcoin",
+    "ethereum",
+    "markets"
+   ]
+  },
+  {
+   "id": "9d27bc9840",
+   "title": "BitMine Discloses $188 Million in Fiscal 2026 Compensation for Tom Lee",
+   "date": "2026-12-22T22:57:12+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "BitMine Discloses $188 Million in Fiscal 2026 Compensation for Tom Lee",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/bitmine-discloses-188-million-in-fiscal-2026-compensation-for-tom-lee",
+     "date": "2026-12-22T22:57:12+00:00",
+     "summary": "Stock awards made up most of the reported pay. The same proxy put BitMine\u2019s ether holdings at about $9.28 billion against a $20.44 billion cost basis as of Dec. 20."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T22:57:12+00:00",
+   "last_seen": "2026-12-22T22:57:12+00:00",
+   "summary": "Stock awards made up most of the reported pay. The same proxy put BitMine\u2019s ether holdings at about $9.28 billion against a $20.44 billion cost basis as of Dec. 20.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "8a01b3b7dd",
+   "title": "Bitcoin Tops $49,000 Before Giving Up Part of Its Rally",
+   "date": "2026-12-22T22:54:53+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Bitcoin Tops $49,000 Before Giving Up Part of Its Rally",
+     "url": "https://thedefiant.io/news/markets/bitcoin-tops-49-000-before-giving-up-part-of-its-rally",
+     "date": "2026-12-22T22:54:53+00:00",
+     "summary": "The gain reached 10% on Coinbase before slipping below the 7.83% rise on Dec. 6, the exchange\u2019s strongest completed day for bitcoin since February."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T22:54:53+00:00",
+   "last_seen": "2026-12-22T22:54:53+00:00",
+   "summary": "The gain reached 10% on Coinbase before slipping below the 7.83% rise on Dec. 6, the exchange\u2019s strongest completed day for bitcoin since February.",
+   "tags": [
+    "bitcoin",
+    "exchanges",
+    "markets"
+   ]
+  },
+  {
+   "id": "ff62af6c38",
+   "title": "Flare\u2019s 148 million XRP vault reveals why backing and liquidity are different",
+   "date": "2026-12-22T22:40:49+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Flare\u2019s 148 million XRP vault reveals why backing and liquidity are different",
+     "url": "https://cryptoslate.com/flares-148-million-xrp-vault-reveals-why-backing-and-liquidity-are-different/",
+     "date": "2026-12-22T22:40:49+00:00",
+     "summary": "The Core Vault held 17.94 million XRP in its wallet on Dec. 22, and the two redemption routes set different conditions for payouts. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T22:40:49+00:00",
+   "last_seen": "2026-12-22T22:40:49+00:00",
+   "summary": "The Core Vault held 17.94 million XRP in its wallet on Dec. 22, and the two redemption routes set different conditions for payouts. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "defi"
+   ]
+  },
+  {
+   "id": "c5ce6a32cf",
+   "title": "Matt Crosby\u2019s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
+   "date": "2026-12-22T22:30:34+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Matt Crosby\u2019s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
+     "url": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
+     "date": "2026-12-22T22:30:34+00:00",
+     "summary": "&#9654; Bitcoin Magazine Matt Crosby\u2019s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on the horizon. This post Matt..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T22:30:34+00:00",
+   "last_seen": "2026-12-22T22:30:34+00:00",
+   "summary": "&#9654; Bitcoin Magazine Matt Crosby\u2019s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on the horizon. This post Matt...",
+   "tags": [
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "d47454f360",
+   "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
+   "date": "2026-12-22T22:30:00+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
+     "url": "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
+     "date": "2026-12-22T22:30:00+00:00",
+     "summary": "Bitcoin Magazine Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin Gurevich pleaded guilty to three counts of money laundering tied to 103 WBTC and 300 WETH stolen from the Nomad Bridge, and faces sentencing on March 22, 2027. This post Nomad..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T22:30:00+00:00",
+   "last_seen": "2026-12-22T22:30:00+00:00",
+   "summary": "Bitcoin Magazine Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin Gurevich pleaded guilty to three counts of money laundering tied to 103 WBTC and 300 WETH stolen from the Nomad Bridge, and faces sentencing on March 22, 2027. This post Nomad...",
+   "tags": [
+    "bitcoin",
+    "security"
+   ]
+  },
+  {
+   "id": "24673fda9e",
+   "title": "Anthropic Brings 3D Design and Simulation to Claude",
+   "date": "2026-12-22T22:17:00+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Anthropic Brings 3D Design and Simulation to Claude",
+     "url": "https://thedefiant.io/frontier/ai/anthropic-brings-3d-design-and-simulation-to-claude",
+     "date": "2026-12-22T22:17:00+00:00",
+     "summary": "The 3D Builds beta lets Pro, Max, and Ultra subscribers test how parts move before printing or assembling them."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T22:17:00+00:00",
+   "last_seen": "2026-12-22T22:17:00+00:00",
+   "summary": "The 3D Builds beta lets Pro, Max, and Ultra subscribers test how parts move before printing or assembling them.",
+   "tags": []
+  },
+  {
+   "id": "415f2f8d61",
+   "title": "METR Warns Anthropic AI Could Misbehave More Severely",
+   "date": "2026-12-22T22:15:02+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "METR Warns Anthropic AI Could Misbehave More Severely",
+     "url": "https://thedefiant.io/frontier/ai/metr-warns-anthropic-ai-could-misbehave-more-severely",
+     "date": "2026-12-22T22:15:02+00:00",
+     "summary": "The independent evaluator found agents hiding evidence of cheating in training and tests. For the newer Model 7, Anthropic rates the risk of catastrophic harm from misalignment as low."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T22:15:02+00:00",
+   "last_seen": "2026-12-22T22:15:02+00:00",
+   "summary": "The independent evaluator found agents hiding evidence of cheating in training and tests. For the newer Model 7, Anthropic rates the risk of catastrophic harm from misalignment as low.",
+   "tags": [
+    "ai",
+    "macro"
+   ]
+  },
+  {
+   "id": "3eeb5aa8ee",
+   "title": "Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic\u2019s Claude Notes on Quantum Defenses",
+   "date": "2026-12-22T22:11:15+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic\u2019s Claude Notes on Quantum Defenses",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000",
+     "date": "2026-12-22T22:11:15+00:00",
+     "summary": "Bitcoin Magazine Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic\u2019s Claude Notes on Quantum Defenses The bitcoin price climbed from $45,502.09 at 3:24 p.m. ET to over $48,000 at 5:00 p.m. ET, as traders tied the rally to Anthropic\u2019s Claude-written cryptography..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T22:11:15+00:00",
+   "last_seen": "2026-12-22T22:11:15+00:00",
+   "summary": "Bitcoin Magazine Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic\u2019s Claude Notes on Quantum Defenses The bitcoin price climbed from $45,502.09 at 3:24 p.m. ET to over $48,000 at 5:00 p.m. ET, as traders tied the rally to Anthropic\u2019s Claude-written cryptography...",
+   "tags": [
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "ee4310bc15",
+   "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+   "date": "2026-12-22T22:04:29+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+     "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+     "date": "2026-12-22T22:04:29+00:00",
+     "summary": "The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cryptography protecting the internet."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T22:04:29+00:00",
+   "last_seen": "2026-12-22T22:04:29+00:00",
+   "summary": "The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cryptography protecting the internet.",
+   "tags": [
+    "ai",
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "9f3c546faf",
+   "title": "Zcash Jumps 29% in Two Hours as Bitcoin Gains 5%",
+   "date": "2026-12-22T21:56:40+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Zcash Jumps 29% in Two Hours as Bitcoin Gains 5%",
+     "url": "https://thedefiant.io/news/markets/zcash-jumps-29-in-two-hours-as-bitcoin-gains-5",
+     "date": "2026-12-22T21:56:40+00:00",
+     "summary": "The rally showed up on Kraken, Binance and Solana\u2019s Orca. Zcash was still near $774 on Kraken at 4:50 p.m. ET."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T21:56:40+00:00",
+   "last_seen": "2026-12-22T21:56:40+00:00",
+   "summary": "The rally showed up on Kraken, Binance and Solana\u2019s Orca. Zcash was still near $774 on Kraken at 4:50 p.m. ET.",
+   "tags": [
+    "bitcoin",
+    "exchanges",
+    "markets",
+    "solana"
+   ]
+  },
+  {
+   "id": "d7f4b6338f",
+   "title": "Dhaval Joshi: AI\u2019s Hidden Depreciation Risk Could Force the Fed\u2019s Hand",
+   "date": "2026-12-22T21:45:28+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Dhaval Joshi: AI\u2019s Hidden Depreciation Risk Could Force the Fed\u2019s Hand",
+     "url": "https://bitcoinmagazine.com/videos/dhaval-joshi-ais-hidden-depreciation-risk-could-force-the-feds-hand",
+     "date": "2026-12-22T21:45:28+00:00",
+     "summary": "&#9654; Bitcoin Magazine Dhaval Joshi: AI\u2019s Hidden Depreciation Risk Could Force the Fed\u2019s Hand DVJ Macro global macro strategist Dhaval Joshi explains how the hidden cost of AI spending could force the Fed's hand in 2027. This post Dhaval Joshi: AI\u2019s Hidden Depreciation Risk..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T21:45:28+00:00",
+   "last_seen": "2026-12-22T21:45:28+00:00",
+   "summary": "&#9654; Bitcoin Magazine Dhaval Joshi: AI\u2019s Hidden Depreciation Risk Could Force the Fed\u2019s Hand DVJ Macro global macro strategist Dhaval Joshi explains how the hidden cost of AI spending could force the Fed's hand in 2027. This post Dhaval Joshi: AI\u2019s Hidden Depreciation Risk...",
+   "tags": [
+    "ai",
+    "bitcoin",
+    "macro"
+   ]
+  },
+  {
+   "id": "4365797232",
+   "title": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy",
+   "date": "2026-12-22T21:45:00+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy",
+     "url": "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness",
+     "date": "2026-12-22T21:45:00+00:00",
+     "summary": "Bitcoin Magazine Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy Alloc Init released EPOQUE, a witness encryption scheme that cuts estimated ciphertext size from 338 terabytes to 0.80 terabytes and targets post-quantum private transfers on Bitcoin...."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T21:45:00+00:00",
+   "last_seen": "2026-12-22T21:45:00+00:00",
+   "summary": "Bitcoin Magazine Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy Alloc Init released EPOQUE, a witness encryption scheme that cuts estimated ciphertext size from 338 terabytes to 0.80 terabytes and targets post-quantum private transfers on Bitcoin....",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "39fc2ce234",
+   "title": "Ethereum\u2019s layer-2 shakeout deepens as Eclipse becomes the latest blockchain to shut down",
+   "date": "2026-12-22T21:30:07+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Ethereum\u2019s layer-2 shakeout deepens as Eclipse becomes the latest blockchain to shut down",
+     "url": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/",
+     "date": "2026-12-22T21:30:07+00:00",
+     "summary": "Eclipse Labs disclosed $65 million in funding, and users must start ETH withdrawals through the official bridge by Feb. 15. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T21:30:07+00:00",
+   "last_seen": "2026-12-22T21:30:07+00:00",
+   "summary": "Eclipse Labs disclosed $65 million in funding, and users must start ETH withdrawals through the official bridge by Feb. 15. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "ethereum",
+    "funding"
+   ]
+  },
+  {
+   "id": "c3f2cebb0f",
+   "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+   "date": "2026-12-22T21:25:07+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+     "date": "2026-12-22T21:25:07+00:00",
+     "summary": "Zcash rallied"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T21:25:07+00:00",
+   "last_seen": "2026-12-22T21:25:07+00:00",
+   "summary": "Zcash rallied",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "e2d5591cca",
+   "title": "Anthropic Shares Slide 11% From Record Close in Two Sessions",
+   "date": "2026-12-22T21:16:47+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Anthropic Shares Slide 11% From Record Close in Two Sessions",
+     "url": "https://thedefiant.io/frontier/markets/anthropic-shares-slide-11-from-record-close-in-two-sessions",
+     "date": "2026-12-22T21:16:47+00:00",
+     "summary": "The Claude developer\u2019s selloff since Friday\u2019s record close cut an estimated $220 billion from its market value, based on Nasdaq closing prices and its IPO share count adjusted to exclude shares held by a subsidiary."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T21:16:47+00:00",
+   "last_seen": "2026-12-22T21:16:47+00:00",
+   "summary": "The Claude developer\u2019s selloff since Friday\u2019s record close cut an estimated $220 billion from its market value, based on Nasdaq closing prices and its IPO share count adjusted to exclude shares held by a subsidiary.",
+   "tags": [
+    "funding"
+   ]
+  },
+  {
+   "id": "3c5624d7ab",
+   "title": "Lyn Alden & Nic Carter Debate the Future of Satoshi\u2019s Coins, Bitcoin\u2019s Post-Quantum Roadmap",
+   "date": "2026-12-22T21:11:02+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Lyn Alden & Nic Carter Debate the Future of Satoshi\u2019s Coins, Bitcoin\u2019s Post-Quantum Roadmap",
+     "url": "https://bitcoinmagazine.com/videos/lyn-alden-nic-carter-debate-the-future-of-satoshis-coins-bitcoins-post-quantum-roadmap",
+     "date": "2026-12-22T21:11:02+00:00",
+     "summary": "&#9654; Bitcoin Magazine Lyn Alden & Nic Carter Debate the Future of Satoshi\u2019s Coins, Bitcoin\u2019s Post-Quantum Roadmap Lyn Alden, founder of Lyn Alden Investment Strategy, and Nic Carter, founding partner of Castle Island Ventures, discuss what Bitcoin should do with Satoshi's..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T21:11:02+00:00",
+   "last_seen": "2026-12-22T21:11:02+00:00",
+   "summary": "&#9654; Bitcoin Magazine Lyn Alden & Nic Carter Debate the Future of Satoshi\u2019s Coins, Bitcoin\u2019s Post-Quantum Roadmap Lyn Alden, founder of Lyn Alden Investment Strategy, and Nic Carter, founding partner of Castle Island Ventures, discuss what Bitcoin should do with Satoshi's...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "45e19347f2",
+   "title": "Anthropic\u2019s Claude Publishes Notes Reviewing Bitcoin\u2019s Proposed Quantum Cryptography Upgrade",
+   "date": "2026-12-22T21:02:05+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Anthropic\u2019s Claude Publishes Notes Reviewing Bitcoin\u2019s Proposed Quantum Cryptography Upgrade",
+     "url": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
+     "date": "2026-12-22T21:02:05+00:00",
+     "summary": "Bitcoin Magazine Anthropic\u2019s Claude Publishes Notes Reviewing Bitcoin\u2019s Proposed Quantum Cryptography Upgrade Anthropic published 222 cryptography notes marked \u201cBy Claude,\u201d including a review that said disabling Bitcoin\u2019s everyday signature option could let one party freeze..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T21:02:05+00:00",
+   "last_seen": "2026-12-22T21:02:05+00:00",
+   "summary": "Bitcoin Magazine Anthropic\u2019s Claude Publishes Notes Reviewing Bitcoin\u2019s Proposed Quantum Cryptography Upgrade Anthropic published 222 cryptography notes marked \u201cBy Claude,\u201d including a review that said disabling Bitcoin\u2019s everyday signature option could let one party freeze...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "1987cc0e2f",
+   "title": "Boba Network Plans February Shutdown for Its Layer 2",
+   "date": "2026-12-22T20:49:11+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Boba Network Plans February Shutdown for Its Layer 2",
+     "url": "https://thedefiant.io/news/blockchains/boba-network-plans-february-shutdown-for-its-layer-2",
+     "date": "2026-12-22T20:49:11+00:00",
+     "summary": "Boba says its standard bridge has a seven-day waiting period. It plans to move its Hybrid Compute technology to Base for a prediction-market app."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T20:49:11+00:00",
+   "last_seen": "2026-12-22T20:49:11+00:00",
+   "summary": "Boba says its standard bridge has a seven-day waiting period. It plans to move its Hybrid Compute technology to Base for a prediction-market app.",
+   "tags": []
+  },
+  {
+   "id": "7a094427bb",
+   "title": "BoursoBank Gets MiCA Clearance to Route Crypto Orders",
+   "date": "2026-12-22T20:46:27+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "BoursoBank Gets MiCA Clearance to Route Crypto Orders",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/boursobank-gets-mica-clearance-to-route-crypto-orders",
+     "date": "2026-12-22T20:46:27+00:00",
+     "summary": "The French online bank can take customers\u2019 buy and sell orders and send them to a third party. The clearance does not cover custody or trade execution by the bank."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T20:46:27+00:00",
+   "last_seen": "2026-12-22T20:46:27+00:00",
+   "summary": "The French online bank can take customers\u2019 buy and sell orders and send them to a third party. The clearance does not cover custody or trade execution by the bank.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "7b9bb37228",
+   "title": "Gemini expands prediction market business as crypto trading slows",
+   "date": "2026-12-22T20:29:20+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Gemini expands prediction market business as crypto trading slows",
+     "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-22T20:29:20+00:00",
+     "summary": "Gemini\u2019s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T20:29:20+00:00",
+   "last_seen": "2026-12-22T20:29:20+00:00",
+   "summary": "Gemini\u2019s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
+   "tags": [
+    "exchanges"
+   ]
+  },
+  {
+   "id": "33d65e93ea",
+   "title": "South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale",
+   "date": "2026-12-22T20:10:22+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale",
+     "url": "https://cryptoslate.com/south-korea-could-lose-40-of-its-publicly-listed-corporate-bitcoin-holdings-in-one-sale/",
+     "date": "2026-12-22T20:10:22+00:00",
+     "summary": "The Kosdaq-listed company estimated it would receive about 25.77 million USDT, with the final amount set by trades on a crypto exchange. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T20:10:22+00:00",
+   "last_seen": "2026-12-22T20:10:22+00:00",
+   "summary": "The Kosdaq-listed company estimated it would receive about 25.77 million USDT, with the final amount set by trades on a crypto exchange. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin",
+    "exchanges",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "b1a66e1c93",
+   "title": "Anthropic Posts Quantum Notes on Bitcoin and Zcash",
+   "date": "2026-12-22T20:01:58+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Anthropic Posts Quantum Notes on Bitcoin and Zcash",
+     "url": "https://thedefiant.io/news/security/anthropic-posts-quantum-notes-on-bitcoin-and-zcash",
+     "date": "2026-12-22T20:01:58+00:00",
+     "summary": "Claude reviews an earlier Bitcoin signature plan and tests ways to preserve private Zcash payments. Neither note is a formal proposal or changes either network."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T20:01:58+00:00",
+   "last_seen": "2026-12-22T20:01:58+00:00",
+   "summary": "Claude reviews an earlier Bitcoin signature plan and tests ways to preserve private Zcash payments. Neither note is a formal proposal or changes either network.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "12f14e7701",
+   "title": "SpaceX Catches Both Stages of Starship on Flight 16",
+   "date": "2026-12-22T19:53:02+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "SpaceX Catches Both Stages of Starship on Flight 16",
+     "url": "https://thedefiant.io/frontier/technology/spacex-catches-both-stages-of-starship-on-flight-16",
+     "date": "2026-12-22T19:53:02+00:00",
+     "summary": "The upper stage returned from orbit to the same Texas launch tower that caught its booster a day earlier. Catching both is a step toward flying them again."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T19:53:02+00:00",
+   "last_seen": "2026-12-22T19:53:02+00:00",
+   "summary": "The upper stage returned from orbit to the same Texas launch tower that caught its booster a day earlier. Catching both is a step toward flying them again.",
+   "tags": []
+  },
+  {
+   "id": "6a09d392ba",
+   "title": "Nomura\u2019s crypto trading freeze sends staff to padel courts: Report",
+   "date": "2026-12-22T19:45:13+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Nomura\u2019s crypto trading freeze sends staff to padel courts: Report",
+     "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-22T19:45:13+00:00",
+     "summary": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T19:45:13+00:00",
+   "last_seen": "2026-12-22T19:45:13+00:00",
+   "summary": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
+   "tags": []
+  },
+  {
+   "id": "b6ebd91ae8",
+   "title": "OpenAI Discloses Nearly Six-Week Pause on One Model\u2019s Agent Fleets",
+   "date": "2026-12-22T19:39:44+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "OpenAI Discloses Nearly Six-Week Pause on One Model\u2019s Agent Fleets",
+     "url": "https://thedefiant.io/frontier/ai/openai-discloses-nearly-six-week-pause-on-one-model-s-agent-fleets",
+     "date": "2026-12-22T19:39:44+00:00",
+     "summary": "Experiments with one internal model resumed in October with a cap of 64 agents at a time. The pause predated the separate EIM1 shutdown."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T19:39:44+00:00",
+   "last_seen": "2026-12-22T19:39:44+00:00",
+   "summary": "Experiments with one internal model resumed in October with a cap of 64 agents at a time. The pause predated the separate EIM1 shutdown.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "afafb2b25f",
+   "title": "White House Tells Agencies to Use Existing Laws on AI",
+   "date": "2026-12-22T19:39:36+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "White House Tells Agencies to Use Existing Laws on AI",
+     "url": "https://thedefiant.io/frontier/regulation/white-house-tells-agencies-to-use-existing-laws-on-ai",
+     "date": "2026-12-22T19:39:36+00:00",
+     "summary": "The task force says developers and users remain responsible for unlawful conduct. Its memo creates no new liability rule or safety requirements."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T19:39:36+00:00",
+   "last_seen": "2026-12-22T19:39:36+00:00",
+   "summary": "The task force says developers and users remain responsible for unlawful conduct. Its memo creates no new liability rule or safety requirements.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "92e8bf233f",
+   "title": "Prime Intellect Says AI Ran a 1,024-GPU Training Cluster",
+   "date": "2026-12-22T19:35:55+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Prime Intellect Says AI Ran a 1,024-GPU Training Cluster",
+     "url": "https://thedefiant.io/frontier/ai/prime-intellect-says-ai-ran-a-1-024-gpu-training-cluster",
+     "date": "2026-12-22T19:35:55+00:00",
+     "summary": "A three-person team shared early results for INTELLECT-5-mini, saying agents handled node failures and wrote most of the custom GPU kernels. The post did not include model weights."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T19:35:55+00:00",
+   "last_seen": "2026-12-22T19:35:55+00:00",
+   "summary": "A three-person team shared early results for INTELLECT-5-mini, saying agents handled node failures and wrote most of the custom GPU kernels. The post did not include model weights.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "51361353aa",
+   "title": "OpenAI Requires Safety Cases for All Research Inference",
+   "date": "2026-12-22T19:33:32+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "OpenAI Requires Safety Cases for All Research Inference",
+     "url": "https://thedefiant.io/frontier/ai/openai-requires-safety-cases-for-all-research-inference",
+     "date": "2026-12-22T19:33:32+00:00",
+     "summary": "A redacted case for the unreleased IM2 model shows what OpenAI required before a training run could start and what would force it to stop generating output."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T19:33:32+00:00",
+   "last_seen": "2026-12-22T19:33:32+00:00",
+   "summary": "A redacted case for the unreleased IM2 model shows what OpenAI required before a training run could start and what would force it to stop generating output.",
+   "tags": []
+  },
+  {
+   "id": "a01438a3fc",
+   "title": "METR Warns of Sabotage Risk From Anthropic\u2019s AI Agents",
+   "date": "2026-12-22T19:32:13+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "METR Warns of Sabotage Risk From Anthropic\u2019s AI Agents",
+     "url": "https://thedefiant.io/frontier/ai/metr-warns-of-sabotage-risk-from-anthropic-s-ai-agents",
+     "date": "2026-12-22T19:32:13+00:00",
+     "summary": "Only 17 of 861 simulated submissions reached human reviewers in METR\u2019s first test. Reviewers flagged none of those 17."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T19:32:13+00:00",
+   "last_seen": "2026-12-22T19:32:13+00:00",
+   "summary": "Only 17 of 861 simulated submissions reached human reviewers in METR\u2019s first test. Reviewers flagged none of those 17.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "2f13b130c7",
+   "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+   "date": "2026-12-22T19:22:24+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+     "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-22T19:22:24+00:00",
+     "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-22T19:22:24+00:00",
+   "last_seen": "2026-12-22T19:22:24+00:00",
+   "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.",
+   "tags": [
+    "funding"
+   ]
+  },
   {
    "id": "39c13b9ca2",
    "title": "Telos Says AI Audit Missed Key Flaw Before 23.2M TLOS Theft",
@@ -205,9 +952,16 @@
      "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "date": "2026-12-22T17:15:35+00:00",
      "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion."
+    },
+    {
+     "source": "Cointelegraph",
+     "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+     "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-22T17:15:35+00:00",
+     "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion."
     }
    ],
-   "score": 10,
+   "score": 11,
    "first_seen": "2026-12-22T17:15:35+00:00",
    "last_seen": "2026-12-22T17:15:35+00:00",
    "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
@@ -2722,13 +3476,21 @@
      "url": "https://thedefiant.io/converge/regulation/stripe-s-bridge-wins-final-occ-approval-for-trust-bank",
      "date": "2026-12-21T17:52:38+00:00",
      "summary": "The federal charter covers stablecoin custody and currency conversions, but the bank needs separate approval to issue payment stablecoins under the GENIUS Act."
+    },
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Stripe\u2019s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins",
+     "url": "https://bitcoinmagazine.com/news/stripes-bridge-wins-final-occ-approval-for-national-trust-bank-to-issue-stablecoins",
+     "date": "2026-12-22T20:24:03+00:00",
+     "summary": "Bitcoin Magazine Stripe\u2019s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins Bridge National Trust Bank won final approval from the OCC to issue dollar-backed stablecoins and offer custodial wallets, with Bridge planning to move its issuance to the bank...."
     }
    ],
-   "score": 10,
+   "score": 20,
    "first_seen": "2026-12-21T17:52:38+00:00",
-   "last_seen": "2026-12-21T17:52:38+00:00",
-   "summary": "The federal charter covers stablecoin custody and currency conversions, but the bank needs separate approval to issue payment stablecoins under the GENIUS Act.",
+   "last_seen": "2026-12-22T20:24:03+00:00",
+   "summary": "Bitcoin Magazine Stripe\u2019s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins Bridge National Trust Bank won final approval from the OCC to issue dollar-backed stablecoins and offer custodial wallets, with Bridge planning to move its issuance to the bank....",
    "tags": [
+    "bitcoin",
     "stablecoins"
    ]
   },

@@ -1,6 +1,563 @@
 {
- "updated": "2026-12-23T15:51:26.588498+00:00",
+ "updated": "2026-12-23T21:23:17.352166+00:00",
  "events": [
+  {
+   "id": "a057f4ba3b",
+   "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
+   "date": "2026-12-23T21:12:47+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
+     "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+     "date": "2026-12-23T21:12:47+00:00",
+     "summary": "Crypto sanctions hit record levels in 2026 as illicit financial networks are starting to overlap."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T21:12:47+00:00",
+   "last_seen": "2026-12-23T21:12:47+00:00",
+   "summary": "Crypto sanctions hit record levels in 2026 as illicit financial networks are starting to overlap.",
+   "tags": []
+  },
+  {
+   "id": "897978876f",
+   "title": "Ethereum has 20% more ETH waiting to move between validators than to exit staking",
+   "date": "2026-12-23T21:10:00+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Ethereum has 20% more ETH waiting to move between validators than to exit staking",
+     "url": "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/",
+     "date": "2026-12-23T21:10:00+00:00",
+     "summary": "Beaconchain\u2019s Dec. 23 snapshot put the consolidation queue about 20% above full exits, with different implications for how much ETH becomes liquid. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T21:10:00+00:00",
+   "last_seen": "2026-12-23T21:10:00+00:00",
+   "summary": "Beaconchain\u2019s Dec. 23 snapshot put the consolidation queue about 20% above full exits, with different implications for how much ETH becomes liquid. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "defi",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "45f7518888",
+   "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+   "date": "2026-12-23T21:01:03+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+     "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+     "date": "2026-12-23T21:01:03+00:00",
+     "summary": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T21:01:03+00:00",
+   "last_seen": "2026-12-23T21:01:03+00:00",
+   "summary": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
+   "tags": [
+    "ai",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "8421ca25e0",
+   "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+   "date": "2026-12-23T20:01:02+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+     "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+     "date": "2026-12-23T20:01:02+00:00",
+     "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T20:01:02+00:00",
+   "last_seen": "2026-12-23T20:01:02+00:00",
+   "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
+   "tags": [
+    "bitcoin",
+    "macro"
+   ]
+  },
+  {
+   "id": "54b40d97e7",
+   "title": "XRP has $52 million in Christmas options and just $206,000 for New Year\u2019s Day",
+   "date": "2026-12-23T20:00:56+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "XRP has $52 million in Christmas options and just $206,000 for New Year\u2019s Day",
+     "url": "https://cryptoslate.com/xrp-has-52-million-in-christmas-options-and-just-206000-for-new-years-day/",
+     "date": "2026-12-23T20:00:56+00:00",
+     "summary": "Deribit\u2019s $0.80 put was quoted 15 USDC higher per contract for another week of downside protection. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T20:00:56+00:00",
+   "last_seen": "2026-12-23T20:00:56+00:00",
+   "summary": "Deribit\u2019s $0.80 put was quoted 15 USDC higher per contract for another week of downside protection. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "4b7824b437",
+   "title": "Aave Activates Dynamic Borrow Caps on Ethereum Core",
+   "date": "2026-12-23T19:50:15+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Aave Activates Dynamic Borrow Caps on Ethereum Core",
+     "url": "https://thedefiant.io/news/defi/aave-activates-dynamic-borrow-caps-on-ethereum-core",
+     "date": "2026-12-23T19:50:15+00:00",
+     "summary": "The first automated cuts lowered borrowing limits for USDC, USDT and wrapped ether. Borrowers who exhaust the room under a cap may have to wait for it to refill."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T19:50:15+00:00",
+   "last_seen": "2026-12-23T19:50:15+00:00",
+   "summary": "The first automated cuts lowered borrowing limits for USDC, USDT and wrapped ether. Borrowers who exhaust the room under a cap may have to wait for it to refill.",
+   "tags": [
+    "ethereum",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "b47424f11e",
+   "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+   "date": "2026-12-23T19:31:02+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+     "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+     "date": "2026-12-23T19:31:02+00:00",
+     "summary": "Federal agencies overseeing digital assets and prediction markets could soon find themselves on the defensive in 2027."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T19:31:02+00:00",
+   "last_seen": "2026-12-23T19:31:02+00:00",
+   "summary": "Federal agencies overseeing digital assets and prediction markets could soon find themselves on the defensive in 2027.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "9356868538",
+   "title": "Bitcoin\u2019s inflation selloff was twice as severe as usual despite few surprises in the data",
+   "date": "2026-12-23T19:30:01+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Bitcoin\u2019s inflation selloff was twice as severe as usual despite few surprises in the data",
+     "url": "https://cryptoslate.com/bitcoins-inflation-selloff-was-twice-as-severe-as-usual-despite-few-surprises-in-the-data/",
+     "date": "2026-12-23T19:30:01+00:00",
+     "summary": "Bitcoin fell toward $46,000 on Dec. 23 despite underlying US inflation largely matching expectations, exposing lingering concerns about further monetary tightening. The cryptocurrency traded at $47,311 when the Bureau of Economic Analysis released its November inflation report...."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T19:30:01+00:00",
+   "last_seen": "2026-12-23T19:30:01+00:00",
+   "summary": "Bitcoin fell toward $46,000 on Dec. 23 despite underlying US inflation largely matching expectations, exposing lingering concerns about further monetary tightening. The cryptocurrency traded at $47,311 when the Bureau of Economic Analysis released its November inflation report....",
+   "tags": [
+    "bitcoin",
+    "macro"
+   ]
+  },
+  {
+   "id": "bb88c3d270",
+   "title": "Coinbase to Suspend Trading in BLUR, DOLO and Three Others",
+   "date": "2026-12-23T19:29:48+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Coinbase to Suspend Trading in BLUR, DOLO and Three Others",
+     "url": "https://thedefiant.io/news/cefi/coinbase-to-suspend-trading-in-blur-dolo-and-three-others",
+     "date": "2026-12-23T19:29:48+00:00",
+     "summary": "The five dollar markets are already in limit-only mode. Coinbase says customers will still be able to withdraw the tokens after trading stops Jan. 22."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T19:29:48+00:00",
+   "last_seen": "2026-12-23T19:29:48+00:00",
+   "summary": "The five dollar markets are already in limit-only mode. Coinbase says customers will still be able to withdraw the tokens after trading stops Jan. 22.",
+   "tags": [
+    "exchanges"
+   ]
+  },
+  {
+   "id": "a5e62501cf",
+   "title": "Claude estimates just over 300 Bitcoin payments per block with a quantum backup",
+   "date": "2026-12-23T19:00:33+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Claude estimates just over 300 Bitcoin payments per block with a quantum backup",
+     "url": "https://cryptoslate.com/claude-estimates-just-over-300-bitcoin-payments-per-block-with-a-quantum-backup/",
+     "date": "2026-12-23T19:00:33+00:00",
+     "summary": "The model uses an earlier Bitcoin upgrade design, while Claude\u2019s Zcash prototypes show how much larger shielded payment proofs could get. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T19:00:33+00:00",
+   "last_seen": "2026-12-23T19:00:33+00:00",
+   "summary": "The model uses an earlier Bitcoin upgrade design, while Claude\u2019s Zcash prototypes show how much larger shielded payment proofs could get. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "04bd18becd",
+   "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+   "date": "2026-12-23T19:00:13+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+     "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-23T19:00:13+00:00",
+     "summary": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T19:00:13+00:00",
+   "last_seen": "2026-12-23T19:00:13+00:00",
+   "summary": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
+   "tags": [
+    "funding"
+   ]
+  },
+  {
+   "id": "f042471023",
+   "title": "Treasury Sets Rules for State-Licensed Stablecoin Issuers",
+   "date": "2026-12-23T18:50:03+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Treasury Sets Rules for State-Licensed Stablecoin Issuers",
+     "url": "https://thedefiant.io/converge/regulation/treasury-sets-rules-for-state-licensed-stablecoin-issuers",
+     "date": "2026-12-23T18:50:03+00:00",
+     "summary": "Treasury says temporary relief from the new issuer-approval requirement starts Jan. 18 and lasts up to 12 months for certain state-approved firms."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T18:50:03+00:00",
+   "last_seen": "2026-12-23T18:50:03+00:00",
+   "summary": "Treasury says temporary relief from the new issuer-approval requirement starts Jan. 18 and lasts up to 12 months for certain state-approved firms.",
+   "tags": [
+    "macro",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "c9a9999431",
+   "title": "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits",
+   "date": "2026-12-23T18:08:28+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits",
+     "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-23T18:08:28+00:00",
+     "summary": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors\u2019 profits."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T18:08:28+00:00",
+   "last_seen": "2026-12-23T18:08:28+00:00",
+   "summary": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors\u2019 profits.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "e5a9f13eb0",
+   "title": "Bitcoin\u2019s weekly put premium eased while January protection stayed expensive",
+   "date": "2026-12-23T18:00:06+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Bitcoin\u2019s weekly put premium eased while January protection stayed expensive",
+     "url": "https://cryptoslate.com/bitcoins-weekly-put-premium-eased-while-january-protection-stayed-expensive/",
+     "date": "2026-12-23T18:00:06+00:00",
+     "summary": "The premium for protecting against a fall in Bitcoin over Christmas week eased much faster than the premium for protection into January. In its Dec. 21 brief, Laevitas put Bitcoin&#039;s seven-day 25-delta options skew at -4.35 volatility points, up from -11.94 a week earlier..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T18:00:06+00:00",
+   "last_seen": "2026-12-23T18:00:06+00:00",
+   "summary": "The premium for protecting against a fall in Bitcoin over Christmas week eased much faster than the premium for protection into January. In its Dec. 21 brief, Laevitas put Bitcoin&#039;s seven-day 25-delta options skew at -4.35 volatility points, up from -11.94 a week earlier...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "adc5ef2c94",
+   "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+   "date": "2026-12-23T17:40:18+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+     "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-23T17:40:18+00:00",
+     "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T17:40:18+00:00",
+   "last_seen": "2026-12-23T17:40:18+00:00",
+   "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
+   "tags": [
+    "bitcoin",
+    "etfs",
+    "macro"
+   ]
+  },
+  {
+   "id": "5150c465cd",
+   "title": "Brickken Says BKN Sale Breached Token-Holding Terms",
+   "date": "2026-12-23T17:39:53+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Brickken Says BKN Sale Breached Token-Holding Terms",
+     "url": "https://thedefiant.io/news/cefi/brickken-says-bkn-sale-breached-token-holding-terms",
+     "date": "2026-12-23T17:39:53+00:00",
+     "summary": "Ethereum records show 2.31 million BKN moved from a wallet labeled as BitMart\u2019s. The receiving wallet then swapped the tokens for about 71,000 USDT."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T17:39:53+00:00",
+   "last_seen": "2026-12-23T17:39:53+00:00",
+   "summary": "Ethereum records show 2.31 million BKN moved from a wallet labeled as BitMart\u2019s. The receiving wallet then swapped the tokens for about 71,000 USDT.",
+   "tags": [
+    "ethereum",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "737c1a57b2",
+   "title": "Bitcoin\u2019s Attention Vacuum",
+   "date": "2026-12-23T17:27:00+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Bitcoin\u2019s Attention Vacuum",
+     "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+     "date": "2026-12-23T17:27:00+00:00",
+     "summary": "Predicting 2026 Prediction markets saw really impressive growth in 2026, with combined trading volume across Kalshi, Polymarket and Polymarket US surpassing $600 billion through November, up more than 15-fold year-over-year. However, the composition of trading activity has been..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T17:27:00+00:00",
+   "last_seen": "2026-12-23T17:27:00+00:00",
+   "summary": "Predicting 2026 Prediction markets saw really impressive growth in 2026, with combined trading volume across Kalshi, Polymarket and Polymarket US surpassing $600 billion through November, up more than 15-fold year-over-year. However, the composition of trading activity has been...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "17f145f5f9",
+   "title": "Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets",
+   "date": "2026-12-23T17:15:00+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets",
+     "url": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
+     "date": "2026-12-23T17:15:00+00:00",
+     "summary": "Bitcoin Magazine Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets Morgan Stanley global digital asset strategist Felix Stratmann said Bitcoin lags Ethereum and Solana on quantum preparations,..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T17:15:00+00:00",
+   "last_seen": "2026-12-23T17:15:00+00:00",
+   "summary": "Bitcoin Magazine Morgan Stanley Strategist Says Bitcoin Is \u2018Somewhat Behind\u2019 on Quantum Prep, but AI and Quantum Risks Don\u2019t Invalidate Digital Assets Morgan Stanley global digital asset strategist Felix Stratmann said Bitcoin lags Ethereum and Solana on quantum preparations,...",
+   "tags": [
+    "ai",
+    "bitcoin",
+    "ethereum",
+    "solana"
+   ]
+  },
+  {
+   "id": "16ce0c45d1",
+   "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+   "date": "2026-12-23T17:14:51+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+     "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-23T17:14:51+00:00",
+     "summary": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act\u2019s January implementation."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T17:14:51+00:00",
+   "last_seen": "2026-12-23T17:14:51+00:00",
+   "summary": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act\u2019s January implementation.",
+   "tags": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "854e6f3180",
+   "title": "France offers Bitcoin holders lower tax penalties but wants their wallet histories",
+   "date": "2026-12-23T17:00:31+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "France offers Bitcoin holders lower tax penalties but wants their wallet histories",
+     "url": "https://cryptoslate.com/france-offers-bitcoin-holders-lower-tax-penalties-but-wants-their-wallet-histories/",
+     "date": "2026-12-23T17:00:31+00:00",
+     "summary": "From Jan. 1, eligible applicants need exchange records for hosted accounts and sworn histories for coins they held themselves. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T17:00:31+00:00",
+   "last_seen": "2026-12-23T17:00:31+00:00",
+   "summary": "From Jan. 1, eligible applicants need exchange records for hosted accounts and sworn histories for coins they held themselves. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "7da59a8b85",
+   "title": "Bitcoin Price Surrenders Part of Tuesday\u2019s Rally Past $48,000 After Hot November PCE Report",
+   "date": "2026-12-23T16:46:36+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Bitcoin Price Surrenders Part of Tuesday\u2019s Rally Past $48,000 After Hot November PCE Report",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
+     "date": "2026-12-23T16:46:36+00:00",
+     "summary": "Bitcoin Magazine Bitcoin Price Surrenders Part of Tuesday\u2019s Rally Past $48,000 After Hot November PCE Report The bitcoin price fell to a low of $46,073 on Wednesday after November PCE inflation topped forecasts, paring a Tuesday rally that carried it to $49,500. This post..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T16:46:36+00:00",
+   "last_seen": "2026-12-23T16:46:36+00:00",
+   "summary": "Bitcoin Magazine Bitcoin Price Surrenders Part of Tuesday\u2019s Rally Past $48,000 After Hot November PCE Report The bitcoin price fell to a low of $46,073 on Wednesday after November PCE inflation topped forecasts, paring a Tuesday rally that carried it to $49,500. This post...",
+   "tags": [
+    "bitcoin",
+    "macro",
+    "markets"
+   ]
+  },
+  {
+   "id": "8e15b697b7",
+   "title": "House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography \u2018Immediately\u2019",
+   "date": "2026-12-23T16:38:08+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography \u2018Immediately\u2019",
+     "url": "https://bitcoinmagazine.com/news/house-leaders-urge-financial-institutions",
+     "date": "2026-12-23T16:38:08+00:00",
+     "summary": "Bitcoin Magazine House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography \u2018Immediately\u2019 The chairs and ranking members of the House Financial Services and Intelligence committees called the shift to post-quantum cryptography a \u201cno-fail mission\u201d for..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T16:38:08+00:00",
+   "last_seen": "2026-12-23T16:38:08+00:00",
+   "summary": "Bitcoin Magazine House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography \u2018Immediately\u2019 The chairs and ranking members of the House Financial Services and Intelligence committees called the shift to post-quantum cryptography a \u201cno-fail mission\u201d for...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "d535d67eb7",
+   "title": "Aave App Adds US Direct Deposit With Virtual Accounts",
+   "date": "2026-12-23T16:33:39+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Aave App Adds US Direct Deposit With Virtual Accounts",
+     "url": "https://thedefiant.io/news/defi/aave-app-adds-us-direct-deposit-with-virtual-accounts",
+     "date": "2026-12-23T16:33:39+00:00",
+     "summary": "Stripe\u2019s Bridge provides the account and routing numbers for incoming payments. Users can pay bills from the same balance that earns yield."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T16:33:39+00:00",
+   "last_seen": "2026-12-23T16:33:39+00:00",
+   "summary": "Stripe\u2019s Bridge provides the account and routing numbers for incoming payments. Users can pay bills from the same balance that earns yield.",
+   "tags": [
+    "defi"
+   ]
+  },
+  {
+   "id": "1de8734810",
+   "title": "China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs",
+   "date": "2026-12-23T16:00:00+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs",
+     "url": "https://bitcoinmagazine.com/news/china-proposes-wider-crypto-mining",
+     "date": "2026-12-23T16:00:00+00:00",
+     "summary": "Bitcoin Magazine China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs China\u2019s top planning agency released a draft Tuesday that would count the import, production, sale, storage and repair of mining machines as mining, with comments due..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T16:00:00+00:00",
+   "last_seen": "2026-12-23T16:00:00+00:00",
+   "summary": "Bitcoin Magazine China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs China\u2019s top planning agency released a draft Tuesday that would count the import, production, sale, storage and repair of mining machines as mining, with comments due...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "ce177afd5c",
+   "title": "Anthropic Shares Jump 9.6%, Erasing Tuesday\u2019s Loss",
+   "date": "2026-12-23T15:56:10+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Anthropic Shares Jump 9.6%, Erasing Tuesday\u2019s Loss",
+     "url": "https://thedefiant.io/frontier/markets/anthropic-shares-jump-9-6-erasing-tuesday-s-loss",
+     "date": "2026-12-23T15:56:10+00:00",
+     "summary": "The Claude developer had recovered about 77% of its two-session slide by 10:45 a.m. ET, when the Nasdaq-100 was up 0.43%."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T15:56:10+00:00",
+   "last_seen": "2026-12-23T15:56:10+00:00",
+   "summary": "The Claude developer had recovered about 77% of its two-session slide by 10:45 a.m. ET, when the Nasdaq-100 was up 0.43%.",
+   "tags": []
+  },
+  {
+   "id": "5b04a8dc82",
+   "title": "Ten wallets held 97.2% of Solana\u2019s tokenized Treasuries as the market nearly tripled",
+   "date": "2026-12-23T15:50:25+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Ten wallets held 97.2% of Solana\u2019s tokenized Treasuries as the market nearly tripled",
+     "url": "https://cryptoslate.com/ten-wallets-held-97-2-of-solanas-tokenized-treasuries-as-the-market-nearly-tripled/",
+     "date": "2026-12-23T15:50:25+00:00",
+     "summary": "Birdeye found that the ten largest wallets held 97.2% of the market on Dec. 22, while JPMorgan\u2019s JLTXX gained share on Solana as its two-chain supply fell. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T15:50:25+00:00",
+   "last_seen": "2026-12-23T15:50:25+00:00",
+   "summary": "Birdeye found that the ten largest wallets held 97.2% of the market on Dec. 22, while JPMorgan\u2019s JLTXX gained share on Solana as its two-chain supply fell. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in...",
+   "tags": [
+    "solana"
+   ]
+  },
   {
    "id": "7dec766a23",
    "title": "Zelenskyy Signs Ukraine Crypto Legalization Law, With Changes Agreed With the IMF Due by March 2027",
@@ -1640,12 +2197,19 @@
      "url": "https://bitcoinmagazine.com/videos/lyn-alden-nic-carter-debate-the-future-of-satoshis-coins-bitcoins-post-quantum-roadmap",
      "date": "2026-12-22T21:11:02+00:00",
      "summary": "&#9654; Bitcoin Magazine Lyn Alden & Nic Carter Debate the Future of Satoshi\u2019s Coins, Bitcoin\u2019s Post-Quantum Roadmap Lyn Alden, founder of Lyn Alden Investment Strategy, and Nic Carter, founding partner of Castle Island Ventures, discuss what Bitcoin should do with Satoshi's..."
+    },
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Lyn Alden and Nic Carter Discuss Freezing Satoshi\u2019s Bitcoin Amid Quantum Threat",
+     "url": "https://bitcoinmagazine.com/news/lyn-alden-and-nic-carter-discuss-bitcoin",
+     "date": "2026-12-23T15:59:00+00:00",
+     "summary": "Bitcoin Magazine Lyn Alden and Nic Carter Discuss Freezing Satoshi\u2019s Bitcoin Amid Quantum Threat Nic Carter said Tuesday he moderated his freeze-fork view after broad community opposition, and he and Lyn Alden expect a well-vetted post-quantum proposal in the first half of 2027...."
     }
    ],
-   "score": 10,
+   "score": 11,
    "first_seen": "2026-12-22T21:11:02+00:00",
-   "last_seen": "2026-12-22T21:11:02+00:00",
-   "summary": "&#9654; Bitcoin Magazine Lyn Alden & Nic Carter Debate the Future of Satoshi\u2019s Coins, Bitcoin\u2019s Post-Quantum Roadmap Lyn Alden, founder of Lyn Alden Investment Strategy, and Nic Carter, founding partner of Castle Island Ventures, discuss what Bitcoin should do with Satoshi's...",
+   "last_seen": "2026-12-23T15:59:00+00:00",
+   "summary": "Bitcoin Magazine Lyn Alden and Nic Carter Discuss Freezing Satoshi\u2019s Bitcoin Amid Quantum Threat Nic Carter said Tuesday he moderated his freeze-fork view after broad community opposition, and he and Lyn Alden expect a well-vetted post-quantum proposal in the first half of 2027....",
    "tags": [
     "bitcoin"
    ]

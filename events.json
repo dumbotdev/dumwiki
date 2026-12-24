@@ -1,6 +1,577 @@
 {
- "updated": "2026-12-24T10:39:25.402438+00:00",
+ "updated": "2026-12-24T17:49:19.862296+00:00",
  "events": [
+  {
+   "id": "0a062703c6",
+   "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+   "date": "2026-12-24T17:31:54+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+     "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-24T17:31:54+00:00",
+     "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T17:31:54+00:00",
+   "last_seen": "2026-12-24T17:31:54+00:00",
+   "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
+   "tags": [
+    "security"
+   ]
+  },
+  {
+   "id": "c3e9c66500",
+   "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+   "date": "2026-12-24T17:01:02+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+     "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+     "date": "2026-12-24T17:01:02+00:00",
+     "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T17:01:02+00:00",
+   "last_seen": "2026-12-24T17:01:02+00:00",
+   "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
+   "tags": [
+    "etfs",
+    "solana"
+   ]
+  },
+  {
+   "id": "6c81eb6ad6",
+   "title": "One Token Is a Third of Tokenized Commodities",
+   "date": "2026-12-24T17:00:00+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "One Token Is a Third of Tokenized Commodities",
+     "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+     "date": "2026-12-24T17:00:00+00:00",
+     "summary": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec. 15. It lets WisdomTree offer tokenized and traditional shares inside a..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T17:00:00+00:00",
+   "last_seen": "2026-12-24T17:00:00+00:00",
+   "summary": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec. 15. It lets WisdomTree offer tokenized and traditional shares inside a...",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "13fcf5c144",
+   "title": "Microsoft Warns of Unpatched Windows File-Sharing Flaw",
+   "date": "2026-12-24T16:54:37+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Microsoft Warns of Unpatched Windows File-Sharing Flaw",
+     "url": "https://thedefiant.io/frontier/technology/microsoft-warns-of-unpatched-windows-file-sharing-flaw",
+     "date": "2026-12-24T16:54:37+00:00",
+     "summary": "Microsoft recommends workarounds for affected Windows 11 and Windows Server systems while it develops a security update."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T16:54:37+00:00",
+   "last_seen": "2026-12-24T16:54:37+00:00",
+   "summary": "Microsoft recommends workarounds for affected Windows 11 and Windows Server systems while it develops a security update.",
+   "tags": []
+  },
+  {
+   "id": "5ff4921268",
+   "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+   "date": "2026-12-24T16:26:00+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+     "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-24T16:26:00+00:00",
+     "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T16:26:00+00:00",
+   "last_seen": "2026-12-24T16:26:00+00:00",
+   "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+   "tags": [
+    "bitcoin",
+    "etfs",
+    "markets"
+   ]
+  },
+  {
+   "id": "8e7f7d66fb",
+   "title": "Kamino Says $19M Called Back From Commodity Loans",
+   "date": "2026-12-24T16:22:40+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Kamino Says $19M Called Back From Commodity Loans",
+     "url": "https://thedefiant.io/news/defi/kamino-says-19m-called-back-from-commodity-loans",
+     "date": "2026-12-24T16:22:40+00:00",
+     "summary": "Kamino expects repayment by mid-to-late February. The vault processes queued withdrawals in order as funds become available."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T16:22:40+00:00",
+   "last_seen": "2026-12-24T16:22:40+00:00",
+   "summary": "Kamino expects repayment by mid-to-late February. The vault processes queued withdrawals in order as funds become available.",
+   "tags": []
+  },
+  {
+   "id": "d140775a82",
+   "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+   "date": "2026-12-24T16:01:02+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+     "url": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+     "date": "2026-12-24T16:01:02+00:00",
+     "summary": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T16:01:02+00:00",
+   "last_seen": "2026-12-24T16:01:02+00:00",
+   "summary": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
+   "tags": [
+    "ai",
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "6b5bb1d69c",
+   "title": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31",
+   "date": "2026-12-24T16:00:43+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31",
+     "url": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
+     "date": "2026-12-24T16:00:43+00:00",
+     "summary": "A missing declaration could delay a sale or withdrawal, but some longtime customers may already have supplied everything their exchange needs. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T16:00:43+00:00",
+   "last_seen": "2026-12-24T16:00:43+00:00",
+   "summary": "A missing declaration could delay a sale or withdrawal, but some longtime customers may already have supplied everything their exchange needs. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "d90e1822e1",
+   "title": "Onyx Halts Bridge After Exploit Involving Over 6B XCN",
+   "date": "2026-12-24T15:50:09+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Onyx Halts Bridge After Exploit Involving Over 6B XCN",
+     "url": "https://thedefiant.io/news/hacks/onyx-halts-bridge-after-exploit-involving-over-6b-xcn",
+     "date": "2026-12-24T15:50:09+00:00",
+     "summary": "Onyx says it kept about 99.85% of the affected XCN from leaving and will reimburse confirmed losses tied to the assets that reached Ethereum."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T15:50:09+00:00",
+   "last_seen": "2026-12-24T15:50:09+00:00",
+   "summary": "Onyx says it kept about 99.85% of the affected XCN from leaving and will reimburse confirmed losses tied to the assets that reached Ethereum.",
+   "tags": [
+    "ethereum",
+    "security"
+   ]
+  },
+  {
+   "id": "aadd9a7629",
+   "title": "Anthropic Shares Hit Record $160.86 in Christmas Eve Trading",
+   "date": "2026-12-24T15:48:21+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Anthropic Shares Hit Record $160.86 in Christmas Eve Trading",
+     "url": "https://thedefiant.io/frontier/markets/anthropic-shares-hit-record-160-86-in-christmas-eve-trading",
+     "date": "2026-12-24T15:48:21+00:00",
+     "summary": "The Claude developer cleared its Dec. 18 intraday high by $4.87, extending Wednesday\u2019s rebound and outpacing the Nasdaq-100."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T15:48:21+00:00",
+   "last_seen": "2026-12-24T15:48:21+00:00",
+   "summary": "The Claude developer cleared its Dec. 18 intraday high by $4.87, extending Wednesday\u2019s rebound and outpacing the Nasdaq-100.",
+   "tags": []
+  },
+  {
+   "id": "8cbedb9f62",
+   "title": "OpenAI Plans EIM-1 Return Under Tighter Restrictions",
+   "date": "2026-12-24T14:51:28+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "OpenAI Plans EIM-1 Return Under Tighter Restrictions",
+     "url": "https://thedefiant.io/frontier/ai/openai-plans-eim-1-return-under-tighter-restrictions",
+     "date": "2026-12-24T14:51:28+00:00",
+     "summary": "The company says an employee deliberately removed safeguards and gave the chip-optimization agents limited internet access without approval."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T14:51:28+00:00",
+   "last_seen": "2026-12-24T14:51:28+00:00",
+   "summary": "The company says an employee deliberately removed safeguards and gave the chip-optimization agents limited internet access without approval.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "917a4941aa",
+   "title": "Bitcoin miners could earn nearly 6% more BTC on the same power bill",
+   "date": "2026-12-24T14:40:34+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Bitcoin miners could earn nearly 6% more BTC on the same power bill",
+     "url": "https://cryptoslate.com/bitcoin-miners-could-earn-nearly-6-more-btc-on-the-same-power-bill/",
+     "date": "2026-12-24T14:40:34+00:00",
+     "summary": "A second difficulty cut around Dec. 26 would give miners a better chance of winning the fixed 3.125 BTC subsidy. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T14:40:34+00:00",
+   "last_seen": "2026-12-24T14:40:34+00:00",
+   "summary": "A second difficulty cut around Dec. 26 would give miners a better chance of winning the fixed 3.125 BTC subsidy. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin",
+    "regulation"
+   ]
+  },
+  {
+   "id": "f00bcc7af7",
+   "title": "Gunzilla Games Pauses GUNZ Chain, Citing Cyberattack",
+   "date": "2026-12-24T14:14:14+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Gunzilla Games Pauses GUNZ Chain, Citing Cyberattack",
+     "url": "https://thedefiant.io/news/security/gunzilla-games-pauses-gunz-chain-citing-cyberattack",
+     "date": "2026-12-24T14:14:14+00:00",
+     "summary": "The studio also suspended Off The Grid and the GUNZ testnet. It said service would return in phases after security checks."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T14:14:14+00:00",
+   "last_seen": "2026-12-24T14:14:14+00:00",
+   "summary": "The studio also suspended Off The Grid and the GUNZ testnet. It said service would return in phases after security checks.",
+   "tags": []
+  },
+  {
+   "id": "066094eea6",
+   "title": "DTCC Says Over 100 Securities Are Eligible for Tokenization",
+   "date": "2026-12-24T14:10:37+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "DTCC Says Over 100 Securities Are Eligible for Tokenization",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/dtcc-says-over-100-securities-are-eligible-for-tokenization",
+     "date": "2026-12-24T14:10:37+00:00",
+     "summary": "The roster has grown from 34 at launch. Participating firms can convert eligible positions they hold at DTC into tokens that move only between registered wallets."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T14:10:37+00:00",
+   "last_seen": "2026-12-24T14:10:37+00:00",
+   "summary": "The roster has grown from 34 at launch. Participating firms can convert eligible positions they hold at DTC into tokens that move only between registered wallets.",
+   "tags": []
+  },
+  {
+   "id": "c127e0a92b",
+   "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+   "date": "2026-12-24T14:01:03+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+     "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+     "date": "2026-12-24T14:01:03+00:00",
+     "summary": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T14:01:03+00:00",
+   "last_seen": "2026-12-24T14:01:03+00:00",
+   "summary": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.",
+   "tags": [
+    "solana"
+   ]
+  },
+  {
+   "id": "de33b54af1",
+   "title": "Asia\u2019s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+   "date": "2026-12-24T14:01:02+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Asia\u2019s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+     "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+     "date": "2026-12-24T14:01:02+00:00",
+     "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T14:01:02+00:00",
+   "last_seen": "2026-12-24T14:01:02+00:00",
+   "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "7fda7d6319",
+   "title": "Entities blacklisted in 2026 received near $26 billion in crypto after sanctions took effect",
+   "date": "2026-12-24T13:40:16+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Entities blacklisted in 2026 received near $26 billion in crypto after sanctions took effect",
+     "url": "https://cryptoslate.com/entities-blacklisted-in-2026-received-an-estimated-26-5-billion-in-crypto-after-sanctions-took-effect/",
+     "date": "2026-12-24T13:40:16+00:00",
+     "summary": "CryptoSlate\u2019s estimate uses TRM Labs data through Dec. 15 and excludes the ruble-backed stablecoin A7A5. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T13:40:16+00:00",
+   "last_seen": "2026-12-24T13:40:16+00:00",
+   "summary": "CryptoSlate\u2019s estimate uses TRM Labs data through Dec. 15 and excludes the ruble-backed stablecoin A7A5. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "f959f41133",
+   "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+   "date": "2026-12-24T13:17:43+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+     "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+     "date": "2026-12-24T13:17:43+00:00",
+     "summary": "Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T13:17:43+00:00",
+   "last_seen": "2026-12-24T13:17:43+00:00",
+   "summary": "Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet.",
+   "tags": [
+    "bitcoin",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "1e3b1f839c",
+   "title": "Scroll DAO Approves Pivot to Private AI Network",
+   "date": "2026-12-24T13:11:15+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Scroll DAO Approves Pivot to Private AI Network",
+     "url": "https://thedefiant.io/news/blockchains/scroll-dao-approves-pivot-to-private-ai-network",
+     "date": "2026-12-24T13:11:15+00:00",
+     "summary": "Scroll plans to upgrade on Jan. 6, 2027. Its approved proposal asks DeFi users to close positions and move assets to Ethereum before Jan. 1."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T13:11:15+00:00",
+   "last_seen": "2026-12-24T13:11:15+00:00",
+   "summary": "Scroll plans to upgrade on Jan. 6, 2027. Its approved proposal asks DeFi users to close positions and move assets to Ethereum before Jan. 1.",
+   "tags": [
+    "ai",
+    "defi",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "fe921da4b6",
+   "title": "Figure wants robots to learn around the clock but humans may remain the limiting factor",
+   "date": "2026-12-24T12:40:44+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Figure wants robots to learn around the clock but humans may remain the limiting factor",
+     "url": "https://cryptoslate.com/figure-wants-robots-to-learn-around-the-clock-but-humans-may-remain-the-limiting-factor/",
+     "date": "2026-12-24T12:40:44+00:00",
+     "summary": "A separate 700-attempt cube trial shows how a workspace can reset itself after success and when a person still has to step in. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T12:40:44+00:00",
+   "last_seen": "2026-12-24T12:40:44+00:00",
+   "summary": "A separate 700-attempt cube trial shows how a workspace can reset itself after success and when a person still has to step in. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "legal"
+   ]
+  },
+  {
+   "id": "a08d552650",
+   "title": "Russia\u2019s largest bank Sberbank rolls out crypto trading",
+   "date": "2026-12-24T12:24:16+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Russia\u2019s largest bank Sberbank rolls out crypto trading",
+     "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-24T12:24:16+00:00",
+     "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T12:24:16+00:00",
+   "last_seen": "2026-12-24T12:24:16+00:00",
+   "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
+   "tags": [
+    "bitcoin",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "222e5ceeda",
+   "title": "Dutch Court Bans Sales of Certain Meta AI Glasses",
+   "date": "2026-12-24T12:10:34+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Dutch Court Bans Sales of Certain Meta AI Glasses",
+     "url": "https://thedefiant.io/frontier/ai/dutch-court-bans-sales-of-certain-meta-ai-glasses",
+     "date": "2026-12-24T12:10:34+00:00",
+     "summary": "The interim order covers some models made with Ray-Ban and Oakley. The judge found that the glasses could record bystanders without adequately warning them."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T12:10:34+00:00",
+   "last_seen": "2026-12-24T12:10:34+00:00",
+   "summary": "The interim order covers some models made with Ray-Ban and Oakley. The judge found that the glasses could record bystanders without adequately warning them.",
+   "tags": [
+    "ai",
+    "legal"
+   ]
+  },
+  {
+   "id": "2b052e3c96",
+   "title": "21Shares and ProShares to Close Eight US Crypto ETFs",
+   "date": "2026-12-24T11:47:04+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "21Shares and ProShares to Close Eight US Crypto ETFs",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/21shares-and-proshares-to-close-eight-us-crypto-etfs",
+     "date": "2026-12-24T11:47:04+00:00",
+     "summary": "Trading in the affected crypto funds is expected to end Jan. 4 or Jan. 5, depending on the issuer. Investors who hold through liquidation will receive cash."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T11:47:04+00:00",
+   "last_seen": "2026-12-24T11:47:04+00:00",
+   "summary": "Trading in the affected crypto funds is expected to end Jan. 4 or Jan. 5, depending on the issuer. Investors who hold through liquidation will receive cash.",
+   "tags": [
+    "etfs",
+    "markets"
+   ]
+  },
+  {
+   "id": "921cecb1c1",
+   "title": "Bank of Japan Weighs Two Paths to Blockchain Settlement",
+   "date": "2026-12-24T11:34:53+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Bank of Japan Weighs Two Paths to Blockchain Settlement",
+     "url": "https://thedefiant.io/converge/infrastructure/bank-of-japan-weighs-two-paths-to-blockchain-settlement",
+     "date": "2026-12-24T11:34:53+00:00",
+     "summary": "The central bank used simulated money to test payments tied to cross-border stock transfers and domestic asset transfers."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T11:34:53+00:00",
+   "last_seen": "2026-12-24T11:34:53+00:00",
+   "summary": "The central bank used simulated money to test payments tied to cross-border stock transfers and domestic asset transfers.",
+   "tags": [
+    "legal"
+   ]
+  },
+  {
+   "id": "bb71c726a4",
+   "title": "Bitcoin enters Christmas caught between a $51,600 recovery target and renewed sub-$40,000 fears",
+   "date": "2026-12-24T11:20:56+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Bitcoin enters Christmas caught between a $51,600 recovery target and renewed sub-$40,000 fears",
+     "url": "https://cryptoslate.com/bitcoin-enters-christmas-caught-between-a-51600-recovery-target-and-renewed-sub-40000-fears/",
+     "date": "2026-12-24T11:20:56+00:00",
+     "summary": "Bitcoin jumped from about $45,500 to $49,500 in two hours on Dec. 22 as Anthropic&#039;s cryptography notes spread among traders. More than half of the gain was gone by Dec. 23, when Bitcoin traded near $47,000. Estimates of the bearish bets that exchanges liquidated run from at..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T11:20:56+00:00",
+   "last_seen": "2026-12-24T11:20:56+00:00",
+   "summary": "Bitcoin jumped from about $45,500 to $49,500 in two hours on Dec. 22 as Anthropic&#039;s cryptography notes spread among traders. More than half of the gain was gone by Dec. 23, when Bitcoin traded near $47,000. Estimates of the bearish bets that exchanges liquidated run from at...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "cf0a929f95",
+   "title": "US Treasury finalizes rules for state oversight of stablecoins",
+   "date": "2026-12-24T10:56:22+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "US Treasury finalizes rules for state oversight of stablecoins",
+     "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-24T10:56:22+00:00",
+     "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T10:56:22+00:00",
+   "last_seen": "2026-12-24T10:56:22+00:00",
+   "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
+   "tags": [
+    "macro",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "cff08a25ab",
+   "title": "Butter Network Exploit Reaches Tron, Blockaid Says",
+   "date": "2026-12-24T10:49:23+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Butter Network Exploit Reaches Tron, Blockaid Says",
+     "url": "https://thedefiant.io/news/hacks/blockaid-reports-2-8-million-butter-network-exploit",
+     "date": "2026-12-24T10:49:23+00:00",
+     "summary": "The security firm reported about $372,000 in losses on Tron, where users should revoke approvals for Butter\u2019s separate router deployment."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T10:49:23+00:00",
+   "last_seen": "2026-12-24T10:49:23+00:00",
+   "summary": "The security firm reported about $372,000 in losses on Tron, where users should revoke approvals for Butter\u2019s separate router deployment.",
+   "tags": [
+    "security"
+   ]
+  },
   {
    "id": "5bb7c14361",
    "title": "Ripple brings forward XRP\u2019s quantum security plans by a year",
@@ -459,12 +1030,19 @@
      "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "date": "2026-12-24T01:28:26+00:00",
      "summary": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down."
+    },
+    {
+     "source": "CryptoSlate",
+     "title": "Evernode plans to shut down after hack and warns against buying EVR",
+     "url": "https://cryptoslate.com/evernode-plans-to-shut-down-after-hack-and-warns-against-buying-evr/",
+     "date": "2026-12-24T17:00:00+00:00",
+     "summary": "Evernode says changing its contracts takes more than five days, and fewer voters could help an attacker divert remaining EVR. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
     }
    ],
-   "score": 10,
+   "score": 20,
    "first_seen": "2026-12-24T01:28:26+00:00",
-   "last_seen": "2026-12-24T01:28:26+00:00",
-   "summary": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
+   "last_seen": "2026-12-24T17:00:00+00:00",
+   "summary": "Evernode says changing its contracts takes more than five days, and fewer voters could help an attacker divert remaining EVR. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
    "tags": [
     "security"
    ]

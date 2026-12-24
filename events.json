@@ -1,6 +1,343 @@
 {
- "updated": "2026-12-23T21:23:17.352166+00:00",
+ "updated": "2026-12-24T02:44:07.018552+00:00",
  "events": [
+  {
+   "id": "7536578ab0",
+   "title": "Evernode Plans Shutdown and Relaunch After Hack",
+   "date": "2026-12-24T01:46:00+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Evernode Plans Shutdown and Relaunch After Hack",
+     "url": "https://thedefiant.io/news/hacks/evernode-plans-shutdown-and-relaunch-after-hack",
+     "date": "2026-12-24T01:46:00+00:00",
+     "summary": "The hosting network warned against buying EVR and said it would base a replacement token on balances from before the attack."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T01:46:00+00:00",
+   "last_seen": "2026-12-24T01:46:00+00:00",
+   "summary": "The hosting network warned against buying EVR and said it would base a replacement token on balances from before the attack.",
+   "tags": [
+    "security"
+   ]
+  },
+  {
+   "id": "b399d45cee",
+   "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+   "date": "2026-12-24T01:28:26+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+     "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-24T01:28:26+00:00",
+     "summary": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T01:28:26+00:00",
+   "last_seen": "2026-12-24T01:28:26+00:00",
+   "summary": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
+   "tags": [
+    "security"
+   ]
+  },
+  {
+   "id": "46b3c06c40",
+   "title": "Drift Hack Suit Tests Circle\u2019s Duty to Freeze USDC",
+   "date": "2026-12-24T01:14:35+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Drift Hack Suit Tests Circle\u2019s Duty to Freeze USDC",
+     "url": "https://thedefiant.io/news/regulation/drift-hack-suit-tests-circle-s-duty-to-freeze-usdc",
+     "date": "2026-12-24T01:14:35+00:00",
+     "summary": "A federal judge kept both claims alive and asked Massachusetts\u2019 highest court when a crypto firm may owe a duty of care to people who aren\u2019t its customers."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T01:14:35+00:00",
+   "last_seen": "2026-12-24T01:14:35+00:00",
+   "summary": "A federal judge kept both claims alive and asked Massachusetts\u2019 highest court when a crypto firm may owe a duty of care to people who aren\u2019t its customers.",
+   "tags": [
+    "legal",
+    "security",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "ed5068fab8",
+   "title": "Drift hack lawsuit tests whether Circle had a legal duty to freeze stolen funds",
+   "date": "2026-12-24T01:00:50+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Drift hack lawsuit tests whether Circle had a legal duty to freeze stolen funds",
+     "url": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/",
+     "date": "2026-12-24T01:00:50+00:00",
+     "summary": "A federal judge kept Drift users\u2019 suit alive and asked Massachusetts\u2019 highest court when crypto firms may owe a duty to third parties. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T01:00:50+00:00",
+   "last_seen": "2026-12-24T01:00:50+00:00",
+   "summary": "A federal judge kept Drift users\u2019 suit alive and asked Massachusetts\u2019 highest court when crypto firms may owe a duty to third parties. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "legal",
+    "security",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "73fe70946b",
+   "title": "OpenAI Adds a Sound Model to ChatGPT and Codex",
+   "date": "2026-12-24T00:25:54+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "OpenAI Adds a Sound Model to ChatGPT and Codex",
+     "url": "https://thedefiant.io/frontier/ai/openai-adds-a-sound-model-to-chatgpt-and-codex",
+     "date": "2026-12-24T00:25:54+00:00",
+     "summary": "Paid users can generate layered audio from text. OpenAI says it screens both the request and the finished clip for policy violations."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T00:25:54+00:00",
+   "last_seen": "2026-12-24T00:25:54+00:00",
+   "summary": "Paid users can generate layered audio from text. OpenAI says it screens both the request and the finished clip for policy violations.",
+   "tags": []
+  },
+  {
+   "id": "e2a9ec74d4",
+   "title": "5 unsettling ways AI could change privacy forever",
+   "date": "2026-12-24T00:20:48+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "5 unsettling ways AI could change privacy forever",
+     "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-24T00:20:48+00:00",
+     "summary": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-24T00:20:48+00:00",
+   "last_seen": "2026-12-24T00:20:48+00:00",
+   "summary": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "29acb1fd88",
+   "title": "Zcash Opens Polls on Proposed Sapling Freeze for Jan. 12",
+   "date": "2026-12-23T23:51:45+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Zcash Opens Polls on Proposed Sapling Freeze for Jan. 12",
+     "url": "https://thedefiant.io/news/blockchains/zcash-opens-polls-on-proposed-sapling-freeze-for-jan-12",
+     "date": "2026-12-23T23:51:45+00:00",
+     "summary": "The polls are nonbinding, and miners would have to enforce the pause. Sapling still holds about 245,240 ZEC, and some older wallet keys may not qualify for the planned recovery."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T23:51:45+00:00",
+   "last_seen": "2026-12-23T23:51:45+00:00",
+   "summary": "The polls are nonbinding, and miners would have to enforce the pause. Sapling still holds about 245,240 ZEC, and some older wallet keys may not qualify for the planned recovery.",
+   "tags": []
+  },
+  {
+   "id": "eb9cdc24e1",
+   "title": "Tesla Delivers Its First Cybercab to a Private Buyer",
+   "date": "2026-12-23T23:49:29+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Tesla Delivers Its First Cybercab to a Private Buyer",
+     "url": "https://thedefiant.io/frontier/technology/tesla-delivers-its-first-cybercab-to-a-private-buyer",
+     "date": "2026-12-23T23:49:29+00:00",
+     "summary": "Tesla says the car drove itself to the Austin buyer. Owners need an active subscription to use it, and federal regulators are still reviewing how Tesla certified the vehicle."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T23:49:29+00:00",
+   "last_seen": "2026-12-23T23:49:29+00:00",
+   "summary": "Tesla says the car drove itself to the Austin buyer. Owners need an active subscription to use it, and federal regulators are still reviewing how Tesla certified the vehicle.",
+   "tags": []
+  },
+  {
+   "id": "305385fdc4",
+   "title": "US sues California to keep Kalshi\u2019s sports prediction markets open",
+   "date": "2026-12-23T23:40:19+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "US sues California to keep Kalshi\u2019s sports prediction markets open",
+     "url": "https://cryptoslate.com/us-sues-california-to-keep-kalshis-sports-prediction-markets-open/",
+     "date": "2026-12-23T23:40:19+00:00",
+     "summary": "The CFTC wants to block state enforcement against regulated exchanges and their partners as California seeks a statewide sports-trading halt. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T23:40:19+00:00",
+   "last_seen": "2026-12-23T23:40:19+00:00",
+   "summary": "The CFTC wants to block state enforcement against regulated exchanges and their partners as California seeks a statewide sports-trading halt. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "4fc08961f8",
+   "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
+   "date": "2026-12-23T23:31:02+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
+     "url": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
+     "date": "2026-12-23T23:31:02+00:00",
+     "summary": "From post-quantum security and crypto regulation to prediction markets, institutional adoption and Bitcoin's future, here are 10 standout interviews from the past year."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T23:31:02+00:00",
+   "last_seen": "2026-12-23T23:31:02+00:00",
+   "summary": "From post-quantum security and crypto regulation to prediction markets, institutional adoption and Bitcoin's future, here are 10 standout interviews from the past year.",
+   "tags": [
+    "bitcoin",
+    "regulation"
+   ]
+  },
+  {
+   "id": "d9a9e02e4d",
+   "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
+   "date": "2026-12-23T23:15:20+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
+     "url": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
+     "date": "2026-12-23T23:15:20+00:00",
+     "summary": "&#9654; Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like Strategy, Strive and Metaplanet. This post Allen Helm:..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T23:15:20+00:00",
+   "last_seen": "2026-12-23T23:15:20+00:00",
+   "summary": "&#9654; Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like Strategy, Strive and Metaplanet. This post Allen Helm:...",
+   "tags": [
+    "bitcoin",
+    "macro"
+   ]
+  },
+  {
+   "id": "7cab8bbffe",
+   "title": "Missouri Declares Cyber Emergency to Protect State Systems",
+   "date": "2026-12-23T23:01:28+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Missouri Declares Cyber Emergency to Protect State Systems",
+     "url": "https://thedefiant.io/frontier/ai/missouri-declares-cyber-emergency-to-protect-state-systems",
+     "date": "2026-12-23T23:01:28+00:00",
+     "summary": "Missouri says it blocked an attempt to access its unemployment portal. Kansas and Maryland issued separate emergency orders after disruptions to their benefits systems."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T23:01:28+00:00",
+   "last_seen": "2026-12-23T23:01:28+00:00",
+   "summary": "Missouri says it blocked an attempt to access its unemployment portal. Kansas and Maryland issued separate emergency orders after disruptions to their benefits systems.",
+   "tags": []
+  },
+  {
+   "id": "0c56bbaec1",
+   "title": "US power grid faces a 16,300 MW capacity shortfall as data center demand grows",
+   "date": "2026-12-23T22:30:03+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "US power grid faces a 16,300 MW capacity shortfall as data center demand grows",
+     "url": "https://cryptoslate.com/us-power-grid-faces-a-16300-mw-capacity-shortfall-as-data-center-demand-grows/",
+     "date": "2026-12-23T22:30:03+00:00",
+     "summary": "Fewer commitments outweighed a higher clearing price as data-center demand pushed up PJM\u2019s reliability requirement for 2029\u201330. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T22:30:03+00:00",
+   "last_seen": "2026-12-23T22:30:03+00:00",
+   "summary": "Fewer commitments outweighed a higher clearing price as data-center demand pushed up PJM\u2019s reliability requirement for 2029\u201330. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "id": "b73d6601dc",
+   "title": "Sui Group Gets Nasdaq Warning Over $1 Minimum Bid",
+   "date": "2026-12-23T22:29:01+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Sui Group Gets Nasdaq Warning Over $1 Minimum Bid",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/sui-group-gets-nasdaq-warning-over-1-minimum-bid",
+     "date": "2026-12-23T22:29:01+00:00",
+     "summary": "The SUI treasury company says its shares remain listed and it has until June 21, 2027, to regain compliance. A separate move to Delaware converted shares one for one."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T22:29:01+00:00",
+   "last_seen": "2026-12-23T22:29:01+00:00",
+   "summary": "The SUI treasury company says its shares remain listed and it has until June 21, 2027, to regain compliance. A separate move to Delaware converted shares one for one.",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "fab8cdaadb",
+   "title": "Tether\u2019s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
+   "date": "2026-12-23T22:15:30+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Tether\u2019s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
+     "url": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
+     "date": "2026-12-23T22:15:30+00:00",
+     "summary": "&#9654; Bitcoin Magazine Tether\u2019s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO UTEXO co-founder Viktor Ihnatiuk joins BMTV on the day of the first mainnet issuance of Tether's USDT on the Bitcoin network. This post Tether\u2019s USDT Launches on the Bitcoin Network |..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T22:15:30+00:00",
+   "last_seen": "2026-12-23T22:15:30+00:00",
+   "summary": "&#9654; Bitcoin Magazine Tether\u2019s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO UTEXO co-founder Viktor Ihnatiuk joins BMTV on the day of the first mainnet issuance of Tether's USDT on the Bitcoin network. This post Tether\u2019s USDT Launches on the Bitcoin Network |...",
+   "tags": [
+    "bitcoin",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "4952713fa0",
+   "title": "T. Rowe Price\u2019s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
+   "date": "2026-12-23T21:25:11+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "T. Rowe Price\u2019s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
+     "url": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
+     "date": "2026-12-23T21:25:11+00:00",
+     "summary": "&#9654; Bitcoin Magazine T. Rowe Price\u2019s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound T. This post T. Rowe Price\u2019s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound first appeared on Bitcoin Magazine and is written by..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-23T21:25:11+00:00",
+   "last_seen": "2026-12-23T21:25:11+00:00",
+   "summary": "&#9654; Bitcoin Magazine T. Rowe Price\u2019s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound T. This post T. Rowe Price\u2019s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound first appeared on Bitcoin Magazine and is written by...",
+   "tags": [
+    "bitcoin",
+    "macro",
+    "markets"
+   ]
+  },
   {
    "id": "a057f4ba3b",
    "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",

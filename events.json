@@ -1,6 +1,177 @@
 {
- "updated": "2026-12-26T16:30:33.325065+00:00",
+ "updated": "2026-12-26T20:58:04.900186+00:00",
  "events": [
+  {
+   "id": "a6aaaf3d52",
+   "title": "North Korean hackers breached two Binance executives\u2019 computers before separate group stole $6.3 billion: WSJ",
+   "date": "2026-12-26T19:09:56+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "North Korean hackers breached two Binance executives\u2019 computers before separate group stole $6.3 billion: WSJ",
+     "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+     "date": "2026-12-26T19:09:56+00:00",
+     "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-26T19:09:56+00:00",
+   "last_seen": "2026-12-26T19:09:56+00:00",
+   "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
+   "tags": [
+    "exchanges",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "f2ccf53807",
+   "title": "Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place",
+   "date": "2026-12-26T18:30:29+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place",
+     "url": "https://cryptoslate.com/why-cashing-out-the-same-tether-stablecoin-could-pay-you-30000-more-if-you-bank-in-the-right-place/",
+     "date": "2026-12-26T18:30:29+00:00",
+     "summary": "Ethereum pools quoted about $2.71 million in USDC for 2.75 million USAT in a Dec. 25 simulation. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-26T18:30:29+00:00",
+   "last_seen": "2026-12-26T18:30:29+00:00",
+   "summary": "Ethereum pools quoted about $2.71 million in USDC for 2.75 million USAT in a Dec. 25 simulation. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "ethereum",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "f04712dda1",
+   "title": "Coinbase loses $86 million, more than last quarter\u2019s operating income, to Christmas Day hack: onchain data",
+   "date": "2026-12-26T18:12:39+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Coinbase loses $86 million, more than last quarter\u2019s operating income, to Christmas Day hack: onchain data",
+     "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+     "date": "2026-12-26T18:12:39+00:00",
+     "summary": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-26T18:12:39+00:00",
+   "last_seen": "2026-12-26T18:12:39+00:00",
+   "summary": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
+   "tags": [
+    "exchanges",
+    "security"
+   ]
+  },
+  {
+   "id": "a7dad859c0",
+   "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027",
+   "date": "2026-12-26T18:00:00+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027",
+     "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-26T18:00:00+00:00",
+     "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-26T18:00:00+00:00",
+   "last_seen": "2026-12-26T18:00:00+00:00",
+   "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "e8ab501bd7",
+   "title": "Two XRP Ledger pools earned 36.7% of weekly AMM fees with under 1% of liquidity",
+   "date": "2026-12-26T17:30:27+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Two XRP Ledger pools earned 36.7% of weekly AMM fees with under 1% of liquidity",
+     "url": "https://cryptoslate.com/two-xrp-ledger-pools-earned-36-7-of-weekly-amm-fees-with-under-1-of-liquidity/",
+     "date": "2026-12-26T17:30:27+00:00",
+     "summary": "XRP/XAH and XRP/EVR led the fee rankings, but a 93.79% drop in EVR against XRP changed what providers could withdraw. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-26T17:30:27+00:00",
+   "last_seen": "2026-12-26T17:30:27+00:00",
+   "summary": "XRP/XAH and XRP/EVR led the fee rankings, but a 93.79% drop in EVR against XRP changed what providers could withdraw. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "defi"
+   ]
+  },
+  {
+   "id": "4a1a6b57da",
+   "title": "Bitcoin\u2019s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+   "date": "2026-12-26T17:30:00+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Bitcoin\u2019s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+     "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+     "date": "2026-12-26T17:30:00+00:00",
+     "summary": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week\u2019s rebound came with heavier trading and fewer orders near the market price."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-26T17:30:00+00:00",
+   "last_seen": "2026-12-26T17:30:00+00:00",
+   "summary": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week\u2019s rebound came with heavier trading and fewer orders near the market price.",
+   "tags": [
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "af5f80b8e8",
+   "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+   "date": "2026-12-26T17:01:03+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+     "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+     "date": "2026-12-26T17:01:03+00:00",
+     "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-26T17:01:03+00:00",
+   "last_seen": "2026-12-26T17:01:03+00:00",
+   "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
+   "tags": []
+  },
+  {
+   "id": "c705ef7b3e",
+   "title": "Circle\u2019s USDC went from controlling 70% of Solana\u2019s stablecoin market to less than half",
+   "date": "2026-12-26T16:30:55+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Circle\u2019s USDC went from controlling 70% of Solana\u2019s stablecoin market to less than half",
+     "url": "https://cryptoslate.com/circles-usdc-went-from-controlling-70-of-solanas-stablecoin-market-to-less-than-half/",
+     "date": "2026-12-26T16:30:55+00:00",
+     "summary": "SoFiUSD and USDGO together gained $686.7 million in 30 days, masking losses across the rest of the market. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-26T16:30:55+00:00",
+   "last_seen": "2026-12-26T16:30:55+00:00",
+   "summary": "SoFiUSD and USDGO together gained $686.7 million in 30 days, masking losses across the rest of the market. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "solana",
+    "stablecoins"
+   ]
+  },
   {
    "id": "3a4faf3374",
    "title": "Crypto\u2019s biggest buyback tokens all beat Bitcoin in 2026 but most still lost money",

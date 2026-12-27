@@ -1,6 +1,216 @@
 {
- "updated": "2026-12-27T15:26:47.663984+00:00",
+ "updated": "2026-12-27T20:45:26.160861+00:00",
  "events": [
+  {
+   "id": "778288f0a2",
+   "title": "Google Starts Rolling Out Gemini Cryptography Limits",
+   "date": "2026-12-27T20:40:58+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Google Starts Rolling Out Gemini Cryptography Limits",
+     "url": "https://thedefiant.io/frontier/ai/google-starts-rolling-out-gemini-cryptography-limits",
+     "date": "2026-12-27T20:40:58+00:00",
+     "summary": "Google says the safeguards start with Carbon and Neon. Security reviews and post-quantum upgrades are still supported, but the company warns of occasional false refusals."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-27T20:40:58+00:00",
+   "last_seen": "2026-12-27T20:40:58+00:00",
+   "summary": "Google says the safeguards start with Carbon and Neon. Security reviews and post-quantum upgrades are still supported, but the company warns of occasional false refusals.",
+   "tags": []
+  },
+  {
+   "id": "6d42c459dc",
+   "title": "Nine major altcoins rallied during Christmas week but Bitcoin beat seven of them",
+   "date": "2026-12-27T20:04:16+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Nine major altcoins rallied during Christmas week but Bitcoin beat seven of them",
+     "url": "https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them/",
+     "date": "2026-12-27T20:04:16+00:00",
+     "summary": "Nine of the 10 gained in dollars, and seven finished ahead of Bitcoin over the two weeks ending Dec. 25. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-27T20:04:16+00:00",
+   "last_seen": "2026-12-27T20:04:16+00:00",
+   "summary": "Nine of the 10 gained in dollars, and seven finished ahead of Bitcoin over the two weeks ending Dec. 25. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "d3c333bdef",
+   "title": "How to talk to journalists: State of Crypto",
+   "date": "2026-12-27T19:30:00+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "How to talk to journalists: State of Crypto",
+     "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+     "date": "2026-12-27T19:30:00+00:00",
+     "summary": "Happy holidays! Let's do some media training."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-27T19:30:00+00:00",
+   "last_seen": "2026-12-27T19:30:00+00:00",
+   "summary": "Happy holidays! Let's do some media training.",
+   "tags": []
+  },
+  {
+   "id": "ea509ddd4c",
+   "title": "One OpenAI agent wrote a love letter to check its math and another proposed marriage",
+   "date": "2026-12-27T19:04:49+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "One OpenAI agent wrote a love letter to check its math and another proposed marriage",
+     "url": "https://cryptoslate.com/one-openai-agent-wrote-a-love-letter-to-check-its-math-and-another-proposed-marriage/",
+     "date": "2026-12-27T19:04:49+00:00",
+     "summary": "OpenAI flagged creative writing in 19 of 47 long research tasks. One love letter doubled as a check on a calculation. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-27T19:04:49+00:00",
+   "last_seen": "2026-12-27T19:04:49+00:00",
+   "summary": "OpenAI flagged creative writing in 19 of 47 long research tasks. One love letter doubled as a check on a calculation. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "80c0664d96",
+   "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash\u2019s fund takes the crown",
+   "date": "2026-12-27T18:59:19+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash\u2019s fund takes the crown",
+     "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+     "date": "2026-12-27T18:59:19+00:00",
+     "summary": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-27T18:59:19+00:00",
+   "last_seen": "2026-12-27T18:59:19+00:00",
+   "summary": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.",
+   "tags": [
+    "bitcoin",
+    "etfs",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "d1e5a15c9c",
+   "title": "Axios: White House Warns of Taiwan Attack Over Chip Bill",
+   "date": "2026-12-27T18:46:17+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Axios: White House Warns of Taiwan Attack Over Chip Bill",
+     "url": "https://thedefiant.io/frontier/regulation/axios-white-house-warns-of-taiwan-attack-over-chip-bill",
+     "date": "2026-12-27T18:46:17+00:00",
+     "summary": "The reported text called for an emergency meeting with lawmakers. Congress passed the export controls without opposition, and the bill awaits presidential action."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-27T18:46:17+00:00",
+   "last_seen": "2026-12-27T18:46:17+00:00",
+   "summary": "The reported text called for an emergency meeting with lawmakers. Congress passed the export controls without opposition, and the bill awaits presidential action.",
+   "tags": [
+    "regulation",
+    "security"
+   ]
+  },
+  {
+   "id": "35ca932963",
+   "title": "The Year in Gaming 2026: AI Changes the Game",
+   "date": "2026-12-27T18:01:03+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "The Year in Gaming 2026: AI Changes the Game",
+     "url": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
+     "date": "2026-12-27T18:01:03+00:00",
+     "summary": "From Minecraft mashups to unofficial GTA 6 PC ports, vibe coders used AI to do what publishers wouldn't."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-27T18:01:03+00:00",
+   "last_seen": "2026-12-27T18:01:03+00:00",
+   "summary": "From Minecraft mashups to unofficial GTA 6 PC ports, vibe coders used AI to do what publishers wouldn't.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "700df6e27c",
+   "title": "The $10B question: Where is crypto safe after 2026?",
+   "date": "2026-12-27T18:00:00+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "The $10B question: Where is crypto safe after 2026?",
+     "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-27T18:00:00+00:00",
+     "summary": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-27T18:00:00+00:00",
+   "last_seen": "2026-12-27T18:00:00+00:00",
+   "summary": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "96631e5c2b",
+   "title": "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday",
+   "date": "2026-12-27T17:51:14+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday",
+     "url": "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/",
+     "date": "2026-12-27T17:51:14+00:00",
+     "summary": "A 5% decline from $49,815 would expose $24.9 million more in leveraged positions than a rally of the same size across five venues. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-27T17:51:14+00:00",
+   "last_seen": "2026-12-27T17:51:14+00:00",
+   "summary": "A 5% decline from $49,815 would expose $24.9 million more in leveraged positions than a rally of the same size across five venues. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "c94e797abf",
+   "title": "Bank of Korea Sets February for Bigger Deposit Token Trial",
+   "date": "2026-12-27T16:14:33+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Bank of Korea Sets February for Bigger Deposit Token Trial",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/bank-of-korea-sets-february-for-bigger-deposit-token-trial",
+     "date": "2026-12-27T16:14:33+00:00",
+     "summary": "The second Project Hangang trial would allow up to 500,000 participants, five times the cap for the first test, and add transfers between digital wallets."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-27T16:14:33+00:00",
+   "last_seen": "2026-12-27T16:14:33+00:00",
+   "summary": "The second Project Hangang trial would allow up to 500,000 participants, five times the cap for the first test, and add transfers between digital wallets.",
+   "tags": [
+    "legal"
+   ]
+  },
   {
    "id": "379ab2c900",
    "title": "Jupiter DAO Extends Staking Rewards at Half the Rate",

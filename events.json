@@ -1,6 +1,220 @@
 {
- "updated": "2026-12-27T20:45:26.160861+00:00",
+ "updated": "2026-12-28T01:20:30.069874+00:00",
  "events": [
+  {
+   "id": "d1782a2e20",
+   "title": "Curve DAO Opens Six Votes to \u2018Soft-Pause\u2019 100 Pools",
+   "date": "2026-12-27T23:25:07+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Curve DAO Opens Six Votes to \u2018Soft-Pause\u2019 100 Pools",
+     "url": "https://thedefiant.io/news/defi/curve-dao-opens-six-votes-to-soft-pause-100-pools",
+     "date": "2026-12-27T23:25:07+00:00",
+     "summary": "The proposals would stop older pools from automatically shifting where they concentrate liquidity, while leaving swaps, deposits and withdrawals open."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-27T23:25:07+00:00",
+   "last_seen": "2026-12-27T23:25:07+00:00",
+   "summary": "The proposals would stop older pools from automatically shifting where they concentrate liquidity, while leaving swaps, deposits and withdrawals open.",
+   "tags": [
+    "defi"
+   ]
+  },
+  {
+   "id": "1dd622ca82",
+   "title": "How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank?",
+   "date": "2026-12-27T23:00:18+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank?",
+     "url": "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/",
+     "date": "2026-12-27T23:00:18+00:00",
+     "summary": "Coinbase found that each dollar moved more often on average. A single swap shows why the increase is hard to translate into payments. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-27T23:00:18+00:00",
+   "last_seen": "2026-12-27T23:00:18+00:00",
+   "summary": "Coinbase found that each dollar moved more often on average. A single swap shows why the increase is hard to translate into payments. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "exchanges",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "df4b558c12",
+   "title": "Disconnected your wallet from Pala? Your NFTs could still be at risk",
+   "date": "2026-12-27T22:00:34+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Disconnected your wallet from Pala? Your NFTs could still be at risk",
+     "url": "https://cryptoslate.com/disconnected-your-wallet-from-pala-your-nfts-could-still-be-at-risk/",
+     "date": "2026-12-27T22:00:34+00:00",
+     "summary": "Former users who disconnected their wallets from the defunct marketplace may still have active permissions on the blockchain. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-27T22:00:34+00:00",
+   "last_seen": "2026-12-27T22:00:34+00:00",
+   "summary": "Former users who disconnected their wallets from the defunct marketplace may still have active permissions on the blockchain. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "nfts"
+   ]
+  },
+  {
+   "id": "d9f06ea4f8",
+   "title": "Trump Says He Won\u2019t Sign China Chip Export Bill",
+   "date": "2026-12-27T21:37:22+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Trump Says He Won\u2019t Sign China Chip Export Bill",
+     "url": "https://thedefiant.io/frontier/regulation/trump-says-he-won-t-sign-china-chip-export-bill",
+     "date": "2026-12-27T21:37:22+00:00",
+     "summary": "The bill can become law without his signature after a Jan. 1 deadline, two days before the Senate is scheduled to adjourn for the term."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-27T21:37:22+00:00",
+   "last_seen": "2026-12-27T21:37:22+00:00",
+   "summary": "The bill can become law without his signature after a Jan. 1 deadline, two days before the Senate is scheduled to adjourn for the term.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "097f25a945",
+   "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+   "date": "2026-12-27T21:20:35+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+     "date": "2026-12-27T21:20:35+00:00",
+     "summary": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-27T21:20:35+00:00",
+   "last_seen": "2026-12-27T21:20:35+00:00",
+   "summary": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.",
+   "tags": [
+    "ai",
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "f829e8e68c",
+   "title": "ChatGPT arrived after young workers had already lost ground in AI-exposed jobs",
+   "date": "2026-12-27T21:00:12+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "ChatGPT arrived after young workers had already lost ground in AI-exposed jobs",
+     "url": "https://cryptoslate.com/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-exposed-jobs/",
+     "date": "2026-12-27T21:00:12+00:00",
+     "summary": "A study of 294 US occupations found the gap widened slightly through 2025, but the change was statistically inconclusive. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-27T21:00:12+00:00",
+   "last_seen": "2026-12-27T21:00:12+00:00",
+   "summary": "A study of 294 US occupations found the gap widened slightly through 2025, but the change was statistically inconclusive. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": []
+  },
+  {
+   "id": "54281dd49d",
+   "title": "Austin Griffith Reports Clawd Wallet Drain, Flags GitHub Risk",
+   "date": "2026-12-27T20:52:30+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Austin Griffith Reports Clawd Wallet Drain, Flags GitHub Risk",
+     "url": "https://thedefiant.io/news/hacks/austin-griffith-reports-clawd-wallet-drain-flags-github-risk",
+     "date": "2026-12-27T20:52:30+00:00",
+     "summary": "The Ethereum developer said attackers reached his AI agent setup and warned users not to trust any token launch that appears to come from him."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-27T20:52:30+00:00",
+   "last_seen": "2026-12-27T20:52:30+00:00",
+   "summary": "The Ethereum developer said attackers reached his AI agent setup and warned users not to trust any token launch that appears to come from him.",
+   "tags": [
+    "ai",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "081bbbd765",
+   "title": "USDC Falls Below Half of Solana\u2019s Stablecoin Market",
+   "date": "2026-12-27T20:47:28+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "USDC Falls Below Half of Solana\u2019s Stablecoin Market",
+     "url": "https://thedefiant.io/news/markets/usdc-falls-below-half-of-solana-s-stablecoin-market",
+     "date": "2026-12-27T20:47:28+00:00",
+     "summary": "USDC\u2019s circulating supply on Solana fell 36% from Jan. 1 to Dec. 27, while the market value of all other stablecoins on the network rose by about $1.9 billion."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-27T20:47:28+00:00",
+   "last_seen": "2026-12-27T20:47:28+00:00",
+   "summary": "USDC\u2019s circulating supply on Solana fell 36% from Jan. 1 to Dec. 27, while the market value of all other stablecoins on the network rose by about $1.9 billion.",
+   "tags": [
+    "solana",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "386e098c0b",
+   "title": "WalletConnect Warns of Phishing After Data Breach",
+   "date": "2026-12-27T20:47:06+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "WalletConnect Warns of Phishing After Data Breach",
+     "url": "https://thedefiant.io/news/security/walletconnect-warns-of-phishing-after-data-breach",
+     "date": "2026-12-27T20:47:06+00:00",
+     "summary": "The breach exposed personal details of some Pay users and records tied to two dashboards. WalletConnect said it found no evidence that any wallet connection or transaction was compromised."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-27T20:47:06+00:00",
+   "last_seen": "2026-12-27T20:47:06+00:00",
+   "summary": "The breach exposed personal details of some Pay users and records tied to two dashboards. WalletConnect said it found no evidence that any wallet connection or transaction was compromised.",
+   "tags": [
+    "security"
+   ]
+  },
+  {
+   "id": "a842196364",
+   "title": "Binance to End Deposits and Withdrawals via Scroll",
+   "date": "2026-12-27T20:46:45+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Binance to End Deposits and Withdrawals via Scroll",
+     "url": "https://thedefiant.io/news/blockchains/binance-to-end-deposits-and-withdrawals-via-scroll",
+     "date": "2026-12-27T20:46:45+00:00",
+     "summary": "The exchange plans to move SCR deposits and withdrawals to Ethereum and says SCR trading will continue during the migration."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-27T20:46:45+00:00",
+   "last_seen": "2026-12-27T20:46:45+00:00",
+   "summary": "The exchange plans to move SCR deposits and withdrawals to Ethereum and says SCR trading will continue during the migration.",
+   "tags": [
+    "ethereum",
+    "exchanges"
+   ]
+  },
   {
    "id": "778288f0a2",
    "title": "Google Starts Rolling Out Gemini Cryptography Limits",

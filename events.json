@@ -1,6 +1,381 @@
 {
- "updated": "2026-12-30T23:45:06.915607+00:00",
+ "updated": "2026-12-31T06:47:32.419091+00:00",
  "events": [
+  {
+   "id": "f57e6ac54a",
+   "title": "Costlier Debt Could Squeeze AI Data Center Developers",
+   "date": "2026-12-31T05:34:13+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Costlier Debt Could Squeeze AI Data Center Developers",
+     "url": "https://thedefiant.io/frontier/infrastructure/costlier-debt-could-squeeze-ai-data-center-developers",
+     "date": "2026-12-31T05:34:13+00:00",
+     "summary": "On $10 million of debt per megawatt, a 1.5-percentage-point rise in borrowing costs would absorb about 40% of the gap between VanEck\u2019s first- and second-half 2026 lease averages."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T05:34:13+00:00",
+   "last_seen": "2026-12-31T05:34:13+00:00",
+   "summary": "On $10 million of debt per megawatt, a 1.5-percentage-point rise in borrowing costs would absorb about 40% of the gap between VanEck\u2019s first- and second-half 2026 lease averages.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "67118c5f1a",
+   "title": "Corallo Backs Bitcoin Draft\u2019s Standalone Signing Option",
+   "date": "2026-12-31T05:34:13+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Corallo Backs Bitcoin Draft\u2019s Standalone Signing Option",
+     "url": "https://thedefiant.io/news/security/corallo-backs-bitcoin-draft-s-standalone-signing-option",
+     "date": "2026-12-31T05:34:13+00:00",
+     "summary": "The Dec. 30 Waystone revision would allow standalone secp256k1 signatures in a proposed new Bitcoin output type, Pay to Merkle Root. Existing output types would stay unchanged."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T05:34:13+00:00",
+   "last_seen": "2026-12-31T05:34:13+00:00",
+   "summary": "The Dec. 30 Waystone revision would allow standalone secp256k1 signatures in a proposed new Bitcoin output type, Pay to Merkle Root. Existing output types would stay unchanged.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "6ddc325bac",
+   "title": "BUIDL-I Surges on Ethereum as BUIDL Shrinks on Solana",
+   "date": "2026-12-31T05:24:51+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "BUIDL-I Surges on Ethereum as BUIDL Shrinks on Solana",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/buidl-i-surges-on-ethereum-as-buidl-shrinks-on-solana",
+     "date": "2026-12-31T05:24:51+00:00",
+     "summary": "BlackRock\u2019s Ethereum institutional share class rose to $1.53 billion in 30 days as the fund\u2019s Solana pool fell by a third. The figures don\u2019t show money moving between chains."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T05:24:51+00:00",
+   "last_seen": "2026-12-31T05:24:51+00:00",
+   "summary": "BlackRock\u2019s Ethereum institutional share class rose to $1.53 billion in 30 days as the fund\u2019s Solana pool fell by a third. The figures don\u2019t show money moving between chains.",
+   "tags": [
+    "ethereum",
+    "solana"
+   ]
+  },
+  {
+   "id": "5b40e1367e",
+   "title": "Aave V3 Ethereum\u2019s Tracked USDC Debt Falls 29%",
+   "date": "2026-12-31T05:24:11+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Aave V3 Ethereum\u2019s Tracked USDC Debt Falls 29%",
+     "url": "https://thedefiant.io/news/defi/aave-v3-ethereum-s-tracked-usdc-debt-falls-29",
+     "date": "2026-12-31T05:24:11+00:00",
+     "summary": "Outstanding USDC loans also fell 14% across tracked Morpho Blue markets on Base, while total USDC in circulation slipped just 0.4%."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T05:24:11+00:00",
+   "last_seen": "2026-12-31T05:24:11+00:00",
+   "summary": "Outstanding USDC loans also fell 14% across tracked Morpho Blue markets on Base, while total USDC in circulation slipped just 0.4%.",
+   "tags": [
+    "ethereum",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "c71b2998e1",
+   "title": "Telegram\u2019s TinyASR Beats Whisper Turbo on One Speech Test",
+   "date": "2026-12-31T05:16:13+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Telegram\u2019s TinyASR Beats Whisper Turbo on One Speech Test",
+     "url": "https://thedefiant.io/frontier/ai/telegram-s-tinyasr-beats-whisper-turbo-on-one-speech-test",
+     "date": "2026-12-31T05:16:13+00:00",
+     "summary": "Artificial Analysis ranked the on-device transcription model 68th of 72 overall. Only one entry had a higher error rate on its six-call earnings test."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T05:16:13+00:00",
+   "last_seen": "2026-12-31T05:16:13+00:00",
+   "summary": "Artificial Analysis ranked the on-device transcription model 68th of 72 overall. Only one entry had a higher error rate on its six-call earnings test.",
+   "tags": []
+  },
+  {
+   "id": "896afa3751",
+   "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+   "date": "2026-12-31T05:09:07+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+     "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-31T05:09:07+00:00",
+     "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T05:09:07+00:00",
+   "last_seen": "2026-12-31T05:09:07+00:00",
+   "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "7cf00e30ed",
+   "title": "Bitcoin Jumps 7% as Ether Keeps Pace in Year-End Rally",
+   "date": "2026-12-31T05:08:11+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Bitcoin Jumps 7% as Ether Keeps Pace in Year-End Rally",
+     "url": "https://thedefiant.io/news/markets/bitcoin-jumps-7-as-ether-keeps-pace-in-year-end-rally",
+     "date": "2026-12-31T05:08:11+00:00",
+     "summary": "SOL and XRP also rose on Coinbase, but XRP was still down over the seven days to Dec. 31."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T05:08:11+00:00",
+   "last_seen": "2026-12-31T05:08:11+00:00",
+   "summary": "SOL and XRP also rose on Coinbase, but XRP was still down over the seven days to Dec. 31.",
+   "tags": [
+    "bitcoin",
+    "ethereum",
+    "exchanges",
+    "markets",
+    "solana"
+   ]
+  },
+  {
+   "id": "5593e467ef",
+   "title": "Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures",
+   "date": "2026-12-31T04:50:47+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures",
+     "url": "https://cryptoslate.com/ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accepting-vulnerable-signatures/",
+     "date": "2026-12-31T04:50:47+00:00",
+     "summary": "Under an Ethereum proposal, a game could keep making purchases if the wallet still honors its session key. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T04:50:47+00:00",
+   "last_seen": "2026-12-31T04:50:47+00:00",
+   "summary": "Under an Ethereum proposal, a game could keep making purchases if the wallet still honors its session key. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "754be482e9",
+   "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+   "date": "2026-12-31T04:39:51+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+     "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+     "date": "2026-12-31T04:39:51+00:00",
+     "summary": "Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T04:39:51+00:00",
+   "last_seen": "2026-12-31T04:39:51+00:00",
+   "summary": "Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar.",
+   "tags": [
+    "bitcoin",
+    "macro"
+   ]
+  },
+  {
+   "id": "f6c954813e",
+   "title": "SK hynix to Buy ASML Chipmaking Tools in $6.9 Billion Deal",
+   "date": "2026-12-31T03:01:09+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "SK hynix to Buy ASML Chipmaking Tools in $6.9 Billion Deal",
+     "url": "https://thedefiant.io/frontier/technology/sk-hynix-to-buy-asml-chipmaking-tools-in-6-9-billion-deal",
+     "date": "2026-12-31T03:01:09+00:00",
+     "summary": "The memory chipmaker plans to pay for deep ultraviolet scanners as they arrive, with the final delivery expected at the end of 2028."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T03:01:09+00:00",
+   "last_seen": "2026-12-31T03:01:09+00:00",
+   "summary": "The memory chipmaker plans to pay for deep ultraviolet scanners as they arrive, with the final delivery expected at the end of 2028.",
+   "tags": []
+  },
+  {
+   "id": "fe22b61b57",
+   "title": "Variational Opens All New Omni Accounts on Circle\u2019s Arc",
+   "date": "2026-12-31T02:44:20+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Variational Opens All New Omni Accounts on Circle\u2019s Arc",
+     "url": "https://thedefiant.io/news/defi/variational-opens-all-new-omni-accounts-on-circle-s-arc",
+     "date": "2026-12-31T02:44:20+00:00",
+     "summary": "New traders can fund accounts with USDC from four networks. Existing deposits and positions stay on Arbitrum until a later phase."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T02:44:20+00:00",
+   "last_seen": "2026-12-31T02:44:20+00:00",
+   "summary": "New traders can fund accounts with USDC from four networks. Existing deposits and positions stay on Arbitrum until a later phase.",
+   "tags": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "f173c3e530",
+   "title": "Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens",
+   "date": "2026-12-31T02:40:28+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens",
+     "url": "https://cryptoslate.com/leveraged-funds-increased-their-net-bearish-xrp-exposure-to-nearly-46-million-tokens/",
+     "date": "2026-12-31T02:40:28+00:00",
+     "summary": "Offsetting positions across contract months accounted for 63% of the increase ahead of Christmas expiry. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T02:40:28+00:00",
+   "last_seen": "2026-12-31T02:40:28+00:00",
+   "summary": "Offsetting positions across contract months accounted for 63% of the increase ahead of Christmas expiry. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": []
+  },
+  {
+   "id": "c665f33a37",
+   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+   "date": "2026-12-31T02:14:05+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+     "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2026-12-31T02:14:05+00:00",
+     "summary": "Bitcoin\u2019s early Thursday rally came amid quantum-security developments and hawkish Fed minutes."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T02:14:05+00:00",
+   "last_seen": "2026-12-31T02:14:05+00:00",
+   "summary": "Bitcoin\u2019s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+   "tags": [
+    "bitcoin",
+    "macro",
+    "markets"
+   ]
+  },
+  {
+   "id": "69472c306d",
+   "title": "Zcash and NEAR captured 97% of December trading among 11 new US altcoin ETFs",
+   "date": "2026-12-31T01:30:31+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Zcash and NEAR captured 97% of December trading among 11 new US altcoin ETFs",
+     "url": "https://cryptoslate.com/zcash-and-near-captured-97-of-december-trading-among-11-new-us-altcoin-etfs/",
+     "date": "2026-12-31T01:30:31+00:00",
+     "summary": "Six funds averaged less than $100,000 a day in estimated turnover across the 20 sessions CryptoSlate examined from Dec. 1 through Dec. 29. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T01:30:31+00:00",
+   "last_seen": "2026-12-31T01:30:31+00:00",
+   "summary": "Six funds averaged less than $100,000 a day in estimated turnover across the 20 sessions CryptoSlate examined from Dec. 1 through Dec. 29. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "etfs"
+   ]
+  },
+  {
+   "id": "ef052ea265",
+   "title": "Musk Says Grok 5 Beta Is Open to a Select Group of Users",
+   "date": "2026-12-31T01:24:50+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Musk Says Grok 5 Beta Is Open to a Select Group of Users",
+     "url": "https://thedefiant.io/frontier/ai/musk-says-grok-5-beta-is-open-to-a-select-group-of-users",
+     "date": "2026-12-31T01:24:50+00:00",
+     "summary": "The test is meant to identify what still needs fixing. Grok 4.7 remains the flagship in the public API catalog."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T01:24:50+00:00",
+   "last_seen": "2026-12-31T01:24:50+00:00",
+   "summary": "The test is meant to identify what still needs fixing. Grok 4.7 remains the flagship in the public API catalog.",
+   "tags": []
+  },
+  {
+   "id": "90a7b5e095",
+   "title": "Italy\u2019s Count of Cyber Incidents With Confirmed Impact Rises More Than Tenfold",
+   "date": "2026-12-31T01:09:19+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Italy\u2019s Count of Cyber Incidents With Confirmed Impact Rises More Than Tenfold",
+     "url": "https://thedefiant.io/frontier/technology/italy-s-count-of-cyber-incidents-with-confirmed-impact-rises-more-than-tenfold",
+     "date": "2026-12-31T01:09:19+00:00",
+     "summary": "The government singled out banks, energy companies and telecoms as targets of concern and urged operators to update systems and test emergency plans."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T01:09:19+00:00",
+   "last_seen": "2026-12-31T01:09:19+00:00",
+   "summary": "The government singled out banks, energy companies and telecoms as targets of concern and urged operators to update systems and test emergency plans.",
+   "tags": []
+  },
+  {
+   "id": "f9e32ffcef",
+   "title": "Chinese Banks Bring Back Manual Checks After Payment Thefts",
+   "date": "2026-12-31T00:48:10+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Chinese Banks Bring Back Manual Checks After Payment Thefts",
+     "url": "https://thedefiant.io/frontier/ai/chinese-banks-bring-back-manual-checks-after-payment-thefts",
+     "date": "2026-12-31T00:48:10+00:00",
+     "summary": "Some transfers sent straight from company software to banks now face human review. Chinese police said hackers used AI to look for weaknesses in business software."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T00:48:10+00:00",
+   "last_seen": "2026-12-31T00:48:10+00:00",
+   "summary": "Some transfers sent straight from company software to banks now face human review. Chinese police said hackers used AI to look for weaknesses in business software.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "517e568289",
+   "title": "Cardano\u2019s Mithril budget drops tools that could turn an hour of operator setup into five minutes",
+   "date": "2026-12-31T00:30:58+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Cardano\u2019s Mithril budget drops tools that could turn an hour of operator setup into five minutes",
+     "url": "https://cryptoslate.com/cardanos-mithril-budget-drops-tools-that-could-turn-an-hour-of-operator-setup-into-five-minutes/",
+     "date": "2026-12-31T00:30:58+00:00",
+     "summary": "Anyone can run a follower aggregator, but issuing certificates depends on how much signing stake connects to Mithril\u2019s message network. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T00:30:58+00:00",
+   "last_seen": "2026-12-31T00:30:58+00:00",
+   "summary": "Anyone can run a follower aggregator, but issuing certificates depends on how much signing stake connects to Mithril\u2019s message network. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": []
+  },
   {
    "id": "751bd963b0",
    "title": "Sri Lanka Clears EHang\u2019s Pilotless Air Taxis for Paid Flights",

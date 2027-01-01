@@ -1,6 +1,296 @@
 {
- "updated": "2026-12-31T21:56:26.147129+00:00",
+ "updated": "2027-01-01T02:51:25.540727+00:00",
  "events": [
+  {
+   "id": "440fc664f9",
+   "title": "New York eases stablecoin listing restrictions that have been in place since 2023",
+   "date": "2027-01-01T02:10:39+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "New York eases stablecoin listing restrictions that have been in place since 2023",
+     "url": "https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023/",
+     "date": "2027-01-01T02:10:39+00:00",
+     "summary": "Exchanges with approved policies must review each qualifying coin and give regulators at least 10 business days\u2019 written notice before listing it. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T02:10:39+00:00",
+   "last_seen": "2027-01-01T02:10:39+00:00",
+   "summary": "Exchanges with approved policies must review each qualifying coin and give regulators at least 10 business days\u2019 written notice before listing it. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "66c3602b7e",
+   "title": "Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
+   "date": "2027-01-01T00:50:20+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
+     "url": "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/",
+     "date": "2027-01-01T00:50:20+00:00",
+     "summary": "My weekly chart hit \u22120.93 in December. A separate study found that M2 growth had a similarly weak link to Bitcoin returns two and three months later. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T00:50:20+00:00",
+   "last_seen": "2027-01-01T00:50:20+00:00",
+   "summary": "My weekly chart hit \u22120.93 in December. A separate study found that M2 growth had a similarly weak link to Bitcoin returns two and three months later. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your...",
+   "tags": [
+    "bitcoin",
+    "defi"
+   ]
+  },
+  {
+   "id": "ddd85991d5",
+   "title": "Zcash Posts Highest Daily Close Against Bitcoin Since 2018",
+   "date": "2027-01-01T00:41:25+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Zcash Posts Highest Daily Close Against Bitcoin Since 2018",
+     "url": "https://thedefiant.io/news/markets/zcash-posts-highest-daily-close-against-bitcoin-since-2018",
+     "date": "2027-01-01T00:41:25+00:00",
+     "summary": "Zcash rose about 25% in dollar terms in the final week of 2026, while bitcoin gained 0.3% over the same stretch."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T00:41:25+00:00",
+   "last_seen": "2027-01-01T00:41:25+00:00",
+   "summary": "Zcash rose about 25% in dollar terms in the final week of 2026, while bitcoin gained 0.3% over the same stretch.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "4866656076",
+   "title": "River AI Releases Its 2.66 Trillion-Parameter Model",
+   "date": "2027-01-01T00:31:28+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "River AI Releases Its 2.66 Trillion-Parameter Model",
+     "url": "https://thedefiant.io/frontier/ai/river-ai-releases-its-2-66-trillion-parameter-model",
+     "date": "2027-01-01T00:31:28+00:00",
+     "summary": "River-1-Base is available for commercial use under River\u2019s own license. The full download takes up 5.32 terabytes before developers load it into memory."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T00:31:28+00:00",
+   "last_seen": "2027-01-01T00:31:28+00:00",
+   "summary": "River-1-Base is available for commercial use under River\u2019s own license. The full download takes up 5.32 terabytes before developers load it into memory.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "1b5cd6e97e",
+   "title": "One-Week Ethereum Sample Puts BN254 Pairing Use at 0.17%",
+   "date": "2027-01-01T00:20:05+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "One-Week Ethereum Sample Puts BN254 Pairing Use at 0.17%",
+     "url": "https://thedefiant.io/news/blockchains/one-week-ethereum-sample-puts-bn254-pairing-use-at-0-17",
+     "date": "2027-01-01T00:20:05+00:00",
+     "summary": "A scan of every 50th Ethereum block from Dec. 24 to 31 found 415 transactions that reached the built-in BN254 pairing check. Thirty-five distinct contracts called it directly."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T00:20:05+00:00",
+   "last_seen": "2027-01-01T00:20:05+00:00",
+   "summary": "A scan of every 50th Ethereum block from Dec. 24 to 31 found 415 transactions that reached the built-in BN254 pairing check. Thirty-five distinct contracts called it directly.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "efb319346d",
+   "title": "Bitcoin Closes 2026 With a Second Straight Annual Loss",
+   "date": "2027-01-01T00:06:15+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Bitcoin Closes 2026 With a Second Straight Annual Loss",
+     "url": "https://thedefiant.io/news/markets/bitcoin-closes-2026-with-a-second-straight-annual-loss",
+     "date": "2027-01-01T00:06:15+00:00",
+     "summary": "Bitcoin fell 43.6% in 2026 on Coinbase Exchange, ending the year near $49,310 and leaving it 47.2% below its 2024 close."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T00:06:15+00:00",
+   "last_seen": "2027-01-01T00:06:15+00:00",
+   "summary": "Bitcoin fell 43.6% in 2026 on Coinbase Exchange, ending the year near $49,310 and leaving it 47.2% below its 2024 close.",
+   "tags": [
+    "bitcoin",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "2c994af2a1",
+   "title": "Claude 5.6 Gives Shorter, Less Informative Replies in Test",
+   "date": "2026-12-31T23:50:05+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Claude 5.6 Gives Shorter, Less Informative Replies in Test",
+     "url": "https://thedefiant.io/frontier/ai/claude-5-6-gives-shorter-less-informative-replies-in-test",
+     "date": "2026-12-31T23:50:05+00:00",
+     "summary": "Artificial Analysis found that Opus and Sonnet ranked higher for warmth but lower for organization than their 5.5 predecessors."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T23:50:05+00:00",
+   "last_seen": "2026-12-31T23:50:05+00:00",
+   "summary": "Artificial Analysis found that Opus and Sonnet ranked higher for warmth but lower for organization than their 5.5 predecessors.",
+   "tags": []
+  },
+  {
+   "id": "673c4470b7",
+   "title": "OpenAI Says Codex Sent Local Code With Analytics Off",
+   "date": "2026-12-31T23:41:24+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "OpenAI Says Codex Sent Local Code With Analytics Off",
+     "url": "https://thedefiant.io/frontier/ai/openai-says-codex-sent-local-code-with-analytics-off",
+     "date": "2026-12-31T23:41:24+00:00",
+     "summary": "OpenAI says it disabled the desktop feature and began deleting the data. Testers found the uploads included files unrelated to their requests."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T23:41:24+00:00",
+   "last_seen": "2026-12-31T23:41:24+00:00",
+   "summary": "OpenAI says it disabled the desktop feature and began deleting the data. Testers found the uploads included files unrelated to their requests.",
+   "tags": []
+  },
+  {
+   "id": "fd22136af8",
+   "title": "El Salvador\u2019s Bitcoin Reserve Grew, but Daily Buys Aren\u2019t Proven",
+   "date": "2026-12-31T23:39:02+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "El Salvador\u2019s Bitcoin Reserve Grew, but Daily Buys Aren\u2019t Proven",
+     "url": "https://thedefiant.io/news/regulation/el-salvador-s-bitcoin-reserve-grew-but-daily-buys-aren-t-proven",
+     "date": "2026-12-31T23:39:02+00:00",
+     "summary": "The reported reserve rose by 89 BTC after the October IMF waiver. The fund had already documented a private donation delivered one bitcoin at a time."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T23:39:02+00:00",
+   "last_seen": "2026-12-31T23:39:02+00:00",
+   "summary": "The reported reserve rose by 89 BTC after the October IMF waiver. The fund had already documented a private donation delivered one bitcoin at a time.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "e5e6d0e84c",
+   "title": "OpenAI\u2019s Codex sent private code changes to its servers despite users disabling analytics",
+   "date": "2026-12-31T23:30:02+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "OpenAI\u2019s Codex sent private code changes to its servers despite users disabling analytics",
+     "url": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
+     "date": "2026-12-31T23:30:02+00:00",
+     "summary": "Two testers reported that edits unrelated to their requests left their computers. Tibo Sottiaux said OpenAI has disabled the feature. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T23:30:02+00:00",
+   "last_seen": "2026-12-31T23:30:02+00:00",
+   "summary": "Two testers reported that edits unrelated to their requests left their computers. Tibo Sottiaux said OpenAI has disabled the feature. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": []
+  },
+  {
+   "id": "5b5b0b798e",
+   "title": "China Writes the Digital Yuan Into Legal-Tender Law",
+   "date": "2026-12-31T23:16:03+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "China Writes the Digital Yuan Into Legal-Tender Law",
+     "url": "https://thedefiant.io/converge/regulation/china-writes-the-digital-yuan-into-legal-tender-law",
+     "date": "2026-12-31T23:16:03+00:00",
+     "summary": "The amendment, which takes effect April 1, 2027, brings the digital yuan under China\u2019s rule against refusing renminbi payments for domestic debts, but leaves checkout requirements unspecified."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T23:16:03+00:00",
+   "last_seen": "2026-12-31T23:16:03+00:00",
+   "summary": "The amendment, which takes effect April 1, 2027, brings the digital yuan under China\u2019s rule against refusing renminbi payments for domestic debts, but leaves checkout requirements unspecified.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "7738f25632",
+   "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+   "date": "2026-12-31T22:32:13+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+     "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+     "date": "2026-12-31T22:32:13+00:00",
+     "summary": "Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T22:32:13+00:00",
+   "last_seen": "2026-12-31T22:32:13+00:00",
+   "summary": "Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard.",
+   "tags": [
+    "funding"
+   ]
+  },
+  {
+   "id": "c606d21d1c",
+   "title": "Adam Back wants Bitcoin to protect small holdings as if they could become fortunes",
+   "date": "2026-12-31T22:10:55+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Adam Back wants Bitcoin to protect small holdings as if they could become fortunes",
+     "url": "https://cryptoslate.com/adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortunes/",
+     "date": "2026-12-31T22:10:55+00:00",
+     "summary": "Back says extra protection could buy holders time to switch if an algorithm weakens while their keys are out of reach. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T22:10:55+00:00",
+   "last_seen": "2026-12-31T22:10:55+00:00",
+   "summary": "Back says extra protection could buy holders time to switch if an algorithm weakens while their keys are out of reach. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "849bdb8b70",
+   "title": "Bitcoin Falls 44% in 2026 While the S&P 500 Gains 6%",
+   "date": "2026-12-31T22:06:39+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Bitcoin Falls 44% in 2026 While the S&P 500 Gains 6%",
+     "url": "https://thedefiant.io/news/markets/bitcoin-falls-44-in-2026-while-the-s-p-500-gains-6",
+     "date": "2026-12-31T22:06:39+00:00",
+     "summary": "The US stock benchmark outperformed Bitcoin by nearly 50 percentage points, using the same 4 p.m. ET year-end cutoff for both."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2026-12-31T22:06:39+00:00",
+   "last_seen": "2026-12-31T22:06:39+00:00",
+   "summary": "The US stock benchmark outperformed Bitcoin by nearly 50 percentage points, using the same 4 p.m. ET year-end cutoff for both.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
   {
    "id": "48a32cea6b",
    "title": "Coinbase\u2019s Dec. 31 Cutoff for Costs on Your Form 1099-DA",

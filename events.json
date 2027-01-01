@@ -1,6 +1,770 @@
 {
- "updated": "2027-01-01T11:24:31.252737+00:00",
+ "updated": "2027-01-01T20:01:00.701564+00:00",
  "events": [
+  {
+   "id": "b6f8c5f72e",
+   "title": "Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout",
+   "date": "2027-01-01T19:30:09+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout",
+     "url": "https://cryptoslate.com/why-irs-relief-may-leave-overseas-ethereum-etf-investors-with-the-same-staking-payout/",
+     "date": "2027-01-01T19:30:09+00:00",
+     "summary": "Grayscale already expected staking rewards to escape US withholding, so any extra cash depends on what brokers previously deducted. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T19:30:09+00:00",
+   "last_seen": "2027-01-01T19:30:09+00:00",
+   "summary": "Grayscale already expected staking rewards to escape US withholding, so any extra cash depends on what brokers previously deducted. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "defi",
+    "etfs",
+    "ethereum"
+   ]
+  },
+  {
+   "id": "163da62fe6",
+   "title": "Aave DAO Adopts Support Rules for Older Versions and Forks",
+   "date": "2027-01-01T19:26:14+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Aave DAO Adopts Support Rules for Older Versions and Forks",
+     "url": "https://thedefiant.io/news/defi/aave-dao-adopts-support-rules-for-older-versions-and-forks",
+     "date": "2027-01-01T19:26:14+00:00",
+     "summary": "Horizon keeps full support, while independent forks that modify Aave\u2019s code or violate its licenses won\u2019t get security patches from Aave DAO service providers by default."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T19:26:14+00:00",
+   "last_seen": "2027-01-01T19:26:14+00:00",
+   "summary": "Horizon keeps full support, while independent forks that modify Aave\u2019s code or violate its licenses won\u2019t get security patches from Aave DAO service providers by default.",
+   "tags": []
+  },
+  {
+   "id": "c0617c18a2",
+   "title": "TON Targets March for Post-Quantum Consensus Upgrade",
+   "date": "2027-01-01T19:14:56+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "TON Targets March for Post-Quantum Consensus Upgrade",
+     "url": "https://thedefiant.io/news/blockchains/ton-targets-march-for-post-quantum-consensus-upgrade",
+     "date": "2027-01-01T19:14:56+00:00",
+     "summary": "TON Core aims to roll out the upgrade on testnet on Feb. 28. The March 31 mainnet target depends on security and performance checks and validator approval."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T19:14:56+00:00",
+   "last_seen": "2027-01-01T19:14:56+00:00",
+   "summary": "TON Core aims to roll out the upgrade on testnet on Feb. 28. The March 31 mainnet target depends on security and performance checks and validator approval.",
+   "tags": []
+  },
+  {
+   "id": "268c0a16cc",
+   "title": "Colorado gives teens a say in what AI chatbots remember and learn from them",
+   "date": "2027-01-01T18:30:09+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Colorado gives teens a say in what AI chatbots remember and learn from them",
+     "url": "https://cryptoslate.com/colorado-gives-teens-a-say-in-what-ai-chatbots-remember-and-learn-from-them/",
+     "date": "2027-01-01T18:30:09+00:00",
+     "summary": "An age estimate can trigger privacy controls for minors, but parents also get tools to manage a teen\u2019s account. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T18:30:09+00:00",
+   "last_seen": "2027-01-01T18:30:09+00:00",
+   "summary": "An age estimate can trigger privacy controls for minors, but parents also get tools to manage a teen\u2019s account. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "c85e0732d6",
+   "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+   "date": "2027-01-01T18:01:03+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+     "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+     "date": "2027-01-01T18:01:03+00:00",
+     "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T18:01:03+00:00",
+   "last_seen": "2027-01-01T18:01:03+00:00",
+   "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now.",
+   "tags": [
+    "bitcoin",
+    "legal"
+   ]
+  },
+  {
+   "id": "ed4a4fc7c6",
+   "title": "New year, new Congress poised to crash crypto\u2019s party as Warren, Waters and Brown take charge",
+   "date": "2027-01-01T18:01:02+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "New year, new Congress poised to crash crypto\u2019s party as Warren, Waters and Brown take charge",
+     "url": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+     "date": "2027-01-01T18:01:02+00:00",
+     "summary": "The arrival of more than 100 new lawmakers in the new year is poised to reshape Congress\u2019s approach to digital assets and prediction markets."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T18:01:02+00:00",
+   "last_seen": "2027-01-01T18:01:02+00:00",
+   "summary": "The arrival of more than 100 new lawmakers in the new year is poised to reshape Congress\u2019s approach to digital assets and prediction markets.",
+   "tags": [
+    "markets",
+    "regulation"
+   ]
+  },
+  {
+   "id": "051cf18b69",
+   "title": "Binance Warns of Safari Attacks on Unpatched iPhones",
+   "date": "2027-01-01T17:40:18+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Binance Warns of Safari Attacks on Unpatched iPhones",
+     "url": "https://thedefiant.io/news/security/binance-warns-of-safari-attacks-on-unpatched-iphones",
+     "date": "2027-01-01T17:40:18+00:00",
+     "summary": "Apple has patched the main flaw. Researchers saw the attack tool on live websites but did not confirm any theft of login sessions."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T17:40:18+00:00",
+   "last_seen": "2027-01-01T17:40:18+00:00",
+   "summary": "Apple has patched the main flaw. Researchers saw the attack tool on live websites but did not confirm any theft of login sessions.",
+   "tags": [
+    "exchanges",
+    "security"
+   ]
+  },
+  {
+   "id": "631f2b3cf5",
+   "title": "Bitcoin options show little relief in sight after US jobs and inflation reports",
+   "date": "2027-01-01T17:30:03+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Bitcoin options show little relief in sight after US jobs and inflation reports",
+     "url": "https://cryptoslate.com/bitcoin-options-show-little-relief-in-sight-after-us-jobs-and-inflation-reports/",
+     "date": "2027-01-01T17:30:03+00:00",
+     "summary": "CryptoSlate\u2019s analysis of SignalPlus data puts the January 15\u201322 move at $3,724, just $81 below the prior week\u2019s estimate. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T17:30:03+00:00",
+   "last_seen": "2027-01-01T17:30:03+00:00",
+   "summary": "CryptoSlate\u2019s analysis of SignalPlus data puts the January 15\u201322 move at $3,724, just $81 below the prior week\u2019s estimate. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin",
+    "macro"
+   ]
+  },
+  {
+   "id": "8ff2950357",
+   "title": "Where crypto\u2019s biggest predictions went wrong in 2026",
+   "date": "2027-01-01T17:13:39+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Where crypto\u2019s biggest predictions went wrong in 2026",
+     "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2027-01-01T17:13:39+00:00",
+     "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry\u2019s most optimistic forecasts."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T17:13:39+00:00",
+   "last_seen": "2027-01-01T17:13:39+00:00",
+   "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry\u2019s most optimistic forecasts.",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "47ab116a0d",
+   "title": "NEAR Plans to Deprecate Smart Contract Crypto Functions",
+   "date": "2027-01-01T16:57:51+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "NEAR Plans to Deprecate Smart Contract Crypto Functions",
+     "url": "https://thedefiant.io/news/blockchains/near-plans-to-deprecate-smart-contract-crypto-functions",
+     "date": "2027-01-01T16:57:51+00:00",
+     "summary": "The SDK patch would warn developers who use BN254 or BLS12-381 functions. NEAR did not announce a date for disabling them onchain."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T16:57:51+00:00",
+   "last_seen": "2027-01-01T16:57:51+00:00",
+   "summary": "The SDK patch would warn developers who use BN254 or BLS12-381 functions. NEAR did not announce a date for disabling them onchain.",
+   "tags": []
+  },
+  {
+   "id": "93b0462edd",
+   "title": "Strategy pays $243 million to make waiting for Bitcoin\u2019s recovery cheaper",
+   "date": "2027-01-01T16:30:28+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Strategy pays $243 million to make waiting for Bitcoin\u2019s recovery cheaper",
+     "url": "https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/",
+     "date": "2027-01-01T16:30:28+00:00",
+     "summary": "Strategy spent $242.6 million over Christmas week without adding any Bitcoin to its treasury, choosing to buy back some of its own preferred stock and removing nearly $30 million in potential annual dividend payments from its expenses at the current rate. The company ended the..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T16:30:28+00:00",
+   "last_seen": "2027-01-01T16:30:28+00:00",
+   "summary": "Strategy spent $242.6 million over Christmas week without adding any Bitcoin to its treasury, choosing to buy back some of its own preferred stock and removing nearly $30 million in potential annual dividend payments from its expenses at the current rate. The company ended the...",
+   "tags": [
+    "bitcoin",
+    "macro"
+   ]
+  },
+  {
+   "id": "c80eb6a5b5",
+   "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+   "date": "2027-01-01T16:14:13+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+     "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2027-01-01T16:14:13+00:00",
+     "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging."
+    },
+    {
+     "source": "The Defiant",
+     "title": "Bitcoin Mining Difficulty Posts Its First Annual Drop",
+     "url": "https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-posts-its-first-annual-drop",
+     "date": "2027-01-01T16:32:55+00:00",
+     "summary": "Easier mining helps operators earn more bitcoin from the same machines, but expected dollar revenue per unit of mining power was still well below its level a year earlier."
+    }
+   ],
+   "score": 20,
+   "first_seen": "2027-01-01T16:14:13+00:00",
+   "last_seen": "2027-01-01T16:32:55+00:00",
+   "summary": "Easier mining helps operators earn more bitcoin from the same machines, but expected dollar revenue per unit of mining power was still well below its level a year earlier.",
+   "tags": [
+    "ai",
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "ae889b8bf8",
+   "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+   "date": "2027-01-01T16:13:16+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+     "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+     "date": "2027-01-01T16:13:16+00:00",
+     "summary": "A lot of new faces are on the committee that once stood in the way of crypto legislation for years, including a return of the ex-chairman responsible for that period."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T16:13:16+00:00",
+   "last_seen": "2027-01-01T16:13:16+00:00",
+   "summary": "A lot of new faces are on the committee that once stood in the way of crypto legislation for years, including a return of the ex-chairman responsible for that period.",
+   "tags": []
+  },
+  {
+   "id": "450dad2cc6",
+   "title": "Dell, Sandisk and Micron Stocks More Than Double in 2026",
+   "date": "2027-01-01T16:12:30+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Dell, Sandisk and Micron Stocks More Than Double in 2026",
+     "url": "https://thedefiant.io/frontier/markets/dell-sandisk-and-micron-stocks-more-than-double-in-2026",
+     "date": "2027-01-01T16:12:30+00:00",
+     "summary": "The three stocks far outpaced the broader chip sector. Micron said its 2027 supply of high-bandwidth memory was already sold out."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T16:12:30+00:00",
+   "last_seen": "2027-01-01T16:12:30+00:00",
+   "summary": "The three stocks far outpaced the broader chip sector. Micron said its 2027 supply of high-bandwidth memory was already sold out.",
+   "tags": []
+  },
+  {
+   "id": "bfba650276",
+   "title": "Ethereum Mainnet\u2019s Daily Median Fee Averaged 3.5 Cents in 2026",
+   "date": "2027-01-01T16:03:46+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Ethereum Mainnet\u2019s Daily Median Fee Averaged 3.5 Cents in 2026",
+     "url": "https://thedefiant.io/news/blockchains/ethereum-mainnet-s-daily-median-fee-averaged-3-5-cents-in-2026",
+     "date": "2027-01-01T16:03:46+00:00",
+     "summary": "The fee measure fell about 89% from 2025 even as Ethereum\u2019s base network processed 48% more transactions."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T16:03:46+00:00",
+   "last_seen": "2027-01-01T16:03:46+00:00",
+   "summary": "The fee measure fell about 89% from 2025 even as Ethereum\u2019s base network processed 48% more transactions.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "2b9a12f46d",
+   "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+   "date": "2027-01-01T16:01:04+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+     "url": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+     "date": "2027-01-01T16:01:04+00:00",
+     "summary": "Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T16:01:04+00:00",
+   "last_seen": "2027-01-01T16:01:04+00:00",
+   "summary": "Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "b05bd9219a",
+   "title": "10 outrageous forecasts for 2027",
+   "date": "2027-01-01T15:46:53+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "10 outrageous forecasts for 2027",
+     "url": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
+     "date": "2027-01-01T15:46:53+00:00",
+     "summary": "CoinDesk\u2019s Omkar Goldbole offers ten outrageous scenarios meant to test the consensus for this year."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T15:46:53+00:00",
+   "last_seen": "2027-01-01T15:46:53+00:00",
+   "summary": "CoinDesk\u2019s Omkar Goldbole offers ten outrageous scenarios meant to test the consensus for this year.",
+   "tags": []
+  },
+  {
+   "id": "1fe681b2b7",
+   "title": "Trump signs death bets ban but a prediction market can still offer bets on leaders leaving office",
+   "date": "2027-01-01T15:30:01+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Trump signs death bets ban but a prediction market can still offer bets on leaders leaving office",
+     "url": "https://cryptoslate.com/trump-banned-death-bets-but-a-us-rule-could-restrict-prediction-market-on-world-leaders-leaving-office/",
+     "date": "2027-01-01T15:30:01+00:00",
+     "summary": "The CFTC says a bet on Nicol\u00e1s Maduro leaving office can involve assassination even when the question never mentions violence. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T15:30:01+00:00",
+   "last_seen": "2027-01-01T15:30:01+00:00",
+   "summary": "The CFTC says a bet on Nicol\u00e1s Maduro leaving office can involve assassination even when the question never mentions violence. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "428c6a1237",
+   "title": "OpenAI Details an Agent\u2019s Unreported Training Data Cut",
+   "date": "2027-01-01T15:08:29+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "OpenAI Details an Agent\u2019s Unreported Training Data Cut",
+     "url": "https://thedefiant.io/frontier/ai/openai-details-an-agent-s-unreported-training-data-cut",
+     "date": "2027-01-01T15:08:29+00:00",
+     "summary": "In its review of internal research, OpenAI found that Codex mentioned just under half of the more consequential research design decisions it examined in the agent\u2019s final answers."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T15:08:29+00:00",
+   "last_seen": "2027-01-01T15:08:29+00:00",
+   "summary": "In its review of internal research, OpenAI found that Codex mentioned just under half of the more consequential research design decisions it examined in the agent\u2019s final answers.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "e2d52cd2d0",
+   "title": "Prediction market mania: Where do they go from here?",
+   "date": "2027-01-01T15:01:02+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "Prediction market mania: Where do they go from here?",
+     "url": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
+     "date": "2027-01-01T15:01:02+00:00",
+     "summary": "Prediction markets drew record trading activity and investor backing in 2026, but regulatory disputes and liquidity gaps linger into 2027."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T15:01:02+00:00",
+   "last_seen": "2027-01-01T15:01:02+00:00",
+   "summary": "Prediction markets drew record trading activity and investor backing in 2026, but regulatory disputes and liquidity gaps linger into 2027.",
+   "tags": [
+    "defi"
+   ]
+  },
+  {
+   "id": "76ef14857e",
+   "title": "Romania Gives ASF Crypto Licensing Powers Under MiCA",
+   "date": "2027-01-01T14:59:51+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Romania Gives ASF Crypto Licensing Powers Under MiCA",
+     "url": "https://thedefiant.io/news/regulation/romania-gives-asf-crypto-licensing-powers-under-mica",
+     "date": "2027-01-01T14:59:51+00:00",
+     "summary": "The emergency ordinance took effect Dec. 31. Some administrative sanctions and new criminal penalties take effect 30 days after publication."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T14:59:51+00:00",
+   "last_seen": "2027-01-01T14:59:51+00:00",
+   "summary": "The emergency ordinance took effect Dec. 31. Some administrative sanctions and new criminal penalties take effect 30 days after publication.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "3fd3c9f622",
+   "title": "Yann LeCun Cites Research Constraints in Meta Exit",
+   "date": "2027-01-01T14:51:11+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Yann LeCun Cites Research Constraints in Meta Exit",
+     "url": "https://thedefiant.io/frontier/ai/yann-lecun-cites-research-constraints-in-meta-exit",
+     "date": "2027-01-01T14:51:11+00:00",
+     "summary": "Meta\u2019s former chief AI scientist says its research lab moved to disband a robotics group and put limits on publishing and open-source releases."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T14:51:11+00:00",
+   "last_seen": "2027-01-01T14:51:11+00:00",
+   "summary": "Meta\u2019s former chief AI scientist says its research lab moved to disband a robotics group and put limits on publishing and open-source releases.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "046da9f5be",
+   "title": "The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money",
+   "date": "2027-01-01T14:30:06+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money",
+     "url": "https://cryptoslate.com/the-feature-that-helped-tornado-cash-users-beat-us-sanctions-now-leaves-them-to-move-their-own-money/",
+     "date": "2027-01-01T14:30:06+00:00",
+     "summary": "Justin Drake urged users to withdraw. The developers who gave up control of the Ethereum pools cannot upgrade them or move deposits for everyone. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T14:30:06+00:00",
+   "last_seen": "2027-01-01T14:30:06+00:00",
+   "summary": "Justin Drake urged users to withdraw. The developers who gave up control of the Ethereum pools cannot upgrade them or move deposits for everyone. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "f8cba044e1",
+   "title": "Washington Requires Hourly AI Companion Notices for Minors",
+   "date": "2027-01-01T14:16:20+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Washington Requires Hourly AI Companion Notices for Minors",
+     "url": "https://thedefiant.io/frontier/regulation/washington-requires-hourly-ai-companion-notices-for-minors",
+     "date": "2027-01-01T14:16:20+00:00",
+     "summary": "The law also requires operators to take reasonable steps to prevent bots from claiming to be human, even when users ask."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T14:16:20+00:00",
+   "last_seen": "2027-01-01T14:16:20+00:00",
+   "summary": "The law also requires operators to take reasonable steps to prevent bots from claiming to be human, even when users ask.",
+   "tags": [
+    "ai",
+    "regulation"
+   ]
+  },
+  {
+   "id": "774cf6c49a",
+   "title": "California\u2019s AI Workplace Surveillance Limits Take Effect",
+   "date": "2027-01-01T14:01:37+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "California\u2019s AI Workplace Surveillance Limits Take Effect",
+     "url": "https://thedefiant.io/frontier/regulation/california-s-ai-workplace-surveillance-limits-take-effect",
+     "date": "2027-01-01T14:01:37+00:00",
+     "summary": "The law restricts employers\u2019 use of AI-enabled workplace surveillance tools to infer employees\u2019 emotions or collect neural data. The scope of its safety exception is unsettled."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T14:01:37+00:00",
+   "last_seen": "2027-01-01T14:01:37+00:00",
+   "summary": "The law restricts employers\u2019 use of AI-enabled workplace surveillance tools to infer employees\u2019 emotions or collect neural data. The scope of its safety exception is unsettled.",
+   "tags": [
+    "ai",
+    "regulation"
+   ]
+  },
+  {
+   "id": "191c17582d",
+   "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+   "date": "2027-01-01T14:01:03+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+     "url": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+     "date": "2027-01-01T14:01:03+00:00",
+     "summary": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T14:01:03+00:00",
+   "last_seen": "2027-01-01T14:01:03+00:00",
+   "summary": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.",
+   "tags": [
+    "bitcoin",
+    "macro"
+   ]
+  },
+  {
+   "id": "353c8755ae",
+   "title": "Polymarket Reports Deposit and Withdrawal Disruptions",
+   "date": "2027-01-01T13:57:36+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Polymarket Reports Deposit and Withdrawal Disruptions",
+     "url": "https://thedefiant.io/news/cefi/polymarket-reports-deposit-and-withdrawal-disruptions",
+     "date": "2027-01-01T13:57:36+00:00",
+     "summary": "SOL and CASH deposits on Solana and deposits from Tron and HyperEVM were unavailable while Polymarket worked on a fix."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T13:57:36+00:00",
+   "last_seen": "2027-01-01T13:57:36+00:00",
+   "summary": "SOL and CASH deposits on Solana and deposits from Tron and HyperEVM were unavailable while Polymarket worked on a fix.",
+   "tags": [
+    "solana"
+   ]
+  },
+  {
+   "id": "a86ced807c",
+   "title": "Circle Test: AI Agents Scored Higher With USDC Budgets and Purchasing Tools",
+   "date": "2027-01-01T13:56:20+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Circle Test: AI Agents Scored Higher With USDC Budgets and Purchasing Tools",
+     "url": "https://thedefiant.io/frontier/ai/circle-test-ai-agents-scored-higher-with-usdc-budgets-and-purchasing-tools",
+     "date": "2027-01-01T13:56:20+00:00",
+     "summary": "Model inference and agent-purchased services cost 4.6 cents more per task on average in the funded setup. The test did not isolate the effect of paid data."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T13:56:20+00:00",
+   "last_seen": "2027-01-01T13:56:20+00:00",
+   "summary": "Model inference and agent-purchased services cost 4.6 cents more per task on average in the funded setup. The test did not isolate the effect of paid data.",
+   "tags": [
+    "ai",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "820284dc57",
+   "title": "Bitcoin Core 32.2 Fixes Multisig Transaction Exports",
+   "date": "2027-01-01T13:42:44+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Bitcoin Core 32.2 Fixes Multisig Transaction Exports",
+     "url": "https://thedefiant.io/news/infrastructure/bitcoin-core-32-2-fixes-multisig-transaction-exports",
+     "date": "2027-01-01T13:42:44+00:00",
+     "summary": "The desktop wallet again exports transaction signing files in the older format. External signing software still needs to read the newer format."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T13:42:44+00:00",
+   "last_seen": "2027-01-01T13:42:44+00:00",
+   "summary": "The desktop wallet again exports transaction signing files in the older format. External signing software still needs to read the newer format.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "694eb52aa6",
+   "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+   "date": "2027-01-01T13:33:03+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+     "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2027-01-01T13:33:03+00:00",
+     "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin\u2019s price fell more than 43%."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T13:33:03+00:00",
+   "last_seen": "2027-01-01T13:33:03+00:00",
+   "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin\u2019s price fell more than 43%.",
+   "tags": [
+    "bitcoin",
+    "etfs",
+    "markets"
+   ]
+  },
+  {
+   "id": "8db7ab599f",
+   "title": "Bitcoin Core fixes a bug that could leave a multisig payment one signature short",
+   "date": "2027-01-01T13:30:26+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Bitcoin Core fixes a bug that could leave a multisig payment one signature short",
+     "url": "https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/",
+     "date": "2027-01-01T13:30:26+00:00",
+     "summary": "The desktop wallet again creates files older co-signers can open. External signing software still needs to read the newer format. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T13:30:26+00:00",
+   "last_seen": "2027-01-01T13:30:26+00:00",
+   "summary": "The desktop wallet again creates files older co-signers can open. External signing software still needs to read the newer format. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "d5c666ea1e",
+   "title": "Ohio Signs Law to Limit Data Center Power Cost Shifts",
+   "date": "2027-01-01T13:11:09+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Ohio Signs Law to Limit Data Center Power Cost Shifts",
+     "url": "https://thedefiant.io/frontier/regulation/ohio-signs-law-to-limit-data-center-power-cost-shifts",
+     "date": "2027-01-01T13:11:09+00:00",
+     "summary": "The law signed Dec. 31 also requires certain large new data centers to use qualifying power sources to offset what they draw from the grid."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T13:11:09+00:00",
+   "last_seen": "2027-01-01T13:11:09+00:00",
+   "summary": "The law signed Dec. 31 also requires certain large new data centers to use qualifying power sources to offset what they draw from the grid.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "6cfd1d956f",
+   "title": "Wall Street got Bitcoin wrong in 2026 and is already making predictions for 2027",
+   "date": "2027-01-01T12:30:23+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Wall Street got Bitcoin wrong in 2026 and is already making predictions for 2027",
+     "url": "https://cryptoslate.com/wall-street-got-bitcoin-wrong-in-2026-and-is-already-making-predictions-for-2027/",
+     "date": "2027-01-01T12:30:23+00:00",
+     "summary": "Almost all crypto companies and asset managers entered 2026 arguing that Bitcoin had outgrown its four-year cycle and could reach a new all-time high during the year. Needless to say, Bitcoin moved the other way, and prices fell to their lowest levels in almost three years...."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T12:30:23+00:00",
+   "last_seen": "2027-01-01T12:30:23+00:00",
+   "summary": "Almost all crypto companies and asset managers entered 2026 arguing that Bitcoin had outgrown its four-year cycle and could reach a new all-time high during the year. Needless to say, Bitcoin moved the other way, and prices fell to their lowest levels in almost three years....",
+   "tags": [
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "7bf638bb33",
+   "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+   "date": "2027-01-01T12:20:41+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+     "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2027-01-01T12:20:41+00:00",
+     "summary": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T12:20:41+00:00",
+   "last_seen": "2027-01-01T12:20:41+00:00",
+   "summary": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "036a4901e1",
+   "title": "Polymarket International\u2019s Tracked TVL Falls 28% at Year-End",
+   "date": "2027-01-01T12:18:58+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Polymarket International\u2019s Tracked TVL Falls 28% at Year-End",
+     "url": "https://thedefiant.io/news/defi/polymarket-international-s-tracked-tvl-falls-28-at-year-end",
+     "date": "2027-01-01T12:18:58+00:00",
+     "summary": "DefiLlama tracks collateral held in market contracts, not the money traders have available to place new bets."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T12:18:58+00:00",
+   "last_seen": "2027-01-01T12:18:58+00:00",
+   "summary": "DefiLlama tracks collateral held in market contracts, not the money traders have available to place new bets.",
+   "tags": []
+  },
+  {
+   "id": "0b951ebe97",
+   "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+   "date": "2027-01-01T11:43:13+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+     "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2027-01-01T11:43:13+00:00",
+     "summary": "Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T11:43:13+00:00",
+   "last_seen": "2027-01-01T11:43:13+00:00",
+   "summary": "Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident.",
+   "tags": [
+    "security"
+   ]
+  },
   {
    "id": "d0929506a5",
    "title": "Seoul Police Probe Bithumb\u2019s Crypto Lending, Reports Say",

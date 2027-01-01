@@ -1,6 +1,302 @@
 {
- "updated": "2027-01-01T02:51:25.540727+00:00",
+ "updated": "2027-01-01T11:24:31.252737+00:00",
  "events": [
+  {
+   "id": "d0929506a5",
+   "title": "Seoul Police Probe Bithumb\u2019s Crypto Lending, Reports Say",
+   "date": "2027-01-01T10:47:08+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Seoul Police Probe Bithumb\u2019s Crypto Lending, Reports Say",
+     "url": "https://thedefiant.io/news/cefi/seoul-police-probe-bithumb-s-crypto-lending-reports-say",
+     "date": "2027-01-01T10:47:08+00:00",
+     "summary": "Investigators have questioned officials from the exchange and a partner company over who actually supplied and controlled the loans, South Korean media reported."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T10:47:08+00:00",
+   "last_seen": "2027-01-01T10:47:08+00:00",
+   "summary": "Investigators have questioned officials from the exchange and a partner company over who actually supplied and controlled the loans, South Korean media reported.",
+   "tags": [
+    "defi",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "bf5cd7ed76",
+   "title": "California\u2019s Ban on AI Companion Toys Takes Effect",
+   "date": "2027-01-01T10:46:50+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "California\u2019s Ban on AI Companion Toys Takes Effect",
+     "url": "https://thedefiant.io/frontier/regulation/california-s-ban-on-ai-companion-toys-takes-effect",
+     "date": "2027-01-01T10:46:50+00:00",
+     "summary": "The four-year moratorium bars manufacturing as well as sales of physical toys for children under 16 that include AI companion chatbots."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T10:46:50+00:00",
+   "last_seen": "2027-01-01T10:46:50+00:00",
+   "summary": "The four-year moratorium bars manufacturing as well as sales of physical toys for children under 16 that include AI companion chatbots.",
+   "tags": [
+    "ai",
+    "regulation"
+   ]
+  },
+  {
+   "id": "2a196d1323",
+   "title": "Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift",
+   "date": "2027-01-01T09:42:21+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift",
+     "url": "https://thedefiant.io/frontier/ai/anthropic-says-it-mistakenly-sent-claude-chat-titles-to-sift",
+     "date": "2027-01-01T09:42:21+00:00",
+     "summary": "Team and Enterprise users were among those affected by Claude title sharing on the web and desktop from June 2024 to December 2026."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T09:42:21+00:00",
+   "last_seen": "2027-01-01T09:42:21+00:00",
+   "summary": "Team and Enterprise users were among those affected by Claude title sharing on the web and desktop from June 2024 to December 2026.",
+   "tags": []
+  },
+  {
+   "id": "d1c2d55181",
+   "title": "Chip Surge Lifts South Korean Exports to $141.3 Billion",
+   "date": "2027-01-01T09:41:11+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Chip Surge Lifts South Korean Exports to $141.3 Billion",
+     "url": "https://thedefiant.io/frontier/technology/chip-surge-lifts-south-korean-exports-to-141-3-billion",
+     "date": "2027-01-01T09:41:11+00:00",
+     "summary": "Semiconductors accounted for about three-quarters of the year-over-year gain. The trade ministry cited AI demand, high contract prices and a concentration of chip shipments at year-end."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T09:41:11+00:00",
+   "last_seen": "2027-01-01T09:41:11+00:00",
+   "summary": "Semiconductors accounted for about three-quarters of the year-over-year gain. The trade ministry cited AI demand, high contract prices and a concentration of chip shipments at year-end.",
+   "tags": [
+    "ai",
+    "markets"
+   ]
+  },
+  {
+   "id": "d7c3b9ed53",
+   "title": "Relay Pauses Crosschain Service Amid Suspected Exploit",
+   "date": "2027-01-01T08:59:11+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Relay Pauses Crosschain Service Amid Suspected Exploit",
+     "url": "https://thedefiant.io/news/hacks/relay-pauses-crosschain-service-amid-suspected-exploit",
+     "date": "2027-01-01T08:59:11+00:00",
+     "summary": "Onchain investigator ZachXBT estimated that about $10.9 million was involved. Relay gave no timeline for restoring service."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T08:59:11+00:00",
+   "last_seen": "2027-01-01T08:59:11+00:00",
+   "summary": "Onchain investigator ZachXBT estimated that about $10.9 million was involved. Relay gave no timeline for restoring service.",
+   "tags": [
+    "security"
+   ]
+  },
+  {
+   "id": "c1b1276b5d",
+   "title": "XRP ETF investors face a cost that even a doubling in price cannot erase",
+   "date": "2027-01-01T08:30:20+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "XRP ETF investors face a cost that even a doubling in price cannot erase",
+     "url": "https://cryptoslate.com/why-your-xrp-etf-holds-less-xrp-every-year/",
+     "date": "2027-01-01T08:30:20+00:00",
+     "summary": "Someone who started 2026 with 1,000 shares in Grayscale&#039;s XRP ETF had about 40 fewer XRP backing those shares by the end of September, even if they hadn&#039;t sold a single one. It&#039;s a small enough expense to get lost in an afternoon&#039;s trading, and it&#039;s also..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T08:30:20+00:00",
+   "last_seen": "2027-01-01T08:30:20+00:00",
+   "summary": "Someone who started 2026 with 1,000 shares in Grayscale&#039;s XRP ETF had about 40 fewer XRP backing those shares by the end of September, even if they hadn&#039;t sold a single one. It&#039;s a small enough expense to get lost in an afternoon&#039;s trading, and it&#039;s also...",
+   "tags": [
+    "etfs",
+    "markets"
+   ]
+  },
+  {
+   "id": "330d1cc263",
+   "title": "China\u2019s Draft AI Law Would Let Beijing Counter Foreign Curbs",
+   "date": "2027-01-01T08:09:59+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "China\u2019s Draft AI Law Would Let Beijing Counter Foreign Curbs",
+     "url": "https://thedefiant.io/frontier/regulation/china-s-draft-ai-law-would-let-beijing-counter-foreign-curbs",
+     "date": "2027-01-01T08:09:59+00:00",
+     "summary": "The bill, released for public comment after a first review that began Dec. 28, spells out when Chinese agencies could respond to discriminatory restrictions on AI."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T08:09:59+00:00",
+   "last_seen": "2027-01-01T08:09:59+00:00",
+   "summary": "The bill, released for public comment after a first review that began Dec. 28, spells out when Chinese agencies could respond to discriminatory restrictions on AI.",
+   "tags": [
+    "ai",
+    "regulation"
+   ]
+  },
+  {
+   "id": "67272d8b22",
+   "title": "Coinbase\u2019s Bitcoin Discount Wasn\u2019t Unbroken at Daily Opens",
+   "date": "2027-01-01T07:27:09+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Coinbase\u2019s Bitcoin Discount Wasn\u2019t Unbroken at Daily Opens",
+     "url": "https://thedefiant.io/news/markets/coinbase-s-bitcoin-discount-wasn-t-unbroken-at-daily-opens",
+     "date": "2027-01-01T07:27:09+00:00",
+     "summary": "Exchange data show a 0.14% discount to Binance at the Jan. 1 open, but little difference once both prices are expressed in dollars."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T07:27:09+00:00",
+   "last_seen": "2027-01-01T07:27:09+00:00",
+   "summary": "Exchange data show a 0.14% discount to Binance at the Jan. 1 open, but little difference once both prices are expressed in dollars.",
+   "tags": [
+    "bitcoin",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "3cc89b8de9",
+   "title": "Washington Judge Fines Kalshi $120,000 a Day for Contempt",
+   "date": "2027-01-01T07:11:04+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Washington Judge Fines Kalshi $120,000 a Day for Contempt",
+     "url": "https://thedefiant.io/news/regulation/washington-judge-fines-kalshi-120-000-a-day-for-contempt",
+     "date": "2027-01-01T07:11:04+00:00",
+     "summary": "The daily fines date back to Nov. 5 and could be cut in half if the state and court approve Kalshi\u2019s compliance by Jan. 19."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T07:11:04+00:00",
+   "last_seen": "2027-01-01T07:11:04+00:00",
+   "summary": "The daily fines date back to Nov. 5 and could be cut in half if the state and court approve Kalshi\u2019s compliance by Jan. 19.",
+   "tags": [
+    "legal"
+   ]
+  },
+  {
+   "id": "da95c5cbdd",
+   "title": "Australia\u2019s Bitcoin Tax Change: When Valuations Matter",
+   "date": "2027-01-01T07:07:13+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Australia\u2019s Bitcoin Tax Change: When Valuations Matter",
+     "url": "https://thedefiant.io/news/regulation/australia-s-bitcoin-tax-change-when-valuations-matter",
+     "date": "2027-01-01T07:07:13+00:00",
+     "summary": "The 50% capital gains tax discount can still apply to eligible gains through June 30, 2027, even if investors sell later."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T07:07:13+00:00",
+   "last_seen": "2027-01-01T07:07:13+00:00",
+   "summary": "The 50% capital gains tax discount can still apply to eligible gains through June 30, 2027, even if investors sell later.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "b7ad881445",
+   "title": "Crypto Tax Reporting Rules Take Effect in Hong Kong, Canada and Singapore",
+   "date": "2027-01-01T07:04:36+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Crypto Tax Reporting Rules Take Effect in Hong Kong, Canada and Singapore",
+     "url": "https://thedefiant.io/converge/regulation/crypto-tax-reporting-rules-take-effect-in-hong-kong-canada-and-singapore",
+     "date": "2027-01-01T07:04:36+00:00",
+     "summary": "Covered platforms must collect tax-residency details and track transactions now. The first filings are scheduled for 2028."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T07:04:36+00:00",
+   "last_seen": "2027-01-01T07:04:36+00:00",
+   "summary": "Covered platforms must collect tax-residency details and track transactions now. The first filings are scheduled for 2028.",
+   "tags": []
+  },
+  {
+   "id": "f557525c47",
+   "title": "Brasil Bitcoin Pledges No Customer Losses After Breach",
+   "date": "2027-01-01T06:57:28+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Brasil Bitcoin Pledges No Customer Losses After Breach",
+     "url": "https://thedefiant.io/news/hacks/brasil-bitcoin-pledges-no-customer-losses-after-breach",
+     "date": "2027-01-01T06:57:28+00:00",
+     "summary": "The Brazilian crypto exchange said in its Dec. 31 update that repairs had begun but gave no date for customers to regain access."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T06:57:28+00:00",
+   "last_seen": "2027-01-01T06:57:28+00:00",
+   "summary": "The Brazilian crypto exchange said in its Dec. 31 update that repairs had begun but gave no date for customers to regain access.",
+   "tags": [
+    "bitcoin",
+    "exchanges",
+    "security"
+   ]
+  },
+  {
+   "id": "f2c79c6241",
+   "title": "Ghana Sets 70% Cold Storage Floor for Crypto Custody",
+   "date": "2027-01-01T06:49:57+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Ghana Sets 70% Cold Storage Floor for Crypto Custody",
+     "url": "https://thedefiant.io/converge/regulation/ghana-sets-70-cold-storage-floor-for-crypto-custody",
+     "date": "2027-01-01T06:49:57+00:00",
+     "summary": "The rules took effect Dec. 31. Firms must also hold at least as much as they owe clients, in the same crypto asset or currency."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T06:49:57+00:00",
+   "last_seen": "2027-01-01T06:49:57+00:00",
+   "summary": "The rules took effect Dec. 31. Firms must also hold at least as much as they owe clients, in the same crypto asset or currency.",
+   "tags": []
+  },
+  {
+   "id": "a12597d25f",
+   "title": "AI Labs Enlist Outside Auditors Under White House Pact",
+   "date": "2027-01-01T05:12:02+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "AI Labs Enlist Outside Auditors Under White House Pact",
+     "url": "https://thedefiant.io/frontier/ai/ai-labs-enlist-outside-auditors-under-white-house-pact",
+     "date": "2027-01-01T05:12:02+00:00",
+     "summary": "The voluntary accord calls for reviewers to test whether labs\u2019 safeguards work. It does not require them to publish their findings."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T05:12:02+00:00",
+   "last_seen": "2027-01-01T05:12:02+00:00",
+   "summary": "The voluntary accord calls for reviewers to test whether labs\u2019 safeguards work. It does not require them to publish their findings.",
+   "tags": [
+    "ai"
+   ]
+  },
   {
    "id": "440fc664f9",
    "title": "New York eases stablecoin listing restrictions that have been in place since 2023",

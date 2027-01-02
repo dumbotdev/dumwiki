@@ -1,6 +1,202 @@
 {
- "updated": "2027-01-01T20:01:00.701564+00:00",
+ "updated": "2027-01-02T01:16:39.189616+00:00",
  "events": [
+  {
+   "id": "c5c076c040",
+   "title": "California\u2019s Age-Bracket Rules for Apps Take Effect",
+   "date": "2027-01-02T00:54:18+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "California\u2019s Age-Bracket Rules for Apps Take Effect",
+     "url": "https://thedefiant.io/frontier/regulation/california-s-age-bracket-rules-for-apps-take-effect",
+     "date": "2027-01-02T00:54:18+00:00",
+     "summary": "Covered providers must require account holders to enter age information at setup. The signal sent to app developers gives an age range, not a birth date."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T00:54:18+00:00",
+   "last_seen": "2027-01-02T00:54:18+00:00",
+   "summary": "Covered providers must require account holders to enter age information at setup. The signal sent to app developers gives an age range, not a birth date.",
+   "tags": []
+  },
+  {
+   "id": "ecc2b87647",
+   "title": "ENSv2 Handles New .eth Registrations on Ethereum",
+   "date": "2027-01-02T00:00:06+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "ENSv2 Handles New .eth Registrations on Ethereum",
+     "url": "https://thedefiant.io/news/nfts-and-web3/ensv2-handles-new-eth-registrations-on-ethereum",
+     "date": "2027-01-02T00:00:06+00:00",
+     "summary": "Migration is optional for names reserved in v2. Holders can renew those names through the 28-day grace period after the reservation expires."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T00:00:06+00:00",
+   "last_seen": "2027-01-02T00:00:06+00:00",
+   "summary": "Migration is optional for names reserved in v2. Holders can renew those names through the 28-day grace period after the reservation expires.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "69ee2dd44b",
+   "title": "Relay Puts Losses at About $12 Million After Bridge Incident",
+   "date": "2027-01-01T23:35:31+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Relay Puts Losses at About $12 Million After Bridge Incident",
+     "url": "https://thedefiant.io/news/hacks/relay-puts-losses-at-about-12-million-after-bridge-incident",
+     "date": "2027-01-01T23:35:31+00:00",
+     "summary": "The cross-chain service said most of the loss came from funds used to fill swaps. It restored service on all but three networks Friday."
+    },
+    {
+     "source": "The Defiant",
+     "title": "Relay Bridge Estimates $12 Million Loss in Security Incident",
+     "url": "https://thedefiant.io/news/hacks/relay-bridge-estimates-12-million-loss-in-security-incident",
+     "date": "2027-01-01T23:41:13+00:00",
+     "summary": "Relay paused transfers on all supported chains Friday and restored service on most by the afternoon. Binance Wallet suspended its Relay route."
+    }
+   ],
+   "score": 11,
+   "first_seen": "2027-01-01T23:35:31+00:00",
+   "last_seen": "2027-01-01T23:41:13+00:00",
+   "summary": "Relay paused transfers on all supported chains Friday and restored service on most by the afternoon. Binance Wallet suspended its Relay route.",
+   "tags": [
+    "exchanges"
+   ]
+  },
+  {
+   "id": "6a5330588c",
+   "title": "South Korea\u2019s landmark crypto bill stuck in limbo over two major sticking points",
+   "date": "2027-01-01T23:01:02+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "South Korea\u2019s landmark crypto bill stuck in limbo over two major sticking points",
+     "url": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+     "date": "2027-01-01T23:01:02+00:00",
+     "summary": "One analyst told The Block she is \"cautiously pessimistic\" on the bill's future, viewing it as unlikely to become operational in 2027."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T23:01:02+00:00",
+   "last_seen": "2027-01-01T23:01:02+00:00",
+   "summary": "One analyst told The Block she is \"cautiously pessimistic\" on the bill's future, viewing it as unlikely to become operational in 2027.",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "6aa9d93494",
+   "title": "Bitcoin Falls Below $48,000 as Ether and Solana Slide",
+   "date": "2027-01-01T21:31:24+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Bitcoin Falls Below $48,000 as Ether and Solana Slide",
+     "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-as-ether-and-solana-slide",
+     "date": "2027-01-01T21:31:24+00:00",
+     "summary": "Liquidation tracker Undertow reported $35.3 million in forced closures of bitcoin positions on Binance and Bybit in 15 minutes, nearly all of them bets on higher prices by dollar value."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T21:31:24+00:00",
+   "last_seen": "2027-01-01T21:31:24+00:00",
+   "summary": "Liquidation tracker Undertow reported $35.3 million in forced closures of bitcoin positions on Binance and Bybit in 15 minutes, nearly all of them bets on higher prices by dollar value.",
+   "tags": [
+    "bitcoin",
+    "ethereum",
+    "exchanges",
+    "markets",
+    "solana"
+   ]
+  },
+  {
+   "id": "20cf5b3b1c",
+   "title": "Plaud Says Intruder Accessed Customer Voice Recordings",
+   "date": "2027-01-01T21:21:33+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Plaud Says Intruder Accessed Customer Voice Recordings",
+     "url": "https://thedefiant.io/frontier/ai/plaud-says-intruder-accessed-customer-voice-recordings",
+     "date": "2027-01-01T21:21:33+00:00",
+     "summary": "The AI recorder maker is emailing customers in stages and expects to provide file details in its app to customers whose workspaces were affected."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T21:21:33+00:00",
+   "last_seen": "2027-01-01T21:21:33+00:00",
+   "summary": "The AI recorder maker is emailing customers in stages and expects to provide file details in its app to customers whose workspaces were affected.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "bc4533a6a8",
+   "title": "Why an old Ethereum deposit file could cost a new validator its entire stake",
+   "date": "2027-01-01T20:30:32+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Why an old Ethereum deposit file could cost a new validator its entire stake",
+     "url": "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/",
+     "date": "2027-01-01T20:30:32+00:00",
+     "summary": "The proposed rule would skip pending deposits for new validators using 0x00 credentials, even if Ethereum already confirmed the transfer. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T20:30:32+00:00",
+   "last_seen": "2027-01-01T20:30:32+00:00",
+   "summary": "The proposed rule would skip pending deposits for new validators using 0x00 credentials, even if Ethereum already confirmed the transfer. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "a8c485ff43",
+   "title": "China Targets Crypto Transfers Tied to Cross-Border Gambling",
+   "date": "2027-01-01T20:21:24+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "China Targets Crypto Transfers Tied to Cross-Border Gambling",
+     "url": "https://thedefiant.io/news/regulation/china-targets-crypto-transfers-tied-to-cross-border-gambling",
+     "date": "2027-01-01T20:21:24+00:00",
+     "summary": "Banks and nonbank payment providers must monitor for suspicious activity tied to overseas gambling and restrict or suspend services when the risk warrants it."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T20:21:24+00:00",
+   "last_seen": "2027-01-01T20:21:24+00:00",
+   "summary": "Banks and nonbank payment providers must monitor for suspicious activity tied to overseas gambling and restrict or suspend services when the risk warrants it.",
+   "tags": []
+  },
+  {
+   "id": "b99f52007b",
+   "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+   "date": "2027-01-01T20:04:02+00:00",
+   "mentions": [
+    {
+     "source": "The Block",
+     "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+     "url": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
+     "date": "2027-01-01T20:04:02+00:00",
+     "summary": "A look back at the year in crypto VC, liquid funds, and more, through 25 editions of The Funding newsletter."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-01T20:04:02+00:00",
+   "last_seen": "2027-01-01T20:04:02+00:00",
+   "summary": "A look back at the year in crypto VC, liquid funds, and more, through 25 editions of The Funding newsletter.",
+   "tags": [
+    "funding"
+   ]
+  },
   {
    "id": "b6f8c5f72e",
    "title": "Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout",
@@ -628,11 +824,18 @@
      "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "date": "2027-01-01T13:33:03+00:00",
      "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin\u2019s price fell more than 43%."
+    },
+    {
+     "source": "The Defiant",
+     "title": "US Spot Bitcoin ETFs Post First Year of Net Outflows",
+     "url": "https://thedefiant.io/news/markets/us-spot-bitcoin-etfs-post-first-year-of-net-outflows",
+     "date": "2027-01-01T20:51:10+00:00",
+     "summary": "The funds saw $7.29 billion in net outflows in 2026 after taking in more than $56 billion in their first two years."
     }
    ],
-   "score": 10,
+   "score": 20,
    "first_seen": "2027-01-01T13:33:03+00:00",
-   "last_seen": "2027-01-01T13:33:03+00:00",
+   "last_seen": "2027-01-01T20:51:10+00:00",
    "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin\u2019s price fell more than 43%.",
    "tags": [
     "bitcoin",

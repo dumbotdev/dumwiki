@@ -1,6 +1,673 @@
 {
- "updated": "2027-01-02T07:54:21.938937+00:00",
+ "updated": "2027-01-02T15:28:40.793008+00:00",
  "events": [
+  {
+   "id": "6b76ea40c2",
+   "title": "DDR4 and DDR5 Memory Chip Spot Prices Slide at Year-End",
+   "date": "2027-01-02T15:24:30+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "DDR4 and DDR5 Memory Chip Spot Prices Slide at Year-End",
+     "url": "https://thedefiant.io/frontier/technology/ddr4-and-ddr5-memory-chip-spot-prices-slide-at-year-end",
+     "date": "2027-01-02T15:24:30+00:00",
+     "summary": "DDRWatcher\u2019s chip benchmarks fell more than 16% over four weeks, while TrendForce said PC memory contract prices were largely flat in December."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T15:24:30+00:00",
+   "last_seen": "2027-01-02T15:24:30+00:00",
+   "summary": "DDRWatcher\u2019s chip benchmarks fell more than 16% over four weeks, while TrendForce said PC memory contract prices were largely flat in December.",
+   "tags": []
+  },
+  {
+   "id": "3d79383d4e",
+   "title": "Tesla Reports Record Quarterly and Annual Deliveries",
+   "date": "2027-01-02T14:55:00+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Tesla Reports Record Quarterly and Annual Deliveries",
+     "url": "https://thedefiant.io/frontier/markets/tesla-reports-record-quarterly-and-annual-deliveries",
+     "date": "2027-01-02T14:55:00+00:00",
+     "summary": "Tesla\u2019s reported fourth-quarter total beat its analyst consensus by about 6%, and its reported full-year total was up about 12% from 2025."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T14:55:00+00:00",
+   "last_seen": "2027-01-02T14:55:00+00:00",
+   "summary": "Tesla\u2019s reported fourth-quarter total beat its analyst consensus by about 6%, and its reported full-year total was up about 12% from 2025.",
+   "tags": []
+  },
+  {
+   "id": "87a572997c",
+   "title": "Grok 5 Beta Rollout Reaches More Ultra Subscribers",
+   "date": "2027-01-02T14:50:57+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Grok 5 Beta Rollout Reaches More Ultra Subscribers",
+     "url": "https://thedefiant.io/frontier/ai/grok-5-beta-rollout-reaches-more-ultra-subscribers",
+     "date": "2027-01-02T14:50:57+00:00",
+     "summary": "SpaceX is also bringing in more beta applicants. Some users on the $200-a-month Ultra plan said they were still waiting."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T14:50:57+00:00",
+   "last_seen": "2027-01-02T14:50:57+00:00",
+   "summary": "SpaceX is also bringing in more beta applicants. Some users on the $200-a-month Ultra plan said they were still waiting.",
+   "tags": []
+  },
+  {
+   "id": "85759f72cc",
+   "title": "Morpho\u2019s TVL Rose 49% as DeFi TVL Fell 46% Through Dec. 21",
+   "date": "2027-01-02T14:43:46+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Morpho\u2019s TVL Rose 49% as DeFi TVL Fell 46% Through Dec. 21",
+     "url": "https://thedefiant.io/news/defi/morpho-s-tvl-rose-49-as-defi-tvl-fell-46-through-dec-21",
+     "date": "2027-01-02T14:43:46+00:00",
+     "summary": "The gap reflects dollar values, not net deposits. Separately, Alea Research tied 62% of Morpho\u2019s third-quarter loan growth to four partner-linked channels."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T14:43:46+00:00",
+   "last_seen": "2027-01-02T14:43:46+00:00",
+   "summary": "The gap reflects dollar values, not net deposits. Separately, Alea Research tied 62% of Morpho\u2019s third-quarter loan growth to four partner-linked channels.",
+   "tags": [
+    "defi"
+   ]
+  },
+  {
+   "id": "39ab02e454",
+   "title": "Ethereum\u2019s stablecoin lead grew by $6 billion as Tron lost $3 billion in USDT",
+   "date": "2027-01-02T14:43:38+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Ethereum\u2019s stablecoin lead grew by $6 billion as Tron lost $3 billion in USDT",
+     "url": "https://cryptoslate.com/ethereums-stablecoin-lead-grew-by-6-billion-as-tron-lost-3-billion-in-usdt/",
+     "date": "2027-01-02T14:43:38+00:00",
+     "summary": "USDC supplied 53% of Ethereum\u2019s growth, while a drop in USDT accounted for almost all of Tron\u2019s decline. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T14:43:38+00:00",
+   "last_seen": "2027-01-02T14:43:38+00:00",
+   "summary": "USDC supplied 53% of Ethereum\u2019s growth, while a drop in USDT accounted for almost all of Tron\u2019s decline. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "ethereum",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "934c5a4b4e",
+   "title": "Tracked Crypto ATMs Fell 31% Globally by Dec. 1, 2026",
+   "date": "2027-01-02T14:13:24+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Tracked Crypto ATMs Fell 31% Globally by Dec. 1, 2026",
+     "url": "https://thedefiant.io/news/blockchains/tracked-crypto-atms-fell-31-globally-by-dec-1-2026",
+     "date": "2027-01-02T14:13:24+00:00",
+     "summary": "Most of the decline came in May, when Bitcoin Depot entered Chapter 11 and said its kiosk network was already offline."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T14:13:24+00:00",
+   "last_seen": "2027-01-02T14:13:24+00:00",
+   "summary": "Most of the decline came in May, when Bitcoin Depot entered Chapter 11 and said its kiosk network was already offline.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "9485fa1f79",
+   "title": "Is AI Progress Actually Slowing Down? The Year's Biggest Tech Debate, Explained",
+   "date": "2027-01-02T14:01:03+00:00",
+   "mentions": [
+    {
+     "source": "Decrypt",
+     "title": "Is AI Progress Actually Slowing Down? The Year's Biggest Tech Debate, Explained",
+     "url": "https://decrypt.co/385849/ai-progress-slowing-down-biggest-tech-debate-explained",
+     "date": "2027-01-02T14:01:03+00:00",
+     "summary": "In 2026, \"AI is slowing down\" meant three different things: what the models can do, what investors will pay for them, and whether the labs should hit the brakes. Here's where each one stands."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T14:01:03+00:00",
+   "last_seen": "2027-01-02T14:01:03+00:00",
+   "summary": "In 2026, \"AI is slowing down\" meant three different things: what the models can do, what investors will pay for them, and whether the labs should hit the brakes. Here's where each one stands.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "f8bd080272",
+   "title": "OpenAI to Retire GPT-4o and GPT-4.1 From API on Jan. 14",
+   "date": "2027-01-02T13:48:22+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "OpenAI to Retire GPT-4o and GPT-4.1 From API on Jan. 14",
+     "url": "https://thedefiant.io/frontier/ai/openai-to-retire-gpt-4o-and-gpt-4-1-from-api-on-jan-14",
+     "date": "2027-01-02T13:48:22+00:00",
+     "summary": "The cutoff also covers both mini models and their fine-tuned versions. OpenAI recommends GPT-6 Luna as the replacement."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T13:48:22+00:00",
+   "last_seen": "2027-01-02T13:48:22+00:00",
+   "summary": "The cutoff also covers both mini models and their fine-tuned versions. OpenAI recommends GPT-6 Luna as the replacement.",
+   "tags": []
+  },
+  {
+   "id": "5af4598727",
+   "title": "Oil surges 10% in weekend trading as U.S., Israel attack Iran",
+   "date": "2027-01-02T13:47:43+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Oil surges 10% in weekend trading as U.S., Israel attack Iran",
+     "url": "https://www.coindesk.com/markets/2027/01/02/oil-surges-10-in-weekend-trading-on-hyperliquid-as-u-s-israel-attack-iran",
+     "date": "2027-01-02T13:47:43+00:00",
+     "summary": "Fresh strikes on Iran have oil perps surging, equity pers and bitcoin sliding and traders bracing for a risk-off Monday."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T13:47:43+00:00",
+   "last_seen": "2027-01-02T13:47:43+00:00",
+   "summary": "Fresh strikes on Iran have oil perps surging, equity pers and bitcoin sliding and traders bracing for a risk-off Monday.",
+   "tags": [
+    "bitcoin",
+    "security"
+   ]
+  },
+  {
+   "id": "d0e6ce2020",
+   "title": "Relay is back on most chains, but users still need new deposit addresses",
+   "date": "2027-01-02T13:43:58+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Relay is back on most chains, but users still need new deposit addresses",
+     "url": "https://cryptoslate.com/relay-is-back-on-most-chains-but-users-still-need-new-deposit-addresses/",
+     "date": "2027-01-02T13:43:58+00:00",
+     "summary": "Relay said it had restored service on some chains. Its Jan. 1 update did not confirm whether users could get new addresses yet. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T13:43:58+00:00",
+   "last_seen": "2027-01-02T13:43:58+00:00",
+   "summary": "Relay said it had restored service on some chains. Its Jan. 1 update did not confirm whether users could get new addresses yet. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": []
+  },
+  {
+   "id": "5472a21000",
+   "title": "Ethereum Raises Post-Quantum Bug Bounty Cap to $5 Million",
+   "date": "2027-01-02T13:40:42+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Ethereum Raises Post-Quantum Bug Bounty Cap to $5 Million",
+     "url": "https://thedefiant.io/news/security/ethereum-raises-post-quantum-bug-bounty-cap-to-5-million",
+     "date": "2027-01-02T13:40:42+00:00",
+     "summary": "The fivefold increase applies to a narrow set of findings and ends Jan. 7 unless Ethereum\u2019s key-registration contracts are deployed sooner."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T13:40:42+00:00",
+   "last_seen": "2027-01-02T13:40:42+00:00",
+   "summary": "The fivefold increase applies to a narrow set of findings and ends Jan. 7 unless Ethereum\u2019s key-registration contracts are deployed sooner.",
+   "tags": [
+    "ethereum",
+    "funding"
+   ]
+  },
+  {
+   "id": "5a3746b0e1",
+   "title": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction",
+   "date": "2027-01-02T13:38:00+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction",
+     "url": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2027-01-02T13:38:00+00:00",
+     "summary": "Washington\u2019s attorney general said the ruling shows that Kalshi must take Washington\u2019s laws seriously."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T13:38:00+00:00",
+   "last_seen": "2027-01-02T13:38:00+00:00",
+   "summary": "Washington\u2019s attorney general said the ruling shows that Kalshi must take Washington\u2019s laws seriously.",
+   "tags": []
+  },
+  {
+   "id": "c668bcbb20",
+   "title": "Dyalith Reports DeepSeek Run on Volta Without CUDA Libraries",
+   "date": "2027-01-02T13:23:21+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Dyalith Reports DeepSeek Run on Volta Without CUDA Libraries",
+     "url": "https://thedefiant.io/frontier/ai/dyalith-reports-deepseek-run-on-volta-without-cuda-libraries",
+     "date": "2027-01-02T13:23:21+00:00",
+     "summary": "The four-card test rig had 640 GiB of system RAM. Dyalith\u2019s fastest reported generation rate came from a coding run with heavily compressed weights."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T13:23:21+00:00",
+   "last_seen": "2027-01-02T13:23:21+00:00",
+   "summary": "The four-card test rig had 640 GiB of system RAM. Dyalith\u2019s fastest reported generation rate came from a coding run with heavily compressed weights.",
+   "tags": []
+  },
+  {
+   "id": "6b87163592",
+   "title": "Bitcoin, Ether Erase Year-End Rally in New Year Selloff",
+   "date": "2027-01-02T13:10:31+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Bitcoin, Ether Erase Year-End Rally in New Year Selloff",
+     "url": "https://thedefiant.io/news/markets/bitcoin-ether-erase-year-end-rally-in-new-year-selloff",
+     "date": "2027-01-02T13:10:31+00:00",
+     "summary": "SOL also fell more than 5% on Coinbase, while XRP posted the steepest seven-day loss of the four assets."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T13:10:31+00:00",
+   "last_seen": "2027-01-02T13:10:31+00:00",
+   "summary": "SOL also fell more than 5% on Coinbase, while XRP posted the steepest seven-day loss of the four assets.",
+   "tags": [
+    "bitcoin",
+    "ethereum",
+    "exchanges",
+    "markets",
+    "solana"
+   ]
+  },
+  {
+   "id": "ab181c2aed",
+   "title": "Zapier Urges Users to Replace Keys Pasted Into Zaps",
+   "date": "2027-01-02T12:49:26+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Zapier Urges Users to Replace Keys Pasted Into Zaps",
+     "url": "https://thedefiant.io/frontier/technology/zapier-urges-users-to-replace-keys-pasted-into-zaps",
+     "date": "2027-01-02T12:49:26+00:00",
+     "summary": "Zapier says an intruder ran queries from March 30 to July 27, 2026. The dataset included settings from paused and deleted workflows."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T12:49:26+00:00",
+   "last_seen": "2027-01-02T12:49:26+00:00",
+   "summary": "Zapier says an intruder ran queries from March 30 to July 27, 2026. The dataset included settings from paused and deleted workflows.",
+   "tags": []
+  },
+  {
+   "id": "70df94621e",
+   "title": "A Bitcoin mine could cut its power draw and still run for 41 extra days a year",
+   "date": "2027-01-02T12:43:13+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "A Bitcoin mine could cut its power draw and still run for 41 extra days a year",
+     "url": "https://cryptoslate.com/bitcoin-mining-efficiency-electricity-consumption/",
+     "date": "2027-01-02T12:43:13+00:00",
+     "summary": "When Luxor&#039;s hardware desk told CryptoSlate it had sold 10,000 used Bitcoin mining machines in the US for about $38 apiece, we wanted to know how cheap electricity had to be for the buyer to make money on them. Once we&#039;d worked that out, we started thinking about the..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T12:43:13+00:00",
+   "last_seen": "2027-01-02T12:43:13+00:00",
+   "summary": "When Luxor&#039;s hardware desk told CryptoSlate it had sold 10,000 used Bitcoin mining machines in the US for about $38 apiece, we wanted to know how cheap electricity had to be for the buyer to make money on them. Once we&#039;d worked that out, we started thinking about the...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "c815550350",
+   "title": "Trump Crypto Records in Focus Ahead of Democratic House Takeover",
+   "date": "2027-01-02T12:39:00+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Trump Crypto Records in Focus Ahead of Democratic House Takeover",
+     "url": "https://thedefiant.io/news/regulation/trump-crypto-records-in-focus-ahead-of-democratic-house-takeover",
+     "date": "2027-01-02T12:39:00+00:00",
+     "summary": "Rep. Robert Garcia\u2019s Nov. 18 letters asked Eric Trump and Donald Trump Jr. to preserve records and cited their roles at World Liberty Financial. The letters were not subpoenas."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T12:39:00+00:00",
+   "last_seen": "2027-01-02T12:39:00+00:00",
+   "summary": "Rep. Robert Garcia\u2019s Nov. 18 letters asked Eric Trump and Donald Trump Jr. to preserve records and cited their roles at World Liberty Financial. The letters were not subpoenas.",
+   "tags": []
+  },
+  {
+   "id": "5d334e4896",
+   "title": "Bitcoin and Ether Slide Amid Renewed Strikes on Iran",
+   "date": "2027-01-02T12:28:28+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Bitcoin and Ether Slide Amid Renewed Strikes on Iran",
+     "url": "https://thedefiant.io/news/markets/bitcoin-and-ether-slide-amid-renewed-strikes-on-iran",
+     "date": "2027-01-02T12:28:28+00:00",
+     "summary": "CoinAnk counted about $617 million in forced liquidations over 24 hours, mostly long positions. Bitcoin was already falling before Trump confirmed the strikes."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T12:28:28+00:00",
+   "last_seen": "2027-01-02T12:28:28+00:00",
+   "summary": "CoinAnk counted about $617 million in forced liquidations over 24 hours, mostly long positions. Bitcoin was already falling before Trump confirmed the strikes.",
+   "tags": [
+    "bitcoin",
+    "ethereum",
+    "markets"
+   ]
+  },
+  {
+   "id": "7c00f38eff",
+   "title": "Celo Led Tracked Ethereum L2s in 2026 Daily Active Addresses",
+   "date": "2027-01-02T12:10:27+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Celo Led Tracked Ethereum L2s in 2026 Daily Active Addresses",
+     "url": "https://thedefiant.io/news/blockchains/celo-led-tracked-ethereum-l2s-in-2026-daily-active-addresses",
+     "date": "2027-01-02T12:10:27+00:00",
+     "summary": "Base and Arbitrum One followed in growthepie\u2019s full-year data. The ranking counts addresses, not people."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T12:10:27+00:00",
+   "last_seen": "2027-01-02T12:10:27+00:00",
+   "summary": "Base and Arbitrum One followed in growthepie\u2019s full-year data. The ranking counts addresses, not people.",
+   "tags": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "3b30d34db5",
+   "title": "What happened to the bank bailout Satoshi immortalized in Bitcoin\u2019s first block",
+   "date": "2027-01-02T11:43:28+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "What happened to the bank bailout Satoshi immortalized in Bitcoin\u2019s first block",
+     "url": "https://cryptoslate.com/bitcoin-18-genesis-block-bailout/",
+     "date": "2027-01-02T11:43:28+00:00",
+     "summary": "Bitcoin turns 18 on Jan. 3. Britain has already sold its last shares in Royal Bank of Scotland, but the cash it got back fell about \u00a310.5 billion short of what it put in. Bitcoin was 16 when the government sold its final stake in the bank, by then called NatWest, on May 30,..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T11:43:28+00:00",
+   "last_seen": "2027-01-02T11:43:28+00:00",
+   "summary": "Bitcoin turns 18 on Jan. 3. Britain has already sold its last shares in Royal Bank of Scotland, but the cash it got back fell about \u00a310.5 billion short of what it put in. Bitcoin was 16 when the government sold its final stake in the bank, by then called NatWest, on May 30,...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "2477ef213a",
+   "title": "TON\u2019s Gram Falls to Lowest Price Since October 2021",
+   "date": "2027-01-02T11:29:25+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "TON\u2019s Gram Falls to Lowest Price Since October 2021",
+     "url": "https://thedefiant.io/news/markets/ton-s-gram-falls-to-lowest-price-since-october-2021",
+     "date": "2027-01-02T11:29:25+00:00",
+     "summary": "The former Toncoin lost about 7% over seven days, a steeper decline than bitcoin or ether."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T11:29:25+00:00",
+   "last_seen": "2027-01-02T11:29:25+00:00",
+   "summary": "The former Toncoin lost about 7% over seven days, a steeper decline than bitcoin or ether.",
+   "tags": [
+    "bitcoin",
+    "ethereum",
+    "markets"
+   ]
+  },
+  {
+   "id": "cf4dca8c07",
+   "title": "Bitwise Targets Jan. 11 for XRP ETP Retail Trading on Borsa Italiana",
+   "date": "2027-01-02T11:18:41+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Bitwise Targets Jan. 11 for XRP ETP Retail Trading on Borsa Italiana",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/bitwise-targets-jan-11-for-xrp-etp-retail-trading-on-borsa-italiana",
+     "date": "2027-01-02T11:18:41+00:00",
+     "summary": "If Borsa Italiana approves the listing, Italian investors would gain a local route to an XRP product already traded on Xetra and in Paris."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T11:18:41+00:00",
+   "last_seen": "2027-01-02T11:18:41+00:00",
+   "summary": "If Borsa Italiana approves the listing, Italian investors would gain a local route to an XRP product already traded on Xetra and in Paris.",
+   "tags": []
+  },
+  {
+   "id": "25fbdfe5eb",
+   "title": "Bitcoin fell nearly 4% as Israel announced a joint operation with the US in Iran",
+   "date": "2027-01-02T11:15:59+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Bitcoin fell nearly 4% as Israel announced a joint operation with the US in Iran",
+     "url": "https://cryptoslate.com/bitcoin-fell-nearly-4-as-israel-announced-a-joint-operation-with-the-us-in-iran/",
+     "date": "2027-01-02T11:15:59+00:00",
+     "summary": "Outstanding contracts surpassed their starting level in BTC while their value in USDT stayed below it. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T11:15:59+00:00",
+   "last_seen": "2027-01-02T11:15:59+00:00",
+   "summary": "Outstanding contracts surpassed their starting level in BTC while their value in USDT stayed below it. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "c303c7f798",
+   "title": "World Assets Raises $25.5M With WLD-Backed Loan, Token Sales",
+   "date": "2027-01-02T11:00:25+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "World Assets Raises $25.5M With WLD-Backed Loan, Token Sales",
+     "url": "https://thedefiant.io/news/tokens/world-assets-raises-25-5m-with-wld-backed-loan-token-sales",
+     "date": "2027-01-02T11:00:25+00:00",
+     "summary": "The company pledged about 116 million WLD to secure $12 million in financing. Tokens sold in three separate deals carry one-year lockups."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T11:00:25+00:00",
+   "last_seen": "2027-01-02T11:00:25+00:00",
+   "summary": "The company pledged about 116 million WLD to secure $12 million in financing. Tokens sold in three separate deals carry one-year lockups.",
+   "tags": [
+    "funding"
+   ]
+  },
+  {
+   "id": "7dc15777a1",
+   "title": "Bitcoin Ends 2026 About 35% Below Q2 Mining Cost Estimate",
+   "date": "2027-01-02T10:43:55+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Bitcoin Ends 2026 About 35% Below Q2 Mining Cost Estimate",
+     "url": "https://thedefiant.io/news/markets/bitcoin-ends-2026-about-35-below-q2-mining-cost-estimate",
+     "date": "2027-01-02T10:43:55+00:00",
+     "summary": "CoinShares\u2019 benchmark includes overhead and interest. Riot\u2019s third-quarter results show why it isn\u2019t a year-end break-even price."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T10:43:55+00:00",
+   "last_seen": "2027-01-02T10:43:55+00:00",
+   "summary": "CoinShares\u2019 benchmark includes overhead and interest. Riot\u2019s third-quarter results show why it isn\u2019t a year-end break-even price.",
+   "tags": [
+    "bitcoin",
+    "markets"
+   ]
+  },
+  {
+   "id": "ac4a2df6e0",
+   "title": "Buying Bitcoin every month in 2026 still left a $3,782 loss on $12,000",
+   "date": "2027-01-02T10:43:07+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Buying Bitcoin every month in 2026 still left a $3,782 loss on $12,000",
+     "url": "https://cryptoslate.com/what-happened-if-you-bought-bitcoin-every-month-in-2026/",
+     "date": "2027-01-02T10:43:07+00:00",
+     "summary": "Spreading $12,000 across 12 monthly Bitcoin purchases in 2026 left an investor $1,503 better off on Dec. 28 than someone who committed the entire sum on New Year&#039;s Day, though the steady buyer still ended down $3,782. On July 1, the cheapest of the 12 purchase dates, $1,000..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T10:43:07+00:00",
+   "last_seen": "2027-01-02T10:43:07+00:00",
+   "summary": "Spreading $12,000 across 12 monthly Bitcoin purchases in 2026 left an investor $1,503 better off on Dec. 28 than someone who committed the entire sum on New Year&#039;s Day, though the steady buyer still ended down $3,782. On July 1, the cheapest of the 12 purchase dates, $1,000...",
+   "tags": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "39444a341e",
+   "title": "Sharon AI\u2019s Sydney GPU Cluster Goes Live for ESDS",
+   "date": "2027-01-02T10:38:18+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Sharon AI\u2019s Sydney GPU Cluster Goes Live for ESDS",
+     "url": "https://thedefiant.io/frontier/infrastructure/sharon-ai-s-sydney-gpu-cluster-goes-live-for-esds",
+     "date": "2027-01-02T10:38:18+00:00",
+     "summary": "The cluster has 8,064 Nvidia B300 GPUs designated for production and 144 spares. ESDS says customers had already contracted for all of its capacity."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T10:38:18+00:00",
+   "last_seen": "2027-01-02T10:38:18+00:00",
+   "summary": "The cluster has 8,064 Nvidia B300 GPUs designated for production and 144 spares. ESDS says customers had already contracted for all of its capacity.",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "a0cd1544a4",
+   "title": "Compressed Qwen4-35B Runs on 8 GB M1 MacBook in Test",
+   "date": "2027-01-02T10:23:01+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Compressed Qwen4-35B Runs on 8 GB M1 MacBook in Test",
+     "url": "https://thedefiant.io/frontier/ai/compressed-qwen4-35b-runs-on-8-gb-m1-macbook-in-test",
+     "date": "2027-01-02T10:23:01+00:00",
+     "summary": "LookAtMyQuant trades RAM for disk reads. Its downloadable build takes nearly 20 GB of storage and reached 1.7 tokens a second in one M1 coding test."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T10:23:01+00:00",
+   "last_seen": "2027-01-02T10:23:01+00:00",
+   "summary": "LookAtMyQuant trades RAM for disk reads. Its downloadable build takes nearly 20 GB of storage and reached 1.7 tokens a second in one M1 coding test.",
+   "tags": []
+  },
+  {
+   "id": "eff4391efc",
+   "title": "Why two Bitcoin buyers at the same Swiss exchange can face different tax checks",
+   "date": "2027-01-02T09:43:56+00:00",
+   "mentions": [
+    {
+     "source": "CryptoSlate",
+     "title": "Why two Bitcoin buyers at the same Swiss exchange can face different tax checks",
+     "url": "https://cryptoslate.com/why-two-bitcoin-buyers-at-the-same-swiss-exchange-can-face-different-tax-checks/",
+     "date": "2027-01-02T09:43:56+00:00",
+     "summary": "An empty wallet that was ready to trade over New Year can qualify its owner for a yearlong review period. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T09:43:56+00:00",
+   "last_seen": "2027-01-02T09:43:56+00:00",
+   "summary": "An empty wallet that was ready to trade over New Year can qualify its owner for a yearlong review period. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "tags": [
+    "bitcoin",
+    "exchanges"
+   ]
+  },
+  {
+   "id": "80a929e0ad",
+   "title": "Bitmax Completes Bitcoin Exit, Taking Payment in Tether",
+   "date": "2027-01-02T09:32:58+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Bitmax Completes Bitcoin Exit, Taking Payment in Tether",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/bitmax-completes-bitcoin-exit-taking-payment-in-tether",
+     "date": "2027-01-02T09:32:58+00:00",
+     "summary": "The South Korean company received 25.07 million USDT. Its pre-sale valuation of the deal was about half the reported purchase cost."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T09:32:58+00:00",
+   "last_seen": "2027-01-02T09:32:58+00:00",
+   "summary": "The South Korean company received 25.07 million USDT. Its pre-sale valuation of the deal was about half the reported purchase cost.",
+   "tags": [
+    "bitcoin",
+    "funding",
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "8976040c52",
+   "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+   "date": "2027-01-02T08:51:00+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+     "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2027-01-02T08:51:00+00:00",
+     "summary": "Security firm said Coinbase\u2019s Christmas Day hack was December\u2019s biggest case at about $80 million, though the company put the loss higher."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T08:51:00+00:00",
+   "last_seen": "2027-01-02T08:51:00+00:00",
+   "summary": "Security firm said Coinbase\u2019s Christmas Day hack was December\u2019s biggest case at about $80 million, though the company put the loss higher.",
+   "tags": [
+    "exchanges",
+    "security"
+   ]
+  },
+  {
+   "id": "5ead02db6a",
+   "title": "Espresso\u2019s Bitcoin Quantum Test Ran Without an Upgrade",
+   "date": "2027-01-02T08:20:12+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Espresso\u2019s Bitcoin Quantum Test Ran Without an Upgrade",
+     "url": "https://thedefiant.io/news/security/espresso-s-bitcoin-quantum-test-ran-without-an-upgrade",
+     "date": "2027-01-02T08:20:12+00:00",
+     "summary": "The December experiment went through Bitcoin\u2019s public network like a regular payment. The design aims to protect only coins moved into a special lock."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T08:20:12+00:00",
+   "last_seen": "2027-01-02T08:20:12+00:00",
+   "summary": "The December experiment went through Bitcoin\u2019s public network like a regular payment. The design aims to protect only coins moved into a special lock.",
+   "tags": [
+    "bitcoin"
+   ]
+  },
   {
    "id": "1d87d392cb",
    "title": "China proposes AI law requiring companies to keep systems under control",
@@ -1615,12 +2282,19 @@
      "url": "https://thedefiant.io/frontier/ai/openai-says-codex-sent-local-code-with-analytics-off",
      "date": "2026-12-31T23:41:24+00:00",
      "summary": "OpenAI says it disabled the desktop feature and began deleting the data. Testers found the uploads included files unrelated to their requests."
+    },
+    {
+     "source": "The Defiant",
+     "title": "OpenAI Says Codex Sent Code Despite Analytics Opt-Out",
+     "url": "https://thedefiant.io/frontier/ai/openai-says-codex-sent-code-despite-analytics-opt-out",
+     "date": "2027-01-02T13:36:22+00:00",
+     "summary": "OpenAI says it disabled the desktop feature and expects deletion to take about five days. It says it won\u2019t be able to tell affected users what their computers sent."
     }
    ],
-   "score": 10,
+   "score": 11,
    "first_seen": "2026-12-31T23:41:24+00:00",
-   "last_seen": "2026-12-31T23:41:24+00:00",
-   "summary": "OpenAI says it disabled the desktop feature and began deleting the data. Testers found the uploads included files unrelated to their requests.",
+   "last_seen": "2027-01-02T13:36:22+00:00",
+   "summary": "OpenAI says it disabled the desktop feature and expects deletion to take about five days. It says it won\u2019t be able to tell affected users what their computers sent.",
    "tags": []
   },
   {

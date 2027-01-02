@@ -1,6 +1,192 @@
 {
- "updated": "2027-01-02T01:16:39.189616+00:00",
+ "updated": "2027-01-02T07:54:21.938937+00:00",
  "events": [
+  {
+   "id": "1d87d392cb",
+   "title": "China proposes AI law requiring companies to keep systems under control",
+   "date": "2027-01-02T07:31:00+00:00",
+   "mentions": [
+    {
+     "source": "Cointelegraph",
+     "title": "China proposes AI law requiring companies to keep systems under control",
+     "url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "date": "2027-01-02T07:31:00+00:00",
+     "summary": "The proposed framework combines safety duties with support for AI development."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T07:31:00+00:00",
+   "last_seen": "2027-01-02T07:31:00+00:00",
+   "summary": "The proposed framework combines safety duties with support for AI development.",
+   "tags": [
+    "ai",
+    "regulation"
+   ]
+  },
+  {
+   "id": "25bf06cc3c",
+   "title": "Arthur Hayes Says He Sold Portfolio and Will Hold T-Bills",
+   "date": "2027-01-02T07:04:31+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Arthur Hayes Says He Sold Portfolio and Will Hold T-Bills",
+     "url": "https://thedefiant.io/news/markets/arthur-hayes-says-he-sold-portfolio-and-will-hold-t-bills",
+     "date": "2027-01-02T07:04:31+00:00",
+     "summary": "The BitMEX co-founder cited uncertainty over the US-Iran war, less than three weeks after saying he was taking on more crypto risk at Maelstrom."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T07:04:31+00:00",
+   "last_seen": "2027-01-02T07:04:31+00:00",
+   "summary": "The BitMEX co-founder cited uncertainty over the US-Iran war, less than three weeks after saying he was taking on more crypto risk at Maelstrom.",
+   "tags": []
+  },
+  {
+   "id": "0c59ae4d5c",
+   "title": "Zcash\u2019s Shielded Transaction Share More Than Doubles",
+   "date": "2027-01-02T04:26:47+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Zcash\u2019s Shielded Transaction Share More Than Doubles",
+     "url": "https://thedefiant.io/news/blockchains/zcash-s-shielded-transaction-share-more-than-doubles",
+     "date": "2027-01-02T04:26:47+00:00",
+     "summary": "ZecBlock data put the year-end share at 49%, below a reported majority, even as the amount of ZEC held in shielded pools fell."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T04:26:47+00:00",
+   "last_seen": "2027-01-02T04:26:47+00:00",
+   "summary": "ZecBlock data put the year-end share at 49%, below a reported majority, even as the amount of ZEC held in shielded pools fell.",
+   "tags": []
+  },
+  {
+   "id": "f946ec5d2c",
+   "title": "Grok 5 Outscores GPT-6.3 Astra in Low-Effort Benchmark",
+   "date": "2027-01-02T04:10:25+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Grok 5 Outscores GPT-6.3 Astra in Low-Effort Benchmark",
+     "url": "https://thedefiant.io/frontier/ai/grok-5-outscores-gpt-6-3-astra-in-low-effort-benchmark",
+     "date": "2027-01-02T04:10:25+00:00",
+     "summary": "Artificial Analysis estimated 1.4 minutes per benchmark task for both models, at 47 cents for Grok 5 and 41 cents for Astra."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T04:10:25+00:00",
+   "last_seen": "2027-01-02T04:10:25+00:00",
+   "summary": "Artificial Analysis estimated 1.4 minutes per benchmark task for both models, at 47 cents for Grok 5 and 41 cents for Astra.",
+   "tags": []
+  },
+  {
+   "id": "91d26fbf8b",
+   "title": "Alby Says It Shut Down Systems After a Security Breach",
+   "date": "2027-01-02T04:08:44+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "Alby Says It Shut Down Systems After a Security Breach",
+     "url": "https://thedefiant.io/news/security/alby-says-it-shut-down-systems-after-a-security-breach",
+     "date": "2027-01-02T04:08:44+00:00",
+     "summary": "The Bitcoin wallet provider said the breach affected hosted Alby Hubs. Its initial statement did not address whether users\u2019 funds were taken."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T04:08:44+00:00",
+   "last_seen": "2027-01-02T04:08:44+00:00",
+   "summary": "The Bitcoin wallet provider said the breach affected hosted Alby Hubs. Its initial statement did not address whether users\u2019 funds were taken.",
+   "tags": [
+    "bitcoin",
+    "security"
+   ]
+  },
+  {
+   "id": "26bcc7c1fa",
+   "title": "California Requires Human Teachers in Public Schools",
+   "date": "2027-01-02T03:25:12+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "California Requires Human Teachers in Public Schools",
+     "url": "https://thedefiant.io/frontier/regulation/california-requires-human-teachers-in-public-schools",
+     "date": "2027-01-02T03:25:12+00:00",
+     "summary": "The staffing rule also covers other school employees and contractors, but it does not ban AI tools or set a minimum amount of human-led instruction."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T03:25:12+00:00",
+   "last_seen": "2027-01-02T03:25:12+00:00",
+   "summary": "The staffing rule also covers other school employees and contractors, but it does not ban AI tools or set a minimum amount of human-led instruction.",
+   "tags": [
+    "ai",
+    "regulation"
+   ]
+  },
+  {
+   "id": "a9d5ea7d3f",
+   "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+   "date": "2027-01-02T02:25:08+00:00",
+   "mentions": [
+    {
+     "source": "CoinDesk",
+     "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+     "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+     "date": "2027-01-02T02:25:08+00:00",
+     "summary": "\"The United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,\" wrote President Trump on Friday evening."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T02:25:08+00:00",
+   "last_seen": "2027-01-02T02:25:08+00:00",
+   "summary": "\"The United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,\" wrote President Trump on Friday evening.",
+   "tags": [
+    "bitcoin",
+    "security"
+   ]
+  },
+  {
+   "id": "e575c0a609",
+   "title": "ZODL Founder Alleges Pressure Over Zcash Security Poll",
+   "date": "2027-01-02T02:09:46+00:00",
+   "mentions": [
+    {
+     "source": "The Defiant",
+     "title": "ZODL Founder Alleges Pressure Over Zcash Security Poll",
+     "url": "https://thedefiant.io/news/blockchains/zodl-founder-alleges-pressure-over-zcash-security-poll",
+     "date": "2027-01-02T02:09:46+00:00",
+     "summary": "Josh Swihart said he suspects his opposition to the poll influenced the rejection of ZODL\u2019s $950,000 grant request, but offered no evidence of a link."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T02:09:46+00:00",
+   "last_seen": "2027-01-02T02:09:46+00:00",
+   "summary": "Josh Swihart said he suspects his opposition to the poll influenced the rejection of ZODL\u2019s $950,000 grant request, but offered no evidence of a link.",
+   "tags": []
+  },
+  {
+   "id": "00b6d114f7",
+   "title": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
+   "date": "2027-01-02T01:56:51+00:00",
+   "mentions": [
+    {
+     "source": "Bitcoin Magazine",
+     "title": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran",
+     "date": "2027-01-02T01:56:51+00:00",
+     "summary": "Bitcoin Magazine Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran The bitcoin price fell below $47,000 on New Year\u2019s Day after the U.S. and Israel launched new strikes on Iran and Tehran fired missiles toward Israel. This post Bitcoin Price Falls to $47,000 After..."
+    }
+   ],
+   "score": 10,
+   "first_seen": "2027-01-02T01:56:51+00:00",
+   "last_seen": "2027-01-02T01:56:51+00:00",
+   "summary": "Bitcoin Magazine Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran The bitcoin price fell below $47,000 on New Year\u2019s Day after the U.S. and Israel launched new strikes on Iran and Tehran fired missiles toward Israel. This post Bitcoin Price Falls to $47,000 After...",
+   "tags": [
+    "bitcoin",
+    "markets"
+   ]
+  },
   {
    "id": "c5c076c040",
    "title": "California\u2019s Age-Bracket Rules for Apps Take Effect",
@@ -1107,12 +1293,19 @@
      "url": "https://thedefiant.io/frontier/regulation/china-s-draft-ai-law-would-let-beijing-counter-foreign-curbs",
      "date": "2027-01-01T08:09:59+00:00",
      "summary": "The bill, released for public comment after a first review that began Dec. 28, spells out when Chinese agencies could respond to discriminatory restrictions on AI."
+    },
+    {
+     "source": "The Defiant",
+     "title": "China\u2019s Draft Law Would Let Beijing Order AI Shutdowns",
+     "url": "https://thedefiant.io/frontier/regulation/china-s-draft-law-would-let-beijing-order-ai-shutdowns",
+     "date": "2027-01-02T01:24:47+00:00",
+     "summary": "Providers of systems designated as critical would have to assess whether emergency shutdown features work. Regulators could order destruction for particularly serious violations."
     }
    ],
-   "score": 10,
+   "score": 11,
    "first_seen": "2027-01-01T08:09:59+00:00",
-   "last_seen": "2027-01-01T08:09:59+00:00",
-   "summary": "The bill, released for public comment after a first review that began Dec. 28, spells out when Chinese agencies could respond to discriminatory restrictions on AI.",
+   "last_seen": "2027-01-02T01:24:47+00:00",
+   "summary": "Providers of systems designated as critical would have to assess whether emergency shutdown features work. Regulators could order destruction for particularly serious violations.",
    "tags": [
     "ai",
     "regulation"
